@@ -83,3 +83,6 @@ footer {
   :root { --fg: #e8e8e8; --muted: #9a9a9a; --accent: #6cb0ea; --bg: #151515; }
   h2, footer { border-color: #333; }
 }
+
+.note { font-size: .9rem; color: var(--muted); margin: -.25rem 0 1rem; }
+.pubs .authors { display: block; font-size: .93rem; }
