@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#0f4a45">
+<title>Trip vote</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header>
+  <h1 id="title">Trip vote</h1>
+  <div class="langs" role="group" aria-label="Language">
+    <button data-lang="en" lang="en" aria-label="English">EN</button><button data-lang="es" lang="es" aria-label="Español">ES</button><button data-lang="pt" lang="pt-BR" aria-label="Português">PT</button>
+  </div>
+</header>
+<main id="main"></main>
+<nav id="tabs" hidden>
+  <button data-tab="vote"></button><button data-tab="rank"></button>
+</nav>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="sheet"></dialog>
+<noscript>This page needs JavaScript.</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
