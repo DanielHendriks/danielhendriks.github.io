@@ -2661,9 +2661,13 @@ window.PLACES = [
   "max": 45,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/thermal-1.jpg",
+    "alt": "A small wooden sauna cabin (generic picture, not Infinit Step)",
+    "credit": "Shixart1985",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sauna_room_next_to_a_bedroom_in_a_modern_apartment.jpg",
+    "sym": true
    }
   ],
   "en": {
