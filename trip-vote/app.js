@@ -24,9 +24,9 @@ const save = () => store.set(SK, me);
 const shown = () => P.filter(p => cat === 'all' || p.cat === cat);
 const catList = () => ['all', ...Object.keys(t('cats')).filter(c => P.some(p => p.cat === c))];
 // 0 open, 1 closed, 2 not confirmed; read from the English hours so every language agrees
-const dayState = v => /^closed\b/i.test(v.trim()) ? 1 : /^not confirmed/i.test(v.trim()) ? 2 : 0;
+const dayState = v => /^(closed|no event)\b/i.test(v.trim()) ? 1 : /^not confirmed/i.test(v.trim()) ? 2 : 0;
 const DAYS = ['dec30', 'dec31', 'jan1', 'jan2', 'jan3'];
-const week = p => `<ul class="week">${DAYS.map((k, i) => { const s = p.status === 'outdoor' ? 0 : dayState(p.en.hours[k]), [a, b] = t('days')[i].split(' '); return `<li class="${['o', 'c', 'u'][s]}" aria-label="${t('days')[i]}: ${t('wk')[s]}">${a} ${b}</li>`; }).join('')}</ul>`;
+const week = p => `<ul class="week">${DAYS.map((k, i) => { const s = dayState(p.en.hours[k]), [a, b] = t('days')[i].split(' '); return `<li class="${['o', 'c', 'u'][s]}" aria-label="${t('days')[i]}: ${t('wk')[s]}">${a} ${b}</li>`; }).join('')}</ul>`;
 const hue = n => [...n].reduce((a, c) => (a * 31 + c.codePointAt(0)) % 360, 7);
 const avatar = n => `<span class="av"><i style="background:hsl(${hue(n)} 45% 36%)">${esc([...n][0].toUpperCase())}</i>${esc(n)}</span>`;
 const drive = p => p.min === p.max ? `${p.min}` : `${p.min}–${p.max}`;
@@ -91,7 +91,7 @@ function renderJoin() {
   };
 }
 const status = p => `<span class="st ${p.status}">${t('st')[p.status]}</span>`;
-const cardHtml = (p, cls, no = '') => { const x = p[lang]; return `<article class="card ${cls}" data-id="${p.id}"><div class="pic"><img src="${p.images[0].src}" alt="${esc(p.images[0].alt)}" draggable="false"></div>${p.images[1] ? `<div class="dots"><i class="on"></i><i></i></div>` : ''}<span class="no">${no}</span><div class="stamp yes">${t('yes')}</div><div class="stamp no">${t('no')}</div><div class="stamp sup">${t('sup')}</div><div class="txt"><div class="hd"><h2>${esc(x.name)}</h2><button class="more" aria-label="${t('details')}">${icon('info')}</button></div><div class="facts"><span>${drive(p)} ${t('drive')}</span>${status(p)}</div><p class="sum">${esc(x.summary)}</p>${week(p)}</div></article>`; };
+const cardHtml = (p, cls, no = '') => { const x = p[lang]; return `<article class="card ${cls}" data-id="${p.id}"><div class="pic"><img src="${p.images[0].src}" alt="${esc(p.images[0].alt)}" draggable="false"></div>${p.images[1] ? `<div class="dots"><i class="on"></i><i></i></div>` : ''}<span class="no">${no}</span><span class="sy"${p.images[0].sym ? '' : ' hidden'}>${t('sym')}</span><div class="stamp yes">${t('yes')}</div><div class="stamp no">${t('no')}</div><div class="stamp sup">${t('sup')}</div><div class="txt"><div class="hd"><h2>${esc(x.name)}</h2><button class="more" aria-label="${t('details')}">${icon('info')}</button></div><div class="facts"><span>${drive(p)} ${t('drive')}</span>${status(p)}</div><p class="sum">${esc(x.summary)}</p>${week(p)}</div></article>`; };
 function renderDeck() {
   const all = shown(), left = all.filter(p => !(p.id in me.votes)), n = all.length - left.length, rest = P.some(p => !(p.id in me.votes));
   if (!left.length && rest) {
@@ -108,7 +108,7 @@ function renderDeck() {
   $('.acts').onclick = e => { const b = e.target.closest('[data-act]'); if (b) b.dataset.act === 'undo' ? undo() : decide(b.dataset.act); };
   const c = $('.card.top'), p = left[0]; let pic = 0;
   c.querySelector('.more').onclick = () => openSheet(p);
-  const swap = () => { if (!p.images[1]) return; pic ^= 1; const i = c.querySelector('img'); i.src = p.images[pic].src; i.alt = p.images[pic].alt; c.querySelectorAll('.dots i').forEach((d, k) => d.classList.toggle('on', k === pic)); };
+  const swap = () => { if (!p.images[1]) return; pic ^= 1; const i = c.querySelector('img'); i.src = p.images[pic].src; i.alt = p.images[pic].alt; c.querySelector('.sy').hidden = !p.images[pic].sym; c.querySelectorAll('.dots i').forEach((d, k) => d.classList.toggle('on', k === pic)); };
   drag(c, el => el.closest('.txt') ? openSheet(p) : swap());
 }
 function drag(c, tap) {

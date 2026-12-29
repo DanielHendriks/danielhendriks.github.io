@@ -43,7 +43,7 @@ input{width:100%;height:52px;border:2px solid var(--mute);border-radius:14px;pad
 .pic img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
 .pic::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(#082a3000,#082a30)}
 .dots{position:absolute;top:10px;left:14px;right:14px;display:flex;gap:5px;z-index:1}.dots i{flex:1;height:4px;border-radius:2px;background:#ffffff80;box-shadow:0 0 3px #0006}.dots i.on{background:#fff}
-.card span.no{position:absolute;top:22px;right:14px;font-weight:700;font-size:14px;padding:3px 10px;border-radius:10px;background:#082a30b8;z-index:1}.card span.no:empty{display:none}
+.card span.no{position:absolute;top:22px;right:14px;font-weight:700;font-size:14px;padding:3px 10px;border-radius:10px;background:#082a30b8;z-index:1}.card span.no:empty{display:none}.sy{position:absolute;top:22px;left:14px;font-size:13px;font-weight:600;padding:3px 10px;border-radius:10px;background:#082a30b8;z-index:1}
 .stamp{position:absolute;top:30px;left:18px;font:400 38px/1.2 var(--t);padding:4px 18px 8px;border-radius:14px;opacity:0;color:#fff;background:var(--berry);z-index:3;transform:rotate(-7deg)}
 .stamp.no{background:#fff;color:var(--ink);transform:rotate(7deg)}.stamp.sup{background:var(--lamp);color:var(--ink)}
 .txt{position:relative;padding:56px 18px 44px;cursor:pointer;background:linear-gradient(#082a3000,#082a30d9 90px,#082a30 170px)}
