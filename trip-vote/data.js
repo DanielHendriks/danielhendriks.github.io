@@ -1690,9 +1690,12 @@ window.PLACES = [
   "max": 35,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/beerspa-1.jpg",
+    "alt": "Vaulted reception area with stone wall and staircase at Bernard Beer Spa",
+    "credit": "Jan Starec",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pivn%C3%AD_l%C3%A1zn%C4%9B_-_Beer_spa_-_Bernard_-_panoramio.jpg"
    }
   ],
   "en": {
