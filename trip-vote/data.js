@@ -178,7 +178,7 @@ window.PLACES = [
     "Fundações da antiga igreja e da escola",
     "Vala comum dos homens e a vista do vale"
    ],
-   "tip": "O vale é desprotegido, então se vista para o vento. Dá para baixar o audioguia gratuito no seu celular."
+   "tip": "O vale é desprotegido, então agasalhe-se contra o vento. Dá para baixar o audioguia gratuito no seu celular."
   }
  },
  {
@@ -352,7 +352,7 @@ window.PLACES = [
     "note": "O palácio abre só de abril a outubro (ter-dom 10:00-18:00, horário padrão de temporada). O site de turismo da cidade diz que o parque tem acesso livre o ano todo."
    },
    "price": "Parque grátis. Palácio adulto 120 CZK (fechado nessas datas)",
-   "duration": "Cerca de 1-1.5 hora (estimativa)",
+   "duration": "Cerca de 1-1,5 hora (estimativa)",
    "effort": "Fácil: caminhada quase toda plana por alamedas largas, com uma ladeira íngreme em uma pequena parte a oeste",
    "summary": "Pavilhão de caça renascentista de 1555-1556, construído em formato de estrela de seis pontas, dentro de um antigo parque de caça murado. A Batalha da Montanha Branca, de 1620, foi travada junto ao muro do parque.",
    "highlights": [
@@ -419,7 +419,7 @@ window.PLACES = [
     "jan1": "13:00-18:00",
     "jan2": "10:00-18:00",
     "jan3": "10:00-18:00",
-    "note": "Del 30 dic al 1 ene, según el aviso de Navidad del museo. El 2-3 ene (sáb-dom) no figuran en ese aviso; siguen el horario publicado de miércoles a domingo 10:00-18:00, que también aparece en los listados de exposiciones actuales que se extienden hasta 2027. El café tiene el mismo horario que el museo del 30 dic al 1 ene."
+    "note": "Del 30 dic al 1 ene, según el aviso de Navidad del museo. Los días 2 y 3 ene (sáb-dom) no figuran en ese aviso; siguen el horario publicado de miércoles a domingo 10:00-18:00, que también aparece en los listados de exposiciones actuales que se extienden hasta 2027. El café tiene el mismo horario que el museo del 30 dic al 1 ene."
    },
    "price": "Adulto 90 CZK las exposiciones permanentes del palacio; exposición arqueológica Archevita 160 CZK (lista de precios oficial)",
    "duration": "Cerca de 1.5-2 horas (estimación)",
@@ -443,7 +443,7 @@ window.PLACES = [
     "note": "De 30 dez a 1 jan, conforme o aviso de Natal do museu. 2-3 jan (sáb-dom) não estão nesse aviso; seguem o horário divulgado de quarta a domingo, 10:00-18:00, que também aparece nas listagens de exposições atuais que vão até 2027. O café tem o mesmo horário do museu de 30 dez a 1 jan."
    },
    "price": "Adulto 90 CZK nas exposições permanentes do palácio; exposição de arqueologia Archevita 160 CZK (tabela oficial de preços)",
-   "duration": "Cerca de 1.5-2 horas (estimativa)",
+   "duration": "Cerca de 1,5-2 horas (estimativa)",
    "effort": "Fácil a moderado: exposições internas em um palácio histórico; conte com algumas escadas",
    "summary": "Museu regional no palácio de Roztoky, logo ao norte de Praga, com mostras permanentes sobre a administração da propriedade e a vida de veraneio. Também tem exposições temporárias e uma exposição de arqueologia separada, a Archevita.",
    "highlights": [
@@ -601,7 +601,7 @@ window.PLACES = [
     "jan1": "Recinto 06:00-22:00; edificios históricos 09:00-17:00 (horario estándar de invierno); Catedral de San Vito 12:30-17:00, último ingreso 16:40",
     "jan2": "Recinto 06:00-22:00; edificios históricos 09:00-17:00 (horario estándar de invierno); Catedral de San Vito desde las 09:00, planea terminar antes de las 16:00 (las versiones oficiales en distintos idiomas difieren)",
     "jan3": "Recinto 06:00-22:00; edificios históricos 09:00-17:00 (horario estándar de invierno); Catedral de San Vito 12:00-17:00 (horario estándar de domingo)",
-    "note": "Basado en el horario oficial de la temporada de invierno (1 de noviembre al 31 de marzo). El aviso de las fiestas da horarios especiales para la catedral el 31 de diciembre y el 1 de enero. Para el horario habitual de la catedral de lunes a sábado, la página en inglés dice 09:00-16:00 y la página en checo 09:00-17:00. Los jardines cierran en invierno. Las páginas de hrad.cz rechazaron el acceso automatizado directo durante esta revisión, así que estos horarios se verificaron mediante extractos de ellas en buscadores; revisa la página oficial antes de ir."
+    "note": "Basado en el horario oficial de la temporada de invierno (del 1 de noviembre al 31 de marzo). El aviso de las fiestas da horarios especiales para la catedral el 31 de diciembre y el 1 de enero. Para el horario habitual de la catedral de lunes a sábado, la página en inglés dice 09:00-16:00 y la página en checo 09:00-17:00. Los jardines cierran en invierno. Las páginas de hrad.cz rechazaron el acceso automatizado directo durante esta revisión, así que estos horarios se verificaron mediante extractos de ellas en buscadores; revisa la página oficial antes de ir."
    },
    "price": "Circuito principal: 450 CZK adulto, válido dos días (lista de precios oficial; hrad.cz la publica como válida desde el 1 de marzo de 2024)",
    "duration": "3-4 horas (estimación)",
@@ -783,7 +783,7 @@ window.PLACES = [
     "jan1": "Parque 08:00-17:00",
     "jan2": "Parque 08:00-17:00",
     "jan3": "Parque 08:00-17:00",
-    "note": "Los horarios del parque son del calendario mensual oficial de diciembre y enero. El mismo sitio también dice que el parque abre desde el amanecer hasta el anochecer, así que planea salir antes de que oscurezca. Interiores: tres recorridos figuran como cerrados hasta el 31 de diciembre, los demás (incluidas las visitas de Adviento) no muestran fechas, y no hay visitas interiores publicadas para el 1-3 de enero. Considera que el interior del palacio no está abierto."
+    "note": "Los horarios del parque son del calendario mensual oficial de diciembre y enero. El mismo sitio también dice que el parque abre desde el amanecer hasta el anochecer, así que planea salir antes de que oscurezca. Interiores: tres recorridos figuran como cerrados hasta el 31 de diciembre, los demás (incluidas las visitas de Adviento) no muestran fechas, y no hay visitas interiores publicadas del 1 al 3 de enero. Considera que el interior del palacio no está abierto."
    },
    "price": "Parque: las páginas oficiales no indican cobro de entrada (verifícalo al llegar); los estacionamientos son de pago. Las visitas interiores (ninguna publicada para estos días) cuestan 160-280 CZK por adulto según la lista de precios sin fecha.",
    "duration": "1.5-3 horas (estimación).",
@@ -807,7 +807,7 @@ window.PLACES = [
     "note": "Os horários do parque são do calendário mensal oficial de dezembro e janeiro. O mesmo site também diz que o parque abre do nascer do sol ao anoitecer, então planeje sair até o anoitecer. Interiores: três percursos aparecem como fechados até 31 de dezembro, os outros (incluindo as visitas de Advento) não mostram datas, e não há visitas internas listadas para 1-3 de janeiro. Considere que o interior do palácio não está aberto."
    },
    "price": "Parque: as páginas oficiais não listam cobrança de entrada (confira na chegada); os estacionamentos são pagos. As visitas internas (nenhuma listada para esses dias) custam 160-280 CZK por adulto na tabela de preços sem data.",
-   "duration": "1.5-3 horas (estimativa).",
+   "duration": "1,5-3 horas (estimativa).",
    "effort": "Caminhada fácil e plana, mas as distâncias são longas em um parque de quase 300 ha; os principais estacionamentos ficam a cerca de 800-1200 m do palácio.",
    "summary": "Um palácio barroco da família Chotek em um grande parque paisagístico às margens do Moldava, com pavilhões, pontes e uma área cercada de gamos. Neste período, conte apenas com o parque e as áreas externas.",
    "highlights": [
@@ -898,7 +898,7 @@ window.PLACES = [
     "note": "Site oficial: fechado de 23 a 30 dez. O horário de 2-3 jan é o de fim de semana de janeiro da visita principal (salões nobres). A visita aos aposentos privados fica fechada de 23 a 31 dez e não há datas de janeiro listadas para ela. As visitas precisam de reserva antecipada."
    },
    "price": "180 CZK adulto (25-64), visita aos principais salões nobres; visitas de Ano Novo com trajes de época 260 CZK",
-   "duration": "Visita principal de cerca de 45 minutos; reserve 1-1.5 hora",
+   "duration": "Visita principal de cerca de 45 minutos; reserve 1-1,5 hora",
    "effort": "Baixo (estimativa): uma visita interna guiada e curta, com estacionamento grátis a cerca de 50 m do palácio; o número de degraus não é divulgado",
    "summary": "Um palácio da era barroca com torres de cúpulas em formato de cebola, mobiliado para mostrar a vida da pequena nobreza no início do século XX. Tem programações com trajes de época e para famílias em 31 dez e 1 jan.",
    "highlights": [
@@ -1149,7 +1149,7 @@ window.PLACES = [
     "jan3": "08:00-17:00",
     "note": "Horario diario oficial para noviembre-diciembre y enero-febrero; no se publican excepciones por las fiestas. La taquilla de la entrada principal figura de 09:00 a 17:00. El jardín botánico está cerrado hasta abril."
    },
-   "price": "120 CZK adulto (temporada baja, 1 de noviembre al 31 de marzo)",
+   "price": "120 CZK adulto (temporada baja, del 1 de noviembre al 31 de marzo)",
    "duration": "2-3 horas (estimación)",
    "effort": "Bajo a moderado: elige tu propia ruta en hasta 25 km de senderos, con algunas pendientes",
    "summary": "Un parque paisajístico declarado por la UNESCO alrededor del palacio de Průhonice, justo a las afueras de Praga, con estanques, vistas diseñadas y una gran colección de árboles. Es un parque con entrada pagada.",
@@ -1262,7 +1262,7 @@ window.PLACES = [
     "note": "Horário oficial do NPÚ para a visita básica (Residência Imperial de Carlos IV): 26-31 dez ter-dom, janeiro sex-dom. O horário de fechamento é quando começa a última visita. O circuito das capelas e as visitas exclusivas aparecem como fechados."
    },
    "price": "300 CZK adulto (25-64), visita básica, tabela oficial de preços atual; 240 CZK para idades de 18-24 e 65+",
-   "duration": "Visita de 55 minutos; reserve 2.5-3 horas incluindo a caminhada de ida e volta",
+   "duration": "Visita de 55 minutos; reserve 2,5-3 horas incluindo a caminhada de ida e volta",
    "effort": "Moderado: quase 2 km de subida desde o estacionamento central (cerca de 25-30 minutos) e 192 degraus na visita básica (95 subindo, 97 descendo); os degraus são muito altos e não há elevador",
    "summary": "Castelo gótico fundado por Carlos IV, erguido acima do vilarejo de Karlštejn, a cerca de 40 km de Praga. O interior só pode ser visitado com guia.",
    "highlights": [
@@ -1338,7 +1338,7 @@ window.PLACES = [
    "highlights": [
     "Agua azul muy abajo entre paredes de roca empinadas",
     "Plataformas de observación en el sendero con marcas amarillas",
-    "Locación de cine, incluida Lemonade Joe"
+    "Locación de películas como Lemonade Joe"
    ],
    "tip": "En invierno los senderos y los bordes pueden estar embarrados o con hielo, así que usa botas con buen agarre, quédate detrás de las barreras y ve con luz de día."
   },
@@ -1693,7 +1693,7 @@ window.PLACES = [
     "jan1": "no confirmado",
     "jan2": "no confirmado",
     "jan3": "no confirmado",
-    "note": "Horario estándar de noviembre-marzo, no confirmado para estas fechas: visitas de lunes a viernes excepto los lunes a las 11:00 y 14:00, fines de semana cada hora 10:00-16:00. Provienen del sitio oficial tal como aparece en un extracto de buscador; las páginas oficiales no se pudieron abrir directamente. Algunas otras fuentes dicen que solo abre los fines de semana fuera de la temporada principal. Se anuncia una exposición navideña, 'U babičky', en el palacio del 21 de noviembre al 31 de diciembre de 2026, sin horarios diarios."
+    "note": "Horario estándar de noviembre-marzo, no confirmado para estas fechas: visitas entre semana, excepto los lunes, a las 11:00 y 14:00, fines de semana cada hora 10:00-16:00. Provienen del sitio oficial tal como aparece en un extracto de buscador; las páginas oficiales no se pudieron abrir directamente. Algunas otras fuentes dicen que solo abre los fines de semana fuera de la temporada principal. Se anuncia una exposición navideña, 'U babičky', en el palacio del 21 de noviembre al 31 de diciembre de 2026, sin horarios diarios."
    },
    "price": "Adulto 200 CZK, reducido 130 CZK (sin fecha; visto solo en un extracto de buscador de las páginas oficiales).",
    "duration": "Cerca de 1-1.5 horas (estimación).",
@@ -1704,7 +1704,7 @@ window.PLACES = [
     "Historia de los Habsburgo, incluidas las habitaciones donde vivió el futuro emperador Carlos I",
     "Exposición navideña anunciada hasta el 31 de diciembre"
    ],
-   "tip": "Comunícate con el palacio antes de salir, sobre todo para el 31 de diciembre y el 1-3 de enero; las visitas pueden requerir un número mínimo de visitantes."
+   "tip": "Comunícate con el palacio antes de salir, sobre todo para el 31 de diciembre y los días del 1 al 3 de enero; las visitas pueden requerir un número mínimo de visitantes."
   },
   "pt": {
    "name": "Palácio de Brandýs nad Labem",
@@ -1717,7 +1717,7 @@ window.PLACES = [
     "note": "Horário padrão de novembro-março, não confirmado para essas datas: visitas em dias úteis exceto segunda às 11:00 e 14:00, fins de semana de hora em hora 10:00-16:00. Vêm do site oficial como exibido em um trecho de busca; as páginas oficiais não puderam ser abertas diretamente. Algumas outras listagens dizem que fora da temporada principal abre só nos fins de semana. Uma exposição de Natal, 'U babičky', é anunciada no palácio de 21 de novembro a 31 de dezembro de 2026, sem horários diários."
    },
    "price": "Adulto 200 CZK, meia 130 CZK (sem data; visto apenas em um trecho de busca das páginas oficiais).",
-   "duration": "Cerca de 1-1.5 hora (estimativa).",
+   "duration": "Cerca de 1-1,5 hora (estimativa).",
    "effort": "Baixo a moderado: visita guiada com provável presença de escadas no interior, acesso e pátio de paralelepípedos.",
    "summary": "Um palácio renascentista com decoração em esgrafito que foi uma das residências favoritas dos Habsburgo; Carlos I, o último imperador austríaco, morou aqui enquanto servia no regimento local. Mostra salões restaurados e exposições históricas.",
    "highlights": [
