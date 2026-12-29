@@ -88,7 +88,8 @@ window.PLACES = [
     "Cenário no vale ao lado do riacho Zákolany"
    ],
    "tip": "Vá no começo da tarde, enquanto ainda há boa luz, e use botas com boa aderência. Não conte com conseguir entrar."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "lidice",
@@ -179,7 +180,8 @@ window.PLACES = [
     "Vala comum dos homens e a vista do vale"
    ],
    "tip": "O vale é desprotegido, então agasalhe-se contra o vento. Dá para baixar o audioguia gratuito no seu celular."
-  }
+  },
+  "cat": "culture"
  },
  {
   "id": "sarka",
@@ -270,7 +272,8 @@ window.PLACES = [
     "Encostas rochosas e platôs acima do riacho"
    ],
    "tip": "Fique na trilha do vale se as pedras estiverem molhadas ou com gelo, e termine antes do anoitecer (por volta das 16:00 no fim de dezembro)."
-  }
+  },
+  "cat": "nature"
  },
  {
   "id": "hvezda",
@@ -361,7 +364,8 @@ window.PLACES = [
     "Ligação com a Batalha da Montanha Branca"
    ],
    "tip": "Combine com Divoká Šárka, que também fica em Praga 6, mas lembre que o interior do palácio e seus tetos de estuque não podem ser visitados agora."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "roztoky",
@@ -452,7 +456,8 @@ window.PLACES = [
     "Exposição de brinquedos populares (11 dez 2026 - 27 jun 2027)"
    ],
    "tip": "É uma boa opção quentinha para a tarde do dia de Ano Novo; Roztoky fica a uma curta viagem de trem metropolitano de Praga."
-  }
+  },
+  "cat": "culture"
  },
  {
   "id": "mayrau",
@@ -543,7 +548,8 @@ window.PLACES = [
     "Modelo de galeria de mina na visita completa B"
    ],
    "tip": "Reserve online com antecedência porque as vagas são limitadas, e vá com camadas quentes e calçados resistentes."
-  }
+  },
+  "cat": "culture"
  },
  {
   "id": "prague-castle",
@@ -634,7 +640,8 @@ window.PLACES = [
     "Antigo Palácio Real e Basílica de São Jorge"
    ],
    "tip": "Em 31 de dezembro, visite primeiro a catedral, já que a última entrada é às 14:40, e use sapatos quentes com boa aderência por causa dos paralelepípedos."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "ntm",
@@ -725,7 +732,8 @@ window.PLACES = [
     "Instrumentos astronômicos da época de Rodolfo II"
    ],
    "tip": "3 de janeiro é grátis, mas o dia gratuito pode ficar cheio e a mina está fechada, então pague outro dia se quiser vê-la."
-  }
+  },
+  "cat": "culture"
  },
  {
   "id": "veltrusy",
@@ -816,7 +824,8 @@ window.PLACES = [
     "Gamos no parque de caça"
    ],
    "tip": "Saia até o horário de fechamento (a caça de cervos acontece fora do horário de visitação) e use botas impermeáveis. Em 1 de setembro de 2026 foi anunciado que a ponte levadiça e a ponte Mločí estavam fechadas para reparos, com desvios sinalizados ou próximos."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "mnisek",
@@ -907,7 +916,8 @@ window.PLACES = [
     "Visitas de contos de fadas e cavaleiros para crianças"
    ],
    "tip": "Reserve online ou por telefone (+420 606 649 207) antes de ir, porque as vagas de cada visita são limitadas (20 na principal)."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "zoo",
@@ -998,7 +1008,8 @@ window.PLACES = [
     "Conversas com tratadores e alimentação dos animais na véspera de Ano Novo"
    ],
    "tip": "Compre na bilheteria para pagar o preço de 100 CZK, chegue cedo e use os pavilhões cobertos para se aquecer."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "aquapalace",
@@ -1089,7 +1100,8 @@ window.PLACES = [
     "Mundo das saunas com 19 saunas e salas aquecidas"
    ],
    "tip": "Atenção ao fechamento antecipado às 17:00 em 31 de dezembro, e leve sua própria toalha para evitar a taxa de aluguel de 70 CZK e o depósito de 350 CZK."
-  }
+  },
+  "cat": "relax"
  },
  {
   "id": "pruhonice",
@@ -1180,7 +1192,8 @@ window.PLACES = [
     "Exposição de Natal na Galerie Natura, até 6 de janeiro"
    ],
    "tip": "Use sapatos impermeáveis com boa aderência e comece cedo, porque a luz de inverno vai embora antes do fechamento às 17:00."
-  }
+  },
+  "cat": "nature"
  },
  {
   "id": "karlstejn",
@@ -1271,7 +1284,8 @@ window.PLACES = [
     "Decoração de Advento no Palácio Imperial na visita básica, até 3 jan 2027"
    ],
    "tip": "Há trens saindo de Praga ou Beroun a cada 30 minutos. Seja como for que você chegue, deixe pelo menos 30 minutos para a subida a pé antes da visita; o vilarejo é zona de pedestres."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "amerika",
@@ -1362,7 +1376,8 @@ window.PLACES = [
     "Locação de filmes, incluindo Lemonade Joe"
    ],
    "tip": "No inverno as trilhas e as bordas podem estar enlameadas ou com gelo, então use botas com boa aderência, fique atrás das barreiras e vá com luz do dia."
-  }
+  },
+  "cat": "nature"
  },
  {
   "id": "melnik",
@@ -1453,7 +1468,8 @@ window.PLACES = [
     "Adegas que datam do século XIV"
    ],
    "tip": "Vá cedo, principalmente em 31 de dezembro, quando fecha às 16:00, e ligue antes (bilheteria +420 315 622 121) para conferir os horários das visitas; leve camadas quentes para as adegas."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "rip",
@@ -1544,7 +1560,8 @@ window.PLACES = [
     "Encostas arborizadas; as árvores bloqueiam a vista panorâmica do topo"
    ],
    "tip": "Use botas com boa aderência porque as trilhas podem ter gelo, e comece até o início da tarde, pois escurece logo depois das 16:00. O estacionamento em Rovné é pago."
-  }
+  },
+  "cat": "nature"
  },
  {
   "id": "krivoklat",
@@ -1635,7 +1652,8 @@ window.PLACES = [
     "Áreas de prisão e masmorras"
    ],
    "tip": "Tente chegar bem antes das 14:00 para fazer a visita mais longa, e use sapatos aderentes por causa dos degraus irregulares."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "brandys",
@@ -1726,7 +1744,8 @@ window.PLACES = [
     "Exposição de Natal anunciada até 31 de dezembro"
    ],
    "tip": "Entre em contato com o palácio antes de sair, principalmente para 31 de dezembro e 1-3 de janeiro; as visitas podem exigir um número mínimo de visitantes."
-  }
+  },
+  "cat": "sights"
  },
  {
   "id": "terezin",
@@ -1817,6 +1836,7 @@ window.PLACES = [
     "Quartel de Magdeburgo com exposições de arte e cultura"
    ],
    "tip": "Vista-se muito bem agasalhado, já que boa parte do percurso é ao ar livre, e comece pela Pequena Fortaleza de manhã. As visitas guiadas estão incluídas para grupos de 10 ou mais que reservam com antecedência; grupos menores também são aconselhados a reservar."
-  }
+  },
+  "cat": "culture"
  }
 ];
