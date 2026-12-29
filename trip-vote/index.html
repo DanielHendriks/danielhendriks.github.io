@@ -8,23 +8,20 @@
 <meta name="theme-color" content="#0c3a42">
 <title>Trip vote</title>
 <link rel="icon" href="data:,">
-<link rel="stylesheet" href="app.css?v=85256def">
+<link rel="stylesheet" href="app.css?v=2e24eff9">
 </head>
 <body>
 <header>
   <h1 id="title">Trip vote</h1>
-  <div class="langs" role="group" aria-label="Language">
-    <button data-lang="en" lang="en" aria-label="English">EN</button><button data-lang="es" lang="es" aria-label="Español">ES</button><button data-lang="pt" lang="pt-BR" aria-label="Português">PT</button>
-  </div>
+  <select id="cat" hidden></select>
+  <button id="tab" hidden></button>
+  <select id="lang" aria-label="Language / Idioma"><option value="en">EN</option><option value="es">ES</option><option value="pt">PT</option></select>
 </header>
 <main id="main"></main>
-<nav id="tabs" hidden>
-  <button data-tab="vote"></button><button data-tab="rank"></button>
-</nav>
 <div id="toast" role="status" aria-live="polite"></div>
 <dialog id="sheet"></dialog>
 <noscript>This page needs JavaScript.</noscript>
-<script src="data.js?v=85256def"></script>
-<script src="app.js?v=85256def"></script>
+<script src="data.js?v=2e24eff9"></script>
+<script src="app.js?v=2e24eff9"></script>
 </body>
 </html>
