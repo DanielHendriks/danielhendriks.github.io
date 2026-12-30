@@ -295,6 +295,15 @@ window.PLACES = [
     "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
     "link": "https://commons.wikimedia.org/wiki/File:Wavre_Indoor_Karting_-_2026-08-01.jpg",
     "sym": true
+   },
+   {
+    "src": "img/karting-2.jpg",
+    "alt": "Indoor karting track with red and white barriers in Leeds, England (not CMKarting)",
+    "credit": "Mike Peel (www.mikepeel.net)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pole_Position_Indoor_Karting,_Leeds.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -379,6 +388,14 @@ window.PLACES = [
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "link": "https://commons.wikimedia.org/wiki/File:%C3%9An%C4%9Btick%C3%BD_pivovar,_R%C3%BDznerova_19,_%C3%9An%C4%9Btice,_okr._Praha-z%C3%A1pad,_St%C5%99edo%C4%8Desk%C3%BD_kraj_06.JPG"
+   },
+   {
+    "src": "img/unetice-2.jpg",
+    "alt": "Vaulted dining room with a brick arch inside the Únětice Brewery pub",
+    "credit": "PatrikPaprika",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%C3%9An%C4%9Btick%C3%BD_pivovar,_restaurace_(1).JPG"
    }
   ],
   "en": {
@@ -463,6 +480,14 @@ window.PLACES = [
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "link": "https://commons.wikimedia.org/wiki/File:Premium_Outlet_Prague_Airport.jpg"
+   },
+   {
+    "src": "img/outlet-2.jpg",
+    "alt": "The outlet building near Prague airport under its earlier name, Galleria Moda",
+    "credit": "Sefjo",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Tuchom%C4%9B%C5%99ice,_Galleria_Moda_01.JPG"
    }
   ],
   "en": {
@@ -639,6 +664,15 @@ window.PLACES = [
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "link": "https://commons.wikimedia.org/wiki/File:Jablonec_nad_Nisou,_plaveck%C3%BD_baz%C3%A9n.jpg",
+    "sym": true
+   },
+   {
+    "src": "img/slany-2.jpg",
+    "alt": "Outdoor water slides at a holiday park pool in Wales (not Slaný)",
+    "credit": "Eric Jones",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Flumes_at_the_Indoor_Swimming_Pool_at_Hafan_y_M%C3%B4r_Holiday_Park_-_geograph.org.uk_-_1840256.jpg",
     "sym": true
    }
   ],
@@ -1186,6 +1220,15 @@ window.PLACES = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "link": "https://commons.wikimedia.org/wiki/File:Teens_Club_at_Paradisus_by_Meli%C3%A1_Bali.jpg",
     "sym": true
+   },
+   {
+    "src": "img/bowling-2.jpg",
+    "alt": "Bowling lanes and ball returns at a bowling centre in Auburn, USA (not Bowling Manta)",
+    "credit": "TenPinGeek at English Wikipedia",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:AMF_bowling_center.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -1270,6 +1313,15 @@ window.PLACES = [
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "link": "https://commons.wikimedia.org/wiki/File:Obecni_Dum_Restaurant,_Prague_-_8412.jpg",
+    "sym": true
+   },
+   {
+    "src": "img/restaurant-2.jpg",
+    "alt": "Painted wooden beams with hops and barley at U Fleků in Prague (not Červený Jelen)",
+    "credit": "-wuppertaler",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:CZE_Prague,_U_Fleku_006.jpg",
     "sym": true
    }
   ],
@@ -1441,12 +1493,20 @@ window.PLACES = [
   "max": 35,
   "images": [
    {
-    "src": "img/nye-1.jpg",
-    "alt": "Old Town Square at night around New Year, with crowds, stalls and the floodlit Týn Church",
-    "credit": "The Rambling Man",
+    "src": "img/oldtown-1.jpg",
+    "alt": "Snowy Charles Bridge at dusk with lit lamps and the Old Town bridge tower",
+    "credit": "Estec Co.Ltd, Prague Hotel Operator",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Prague_charles_bridge_winter.jpg"
+   },
+   {
+    "src": "img/oldtown-2.jpg",
+    "alt": "Visitors by the Astronomical Clock in winter, with the Týn Church behind",
+    "credit": "Juan de Vojníkov",
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-    "link": "https://commons.wikimedia.org/wiki/File:Prague_2009_New_Year_Old_Town_Square.jpg"
+    "link": "https://commons.wikimedia.org/wiki/File:Praha,_Starom%C4%9Bstsk%C3%A9_n%C3%A1m%C4%9Bst%C3%AD,_turisti_p%C5%99ed_Orlejem.JPG"
    }
   ],
   "en": {
@@ -1795,12 +1855,20 @@ window.PLACES = [
   "max": 35,
   "images": [
    {
-    "src": "img/prague-castle-2.jpg",
-    "alt": "Prague Castle on its hill seen across the Vltava from Charles Bridge",
-    "credit": "Godot13",
+    "src": "img/cruise-1.jpg",
+    "alt": "Passenger boats moored at a cobbled Vltava quay in Prague",
+    "credit": "ŠJů (cs:ŠJů)",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "link": "https://commons.wikimedia.org/wiki/File:Valencia_a_Poseidon.jpg"
+   },
+   {
+    "src": "img/cruise-2.jpg",
+    "alt": "Sightseeing boat on the Vltava with a bridge and the domed St Nicholas Church behind (summer)",
+    "credit": "Dietmar Rabich",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "link": "https://commons.wikimedia.org/wiki/File:Czech-2013-Prague-View_from_Charles_Bridge_of_Prague_Castle.jpg"
+    "link": "https://commons.wikimedia.org/wiki/File:Prag,_Tschech-Br%C3%BCcke_--_2019_--_6687.jpg"
    }
   ],
   "en": {
@@ -2071,6 +2139,15 @@ window.PLACES = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
     "link": "https://commons.wikimedia.org/wiki/File:Escape_Quest_-_The_Black_Widow_1.jpg",
     "sym": true
+   },
+   {
+    "src": "img/escape-2.jpg",
+    "alt": "Briefing room with red cushions at an escape room venue in Tampere, Finland (not Questerland)",
+    "credit": "JIP",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Interior_of_Getaway_Room_Escape.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -2155,6 +2232,14 @@ window.PLACES = [
     "license": "CC BY-SA 3.0 de",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
     "link": "https://commons.wikimedia.org/wiki/File:Pivovar_U_Fleku_Praha_(1).JPG"
+   },
+   {
+    "src": "img/beerhall-2.jpg",
+    "alt": "Courtyard of U Fleků brewery with a painted gable and tiled roofs",
+    "credit": "-wuppertaler",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:CZE_Prague,_U_Fleku_001.jpg"
    }
   ],
   "en": {
@@ -3600,13 +3685,20 @@ window.PLACES = [
   "max": 40,
   "images": [
    {
-    "src": "img/prague-castle-1.jpg",
-    "alt": "Aerial summer view of Prague Castle and St Vitus Cathedral above red rooftops",
-    "credit": "Diego Delso",
-    "license": "CC BY-SA 4.0",
-    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "link": "https://commons.wikimedia.org/wiki/File:Castillo_de_Praga,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_209.jpg",
-    "sym": true
+    "src": "img/nye-oblaca-1.jpg",
+    "alt": "Žižkov Television Tower lit up in white and red at night",
+    "credit": "Huhulenik",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEkov_Television_Tower_(11).jpg"
+   },
+   {
+    "src": "img/nye-oblaca-2.jpg",
+    "alt": "Prague city lights at dusk, seen from the Žižkov Television Tower",
+    "credit": "Huhulenik",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%C5%BDi%C5%BEkov_Television_Tower_(8).jpg"
    }
   ],
   "en": {
@@ -4061,6 +4153,14 @@ window.PLACES = [
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "link": "https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_M%C4%9Bln%C3%ADk.jpg"
+   },
+   {
+    "src": "img/winery-2.jpg",
+    "alt": "Large old wine barrels in the cellar of Mělník Chateau",
+    "credit": "Gortyna",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:M%C4%9Bln%C3%ADk_z%C3%A1mek_sklep.JPG"
    }
   ],
   "en": {
@@ -4231,13 +4331,20 @@ window.PLACES = [
   "max": 35,
   "images": [
    {
-    "src": "img/prague-castle-2.jpg",
-    "alt": "Prague Castle on its hill seen across the Vltava from Charles Bridge",
-    "credit": "Godot13",
+    "src": "img/nye-kampa-1.jpg",
+    "alt": "Na Kampě square covered in snow at night, with lit house fronts",
+    "credit": "Aktron",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Praha,_Mal%C3%A1_Strana,_Kampa,_n%C3%A1m%C4%9Bst%C3%AD_a_sn%C3%ADh.JPG"
+   },
+   {
+    "src": "img/nye-kampa-2.jpg",
+    "alt": "Na Kampě square with bare trees and cobblestones in low sun",
+    "credit": "Palickap",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-    "link": "https://commons.wikimedia.org/wiki/File:Czech-2013-Prague-View_from_Charles_Bridge_of_Prague_Castle.jpg",
-    "sym": true
+    "link": "https://commons.wikimedia.org/wiki/File:Praha,_Na_Kamp%C4%9B_(1).jpg"
    }
   ],
   "en": {
