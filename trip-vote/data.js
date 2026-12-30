@@ -288,9 +288,13 @@ window.PLACES = [
   "max": 20,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/karting-1.jpg",
+    "alt": "Indoor karting track in Wavre, Belgium (not CMKarting)",
+    "credit": "Le Sharkoïste",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Wavre_Indoor_Karting_-_2026-08-01.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -453,9 +457,12 @@ window.PLACES = [
   "max": 20,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/outlet-1.jpg",
+    "alt": "Lit entrance of the Prague airport outlet centre in the evening, under its Premium Outlet Prague Airport sign",
+    "credit": "Lucnom",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Premium_Outlet_Prague_Airport.jpg"
    }
   ],
   "en": {
@@ -1172,9 +1179,13 @@ window.PLACES = [
   "max": 20,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/bowling-1.jpg",
+    "alt": "Bowling balls on a return rack beside indoor lanes (not Bowling Manta)",
+    "credit": "Paradisus Bali",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Teens_Club_at_Paradisus_by_Meli%C3%A1_Bali.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -2053,9 +2064,13 @@ window.PLACES = [
   "max": 40,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/escape-1.jpg",
+    "alt": "A themed escape room with red armchairs and a chandelier (in the USA, not Questerland)",
+    "credit": "Hudson Bloom",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Escape_Quest_-_The_Black_Widow_1.jpg",
+    "sym": true
    }
   ],
   "en": {
