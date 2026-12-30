@@ -408,7 +408,7 @@ window.PLACES = [
     "jan3": "11:00-21:00 (regular hours)",
     "note": "The brewery's holiday notice changes only 24, 25 and 31 Dec and 1 Jan (no year shown); the other days show the regular pub hours."
    },
-   "price": "Mains about 215-355 CZK (goulash 295, svíčková 325), half-litre of beer 59-69 CZK (menu on the brewery's site, undated). Weekend brewery tour free; arranged weekday tour 150 CZK per person (4-20 people; children 6-15 free).",
+   "price": "Mains about 215-355 CZK (goulash 295 CZK, svíčková 325 CZK), half-litre of beer 59-69 CZK (menu on the brewery's site, undated). Weekend brewery tour free; arranged weekday tour 150 CZK per person (4-20 people; children 6-15 free).",
    "duration": "1-2 hours; tour about 40 minutes",
    "effort": "Easy",
    "summary": "A small village brewery with its own pub, north-west of Prague and so convenient for your base. Good for a relaxed lunch with fresh local beer.",
@@ -429,7 +429,7 @@ window.PLACES = [
     "jan3": "11:00-21:00 (horario habitual)",
     "note": "El aviso de fiestas de la cervecería solo cambia el 24, 25 y 31 de diciembre y el 1 de enero (no indica el año); los demás días muestran el horario habitual de la taberna."
    },
-   "price": "Platos fuertes unas 215-355 CZK (goulash 295, svíčková 325), medio litro de cerveza 59-69 CZK (carta en el sitio de la cervecería, sin fecha). Visita a la cervecería el fin de semana gratis; visita acordada entre semana 150 CZK por persona (de 4 a 20 personas; niños de 6 a 15 años gratis).",
+   "price": "Platos fuertes unas 215-355 CZK (goulash 295 CZK, svíčková 325 CZK), medio litro de cerveza 59-69 CZK (carta en el sitio de la cervecería, sin fecha). Visita a la cervecería el fin de semana gratis; visita acordada entre semana 150 CZK por persona (de 4 a 20 personas; niños de 6 a 15 años gratis).",
    "duration": "1-2 horas; la visita dura unos 40 minutos",
    "effort": "Fácil",
    "summary": "Una pequeña cervecería de pueblo con su propia taberna, al noroeste de Praga y por eso muy cómoda desde donde se alojan. Buena para un almuerzo tranquilo con cerveza local fresca.",
@@ -450,7 +450,7 @@ window.PLACES = [
     "jan3": "11:00-21:00 (horário normal)",
     "note": "O aviso de fim de ano da cervejaria só muda 24, 25 e 31 de dezembro e 1º de janeiro (sem indicar o ano); os outros dias mostram o horário normal do pub."
    },
-   "price": "Pratos principais cerca de 215-355 CZK (goulash 295, svíčková 325), meio litro de cerveja 59-69 CZK (cardápio no site da cervejaria, sem data). Tour pela cervejaria no fim de semana grátis; tour agendado em dia de semana 150 CZK por pessoa (de 4 a 20 pessoas; crianças de 6 a 15 anos não pagam).",
+   "price": "Pratos principais cerca de 215-355 CZK (goulash 295 CZK, svíčková 325 CZK), meio litro de cerveja 59-69 CZK (cardápio no site da cervejaria, sem data). Tour pela cervejaria no fim de semana grátis; tour agendado em dia de semana 150 CZK por pessoa (de 4 a 20 pessoas; crianças de 6 a 15 anos não pagam).",
    "duration": "1-2 horas; o tour dura cerca de 40 minutos",
    "effort": "Fácil",
    "summary": "Uma pequena cervejaria de vilarejo com pub próprio, a noroeste de Praga e por isso bem prática para quem está hospedado aí. Boa para um almoço tranquilo com cerveja local fresca.",
@@ -1055,7 +1055,7 @@ window.PLACES = [
     "jan3": "16:00-21:00",
     "note": "Official page: open every day 16:00-21:00, last entry 20:30. Season 16 Oct 2026 to 31 Jan 2027; closed 24 Dec."
    },
-   "price": "Adult: 30-31 Dec 370 CZK at the box office, 300 online. 1-3 Jan (holiday/weekend) 420 box office, 400 online. Family 2+2 online: 850 (30-31 Dec), 1200 (1-3 Jan).",
+   "price": "Adult: 30-31 Dec 370 CZK at the box office, 300 CZK online. 1-3 Jan (holiday/weekend) 420 CZK box office, 400 CZK online. Family 2+2 online: 850 CZK (30-31 Dec), 1200 CZK (1-3 Jan).",
    "duration": "About 1 hour or more (estimate)",
    "effort": "Easy outdoor walk",
    "summary": "An outdoor light trail by the Vltava telling the story of Emperor Charles IV with thousands of LED lights and sculptures, including a glowing Charles Bridge and crown.",
@@ -1076,7 +1076,7 @@ window.PLACES = [
     "jan3": "16:00-21:00",
     "note": "Página oficial: abierto todos los días de 16:00 a 21:00, último ingreso 20:30. Temporada del 16 de octubre de 2026 al 31 de enero de 2027; cerrado el 24 de diciembre."
    },
-   "price": "Adulto: 30 y 31 de diciembre, 370 CZK en taquilla y 300 en línea. Del 1 al 3 de enero (festivo/fin de semana), 420 en taquilla y 400 en línea. Familia 2+2 en línea: 850 (30 y 31 de diciembre), 1200 (del 1 al 3 de enero).",
+   "price": "Adulto: 30 y 31 de diciembre, 370 CZK en taquilla y 300 CZK en línea. Del 1 al 3 de enero (festivo/fin de semana), 420 CZK en taquilla y 400 CZK en línea. Familia 2+2 en línea: 850 CZK (30 y 31 de diciembre), 1200 CZK (del 1 al 3 de enero).",
    "duration": "Alrededor de 1 hora o más (estimado)",
    "effort": "Caminata fácil al aire libre",
    "summary": "Un recorrido de luces al aire libre junto al río Moldava que cuenta la historia del emperador Carlos IV con miles de luces LED y esculturas, incluidos un Puente de Carlos y una corona iluminados.",
@@ -1097,7 +1097,7 @@ window.PLACES = [
     "jan3": "16:00-21:00",
     "note": "Página oficial: aberto todos os dias das 16:00 às 21:00, última entrada 20:30. Temporada de 16/10/2026 a 31/1/2027; fechado em 24/12."
    },
-   "price": "Adulto: 30 e 31/12, 370 CZK na bilheteria e 300 on-line. De 1 a 3/1 (feriado/fim de semana), 420 na bilheteria e 400 on-line. Família 2+2 on-line: 850 (30 e 31/12), 1200 (1 a 3/1).",
+   "price": "Adulto: 30 e 31/12, 370 CZK na bilheteria e 300 CZK on-line. De 1 a 3/1 (feriado/fim de semana), 420 CZK na bilheteria e 400 CZK on-line. Família 2+2 on-line: 850 CZK (30 e 31/12), 1200 CZK (1 a 3/1).",
    "duration": "Cerca de 1 hora ou mais (estimativa)",
    "effort": "Caminhada fácil ao ar livre",
    "summary": "Um percurso de luzes ao ar livre às margens do rio Moldava que conta a história do imperador Carlos IV com milhares de luzes de LED e esculturas, incluindo uma Ponte Carlos e uma coroa iluminadas.",
@@ -1241,7 +1241,7 @@ window.PLACES = [
     "jan3": "11:00-24:00 (regular hours)",
     "note": "The holiday notice dated 1.12.2026 changes only 24, 25 and 31 Dec and 1 Jan; the other days show the regular hours. No closing time is given for 1 Jan."
    },
-   "price": "Per lane per hour (list valid from 1.9.2025): Dec 30 370 CZK 11:00-14:00, 470 CZK 14:00-17:00, 570 CZK from 17:00; Jan 1 (holiday rate) and Jan 2 490 CZK, 590 CZK from 17:00; Jan 3 490 CZK",
+   "price": "Per lane per hour (list valid from 1.9.2025): Dec 30 370 CZK (11:00-14:00), 470 CZK (14:00-17:00), 570 CZK from 17:00; Jan 1 (holiday rate) and Jan 2 490 CZK, 590 CZK from 17:00; Jan 3 490 CZK",
    "duration": "1-2 hours",
    "effort": "Light to moderate",
    "summary": "A six-lane bowling centre with a restaurant on the western side of Prague, handy by car from the north-west. It is open on the afternoon of New Year's Day.",
@@ -1262,7 +1262,7 @@ window.PLACES = [
     "jan3": "11:00-24:00 (horario habitual)",
     "note": "El aviso de festivos del 1.12.2026 solo cambia el 24, 25 y 31 de diciembre y el 1 de enero; los demás días muestran el horario habitual. No se indica hora de cierre para el 1 de enero."
    },
-   "price": "Por pista y por hora (lista vigente desde 1.9.2025): 30 de diciembre 370 CZK 11:00-14:00, 470 CZK 14:00-17:00, 570 CZK desde las 17:00; 1 de enero (tarifa de festivo) y 2 de enero 490 CZK, 590 CZK desde las 17:00; 3 de enero 490 CZK",
+   "price": "Por pista y por hora (lista vigente desde 1.9.2025): 30 de diciembre 370 CZK (11:00-14:00), 470 CZK (14:00-17:00), 570 CZK desde las 17:00; 1 de enero (tarifa de festivo) y 2 de enero 490 CZK, 590 CZK desde las 17:00; 3 de enero 490 CZK",
    "duration": "1-2 horas",
    "effort": "Ligero a moderado",
    "summary": "Una bolera de seis pistas con restaurante en el lado oeste de Praga, práctica para llegar en carro desde el noroeste. Abre la tarde de Año Nuevo.",
@@ -1283,7 +1283,7 @@ window.PLACES = [
     "jan3": "11:00-24:00 (horário normal)",
     "note": "O aviso de feriados de 1.12.2026 só muda 24, 25 e 31 de dezembro e 1º de janeiro; os outros dias mostram o horário normal. Não há horário de fechamento informado para 1º de janeiro."
    },
-   "price": "Por pista e por hora (tabela válida desde 1.9.2025): 30 de dezembro 370 CZK 11:00-14:00, 470 CZK 14:00-17:00, 570 CZK a partir das 17:00; 1º de janeiro (tarifa de feriado) e 2 de janeiro 490 CZK, 590 CZK a partir das 17:00; 3 de janeiro 490 CZK",
+   "price": "Por pista e por hora (tabela válida desde 1.9.2025): 30 de dezembro 370 CZK (11:00-14:00), 470 CZK (14:00-17:00), 570 CZK a partir das 17:00; 1º de janeiro (tarifa de feriado) e 2 de janeiro 490 CZK, 590 CZK a partir das 17:00; 3 de janeiro 490 CZK",
    "duration": "1-2 horas",
    "effort": "Leve a moderado",
    "summary": "Um boliche de seis pistas com restaurante no lado oeste de Praga, prático de carro para quem vem do noroeste. Abre na tarde do Ano-Novo.",
@@ -2261,7 +2261,7 @@ window.PLACES = [
     "jan3": "10:00-23:00",
     "note": "The official Christmas 2026 notice says it is closed on 24 Dec and keeps regular hours (daily 10:00-23:00) on all other days. No separate New Year's Eve programme or menu notice was found."
    },
-   "price": "Mains 309-389 CZK (goulash 309, pork knuckle 389), beer 99 CZK for 0.4 l (official 2026 menu). Aperitifs offered by the waiters are not free: 79 CZK each.",
+   "price": "Mains 309-389 CZK (goulash 309 CZK, pork knuckle 389 CZK), beer 99 CZK for 0.4 l (official 2026 menu). Aperitifs offered by the waiters are not free: 79 CZK each.",
    "duration": "1.5-2.5 hours",
    "effort": "Easy",
    "summary": "A famous Prague beer hall that brews its own beer, with several large halls and a garden. Lively and touristy, and roomy enough for a family group.",
@@ -2282,7 +2282,7 @@ window.PLACES = [
     "jan3": "10:00-23:00",
     "note": "El aviso oficial de Navidad 2026 dice que cierra el 24 de diciembre y mantiene el horario habitual (todos los días 10:00-23:00) los demás días. No se encontró un aviso aparte sobre programa o menú de Año Nuevo."
    },
-   "price": "Platos fuertes 309-389 CZK (goulash 309, codillo de cerdo 389), cerveza 99 CZK por 0,4 l (carta oficial de 2026). Los aperitivos que ofrecen los meseros no son gratis: 79 CZK cada uno.",
+   "price": "Platos fuertes 309-389 CZK (goulash 309 CZK, codillo de cerdo 389 CZK), cerveza 99 CZK por 0,4 l (carta oficial de 2026). Los aperitivos que ofrecen los meseros no son gratis: 79 CZK cada uno.",
    "duration": "1,5-2,5 horas",
    "effort": "Fácil",
    "summary": "Una famosa cervecería de Praga que elabora su propia cerveza, con varios salones grandes y un jardín. Animada y turística, con espacio de sobra para un grupo familiar.",
@@ -2303,7 +2303,7 @@ window.PLACES = [
     "jan3": "10:00-23:00",
     "note": "O aviso oficial de Natal de 2026 diz que a casa fecha em 24 de dezembro e mantém o horário normal (todos os dias 10:00-23:00) nos demais dias. Não foi encontrado aviso separado sobre programação ou cardápio de Réveillon."
    },
-   "price": "Pratos principais 309-389 CZK (goulash 309, joelho de porco 389), cerveja 99 CZK por 0,4 l (cardápio oficial de 2026). Os aperitivos oferecidos pelos garçons não são grátis: 79 CZK cada.",
+   "price": "Pratos principais 309-389 CZK (goulash 309 CZK, joelho de porco 389 CZK), cerveja 99 CZK por 0,4 l (cardápio oficial de 2026). Os aperitivos oferecidos pelos garçons não são grátis: 79 CZK cada.",
    "duration": "1,5-2,5 horas",
    "effort": "Fácil",
    "summary": "Uma famosa cervejaria de Praga que produz a própria cerveja, com vários salões grandes e um jardim. Animada e turística, com espaço de sobra para um grupo em família.",
@@ -3654,7 +3654,7 @@ window.PLACES = [
     "jan3": "Black Light Show 20:00-21:05",
     "note": "Dates listed on the official site. Box office 12:00-20:00 daily."
    },
-   "price": "650 CZK adult, 600 student, 500 child 3-10 (official price page)",
+   "price": "650 CZK adult, 600 CZK student, 500 CZK child 3-10 (official price page)",
    "duration": "65 minutes, no interval",
    "effort": "Easy, seated",
    "summary": "A non-verbal, interactive black light show with illusions and audience participation, suited to all ages and any language. It runs every day of your stay.",
@@ -3675,7 +3675,7 @@ window.PLACES = [
     "jan3": "Black Light Show 20:00-21:05",
     "note": "Fechas publicadas en el sitio oficial. Taquilla de 12:00 a 20:00 todos los días."
    },
-   "price": "650 CZK adulto, 600 estudiante, 500 niño de 3 a 10 años (página oficial de precios)",
+   "price": "650 CZK adulto, 600 CZK estudiante, 500 CZK niño de 3 a 10 años (página oficial de precios)",
    "duration": "65 minutos, sin intermedio",
    "effort": "Fácil, sentados",
    "summary": "Un espectáculo de teatro negro sin palabras e interactivo, con ilusiones y participación del público, para todas las edades y cualquier idioma. Hay función todos los días de su estadía.",
@@ -3696,7 +3696,7 @@ window.PLACES = [
     "jan3": "Black Light Show 20:00-21:05",
     "note": "Datas publicadas no site oficial. Bilheteria das 12:00 às 20:00 todos os dias."
    },
-   "price": "650 CZK adulto, 600 estudante, 500 criança de 3 a 10 anos (página oficial de preços)",
+   "price": "650 CZK adulto, 600 CZK estudante, 500 CZK criança de 3 a 10 anos (página oficial de preços)",
    "duration": "65 minutos, sem intervalo",
    "effort": "Fácil, sentados",
    "summary": "Um espetáculo de teatro negro sem palavras e interativo, com ilusões e participação do público, para todas as idades e qualquer idioma. Tem sessão todos os dias da estadia de vocês.",
