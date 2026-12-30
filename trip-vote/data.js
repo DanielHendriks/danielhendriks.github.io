@@ -312,9 +312,9 @@ window.PLACES = [
     "dec30": "10:00-22:00",
     "dec31": "10:00-17:00",
     "jan1": "closed",
-    "jan2": "not confirmed",
-    "jan3": "not confirmed",
-    "note": "Holiday hours published by the venue cover up to Jan 1. Standard hours for Saturday and Sunday (Jan 2-3): 10:00-22:00."
+    "jan2": "10:00-22:00",
+    "jan3": "10:00-22:00 (regular hours)",
+    "note": "30 Dec to 2 Jan come from the venue's own calendar. 3 Jan is the regular Sunday time."
    },
    "price": "Adult 10-minute ride 350 CZK (350-400 CZK for a reserved online time at weekends and holidays); balaclava 100 CZK (undated)",
    "duration": "About 1 hour including registration and one or two rides",
@@ -333,9 +333,9 @@ window.PLACES = [
     "dec30": "10:00-22:00",
     "dec31": "10:00-17:00",
     "jan1": "cerrado",
-    "jan2": "no confirmado",
-    "jan3": "no confirmado",
-    "note": "Los horarios festivos publicados por el local llegan hasta el 1 de enero. Horario normal de sábado y domingo (del 2 al 3 de enero): 10:00-22:00."
+    "jan2": "10:00-22:00",
+    "jan3": "10:00-22:00 (horario habitual)",
+    "note": "Del 30 de diciembre al 2 de enero, según el calendario del lugar. El 3 de enero es el horario habitual del domingo."
    },
    "price": "Vuelta de adulto de 10 minutos 350 CZK (350-400 CZK con horario reservado en línea en fines de semana y festivos); pasamontañas 100 CZK (sin fecha)",
    "duration": "Alrededor de 1 hora, con registro y una o dos tandas",
@@ -354,9 +354,9 @@ window.PLACES = [
     "dec30": "10:00-22:00",
     "dec31": "10:00-17:00",
     "jan1": "fechado",
-    "jan2": "não confirmado",
-    "jan3": "não confirmado",
-    "note": "Os horários de feriado publicados pelo local vão até 1º de janeiro. Horário normal de sábado e domingo (2 e 3 de janeiro): 10:00-22:00."
+    "jan2": "10:00-22:00",
+    "jan3": "10:00-22:00 (horário normal)",
+    "note": "De 30 de dezembro a 2 de janeiro, conforme o calendário do local. 3 de janeiro é o horário normal de domingo."
    },
    "price": "Bateria adulta de 10 minutos 350 CZK (350-400 CZK com horário reservado online em fins de semana e feriados); balaclava 100 CZK (sem data)",
    "duration": "Cerca de 1 hora, incluindo o cadastro e uma ou duas baterias",
@@ -401,14 +401,14 @@ window.PLACES = [
   "en": {
    "name": "Únětice Brewery and pub",
    "hours": {
-    "dec30": "not confirmed",
+    "dec30": "11:00-22:00 (regular hours)",
     "dec31": "11:00-18:00",
     "jan1": "closed",
-    "jan2": "not confirmed",
-    "jan3": "not confirmed",
-    "note": "31 Dec and 1 Jan come from the holiday notice on the official site (no year shown). Standard pub hours (not holiday-confirmed): Mon-Thu 11:00-22:00, Fri-Sat 11:00-23:00, Sun 11:00-21:00."
+    "jan2": "11:00-23:00 (regular hours)",
+    "jan3": "11:00-21:00 (regular hours)",
+    "note": "The brewery's holiday notice changes only 24, 25 and 31 Dec and 1 Jan (no year shown); the other days show the regular pub hours."
    },
-   "price": "Weekend brewery tour free; arranged weekday tour 150 CZK per person (4-20 people; children 6-15 free). Food and beer prices not checked.",
+   "price": "Mains about 215-355 CZK (goulash 295, svíčková 325), half-litre of beer 59-69 CZK (menu on the brewery's site, undated). Weekend brewery tour free; arranged weekday tour 150 CZK per person (4-20 people; children 6-15 free).",
    "duration": "1-2 hours; tour about 40 minutes",
    "effort": "Easy",
    "summary": "A small village brewery with its own pub, north-west of Prague and so convenient for your base. Good for a relaxed lunch with fresh local beer.",
@@ -417,19 +417,19 @@ window.PLACES = [
     "Traditional village pub",
     "Free tours normally Sat and Sun at 12:00"
    ],
-   "tip": "Book a table online on the official site. Ask whether the 12:00 tour runs on 2-3 Jan and whether English is possible (tour language is not stated); arranged tours are requested at vycep@unetickypivovar.cz. The driver should not drink."
+   "tip": "Book a table online on the official site. The free tour normally meets at 12:00 on Saturday and Sunday at the taproom, no booking needed; ask whether it runs on 2-3 Jan and whether English is possible (vycep@unetickypivovar.cz). The driver should not drink."
   },
   "es": {
    "name": "Cervecería y taberna de Únětice",
    "hours": {
-    "dec30": "no confirmado",
+    "dec30": "11:00-22:00 (horario habitual)",
     "dec31": "11:00-18:00",
     "jan1": "cerrado",
-    "jan2": "no confirmado",
-    "jan3": "no confirmado",
-    "note": "El 31 de diciembre y el 1 de enero salen del aviso de fiestas del sitio oficial (no indica el año). Horario habitual de la taberna (no confirmado para las fiestas): lunes a jueves 11:00-22:00, viernes y sábado 11:00-23:00, domingo 11:00-21:00."
+    "jan2": "11:00-23:00 (horario habitual)",
+    "jan3": "11:00-21:00 (horario habitual)",
+    "note": "El aviso de fiestas de la cervecería solo cambia el 24, 25 y 31 de diciembre y el 1 de enero (no indica el año); los demás días muestran el horario habitual de la taberna."
    },
-   "price": "Visita a la cervecería el fin de semana gratis; visita acordada entre semana 150 CZK por persona (de 4 a 20 personas; niños de 6 a 15 años gratis). No se revisaron los precios de comida ni de cerveza.",
+   "price": "Platos fuertes unas 215-355 CZK (goulash 295, svíčková 325), medio litro de cerveza 59-69 CZK (carta en el sitio de la cervecería, sin fecha). Visita a la cervecería el fin de semana gratis; visita acordada entre semana 150 CZK por persona (de 4 a 20 personas; niños de 6 a 15 años gratis).",
    "duration": "1-2 horas; la visita dura unos 40 minutos",
    "effort": "Fácil",
    "summary": "Una pequeña cervecería de pueblo con su propia taberna, al noroeste de Praga y por eso muy cómoda desde donde se alojan. Buena para un almuerzo tranquilo con cerveza local fresca.",
@@ -438,19 +438,19 @@ window.PLACES = [
     "Taberna de pueblo tradicional",
     "Visitas gratis normalmente sábados y domingos a las 12:00"
    ],
-   "tip": "Reserven mesa en línea en el sitio oficial. Pregunten si la visita de las 12:00 se hace el 2 y 3 de enero y si puede ser en inglés (no se indica el idioma); las visitas acordadas se piden a vycep@unetickypivovar.cz. Quien maneje no debe beber."
+   "tip": "Reserven mesa en línea en el sitio oficial. La visita gratis normalmente sale los sábados y domingos a las 12:00 desde el bar de la taberna, sin reserva; pregunten si se hace el 2 y 3 de enero y si puede ser en inglés (vycep@unetickypivovar.cz). Quien maneje no debe beber."
   },
   "pt": {
    "name": "Cervejaria e pub de Únětice",
    "hours": {
-    "dec30": "não confirmado",
+    "dec30": "11:00-22:00 (horário normal)",
     "dec31": "11:00-18:00",
     "jan1": "fechado",
-    "jan2": "não confirmado",
-    "jan3": "não confirmado",
-    "note": "31 de dezembro e 1º de janeiro vêm do aviso de fim de ano no site oficial (sem indicar o ano). Horário normal do pub (não confirmado para os feriados): segunda a quinta 11:00-22:00, sexta e sábado 11:00-23:00, domingo 11:00-21:00."
+    "jan2": "11:00-23:00 (horário normal)",
+    "jan3": "11:00-21:00 (horário normal)",
+    "note": "O aviso de fim de ano da cervejaria só muda 24, 25 e 31 de dezembro e 1º de janeiro (sem indicar o ano); os outros dias mostram o horário normal do pub."
    },
-   "price": "Tour pela cervejaria no fim de semana grátis; tour agendado em dia de semana 150 CZK por pessoa (de 4 a 20 pessoas; crianças de 6 a 15 anos não pagam). Preços de comida e cerveja não verificados.",
+   "price": "Pratos principais cerca de 215-355 CZK (goulash 295, svíčková 325), meio litro de cerveja 59-69 CZK (cardápio no site da cervejaria, sem data). Tour pela cervejaria no fim de semana grátis; tour agendado em dia de semana 150 CZK por pessoa (de 4 a 20 pessoas; crianças de 6 a 15 anos não pagam).",
    "duration": "1-2 horas; o tour dura cerca de 40 minutos",
    "effort": "Fácil",
    "summary": "Uma pequena cervejaria de vilarejo com pub próprio, a noroeste de Praga e por isso bem prática para quem está hospedado aí. Boa para um almoço tranquilo com cerveja local fresca.",
@@ -459,14 +459,14 @@ window.PLACES = [
     "Pub tradicional de vilarejo",
     "Tours gratuitos normalmente sábado e domingo às 12:00"
    ],
-   "tip": "Reservem mesa online no site oficial. Perguntem se o tour das 12:00 acontece em 2 e 3 de janeiro e se pode ser em inglês (o idioma não é informado); tours agendados são pedidos pelo e-mail vycep@unetickypivovar.cz. Quem for dirigir não deve beber."
+   "tip": "Reservem mesa online no site oficial. O tour grátis normalmente sai aos sábados e domingos às 12:00 do balcão do pub, sem reserva; perguntem se acontece em 2 e 3 de janeiro e se pode ser em inglês (vycep@unetickypivovar.cz). Quem for dirigir não deve beber."
   }
  },
  {
   "id": "outlet",
   "cat": "sights",
   "czName": "POP Airport (dříve Prague The Style Outlets)",
-  "status": "unconfirmed",
+  "status": "open",
   "url": "https://pop.cz/outlet/en",
   "lat": 50.12596,
   "lon": 14.28395,
@@ -493,17 +493,17 @@ window.PLACES = [
   "en": {
    "name": "POP Airport outlet (formerly Prague The Style Outlets)",
    "hours": {
-    "dec30": "not confirmed",
-    "dec31": "not confirmed",
-    "jan1": "not confirmed",
-    "jan2": "not confirmed",
-    "jan3": "not confirmed",
-    "note": "Standard hours: daily 10:00-20:00. No holiday hours found, and the official site refused automated access. On Jan 1 Czech law closes shops with over 200 m2 of sales area; smaller shops may open, but this is not confirmed here."
+    "dec30": "10:00-20:00 (regular hours)",
+    "dec31": "not confirmed (regular hours 10:00-20:00)",
+    "jan1": "closed",
+    "jan2": "10:00-20:00 (regular hours)",
+    "jan3": "10:00-20:00 (regular hours)",
+    "note": "The Czech tourist board's listing says daily 10:00-20:00 except New Year's Day, Easter Monday, 24 Dec from noon, 25 and 26 Dec. The outlet itself showed no holiday timetable, so it may close earlier on 31 Dec."
    },
    "price": "No entry fee listed; parking is free",
    "duration": "2-3 hours",
    "effort": "Easy walking",
-   "summary": "An outlet shopping centre in Tuchoměřice beside Prague airport, very close for anyone staying north-west of the city. Dec 30 or Jan 2-3 are safer choices than Jan 1.",
+   "summary": "An outlet shopping centre in Tuchoměřice beside Prague airport, very close for anyone staying north-west of the city. Go on 30 Dec or 2-3 Jan; it is closed on New Year's Day.",
    "highlights": [
     "Discounted brand stores",
     "Close to the airport",
@@ -514,17 +514,17 @@ window.PLACES = [
   "es": {
    "name": "Outlet POP Airport (antes Prague The Style Outlets)",
    "hours": {
-    "dec30": "no confirmado",
-    "dec31": "no confirmado",
-    "jan1": "no confirmado",
-    "jan2": "no confirmado",
-    "jan3": "no confirmado",
-    "note": "Horario normal: todos los días 10:00-20:00. No se encontraron horarios festivos y el sitio oficial rechazó el acceso automatizado. El 1 de enero la ley checa obliga a cerrar las tiendas con más de 200 m2 de superficie de venta; las más pequeñas pueden abrir, pero esto no está confirmado aquí."
+    "dec30": "10:00-20:00 (horario habitual)",
+    "dec31": "no confirmado (horario habitual 10:00-20:00)",
+    "jan1": "cerrado",
+    "jan2": "10:00-20:00 (horario habitual)",
+    "jan3": "10:00-20:00 (horario habitual)",
+    "note": "Según la oficina de turismo checa, abre todos los días 10:00-20:00 excepto Año Nuevo, lunes de Pascua, 24 de diciembre desde el mediodía, 25 y 26 de diciembre. El outlet no muestra un horario de fiestas, así que el 31 de diciembre podría cerrar antes."
    },
    "price": "No se indica cobro de entrada; el parqueadero es gratis",
    "duration": "2-3 horas",
    "effort": "Caminata fácil",
-   "summary": "Un centro comercial outlet en Tuchoměřice, junto al aeropuerto de Praga, muy cerca para quienes se alojan al noroeste de la ciudad. El 30 de diciembre o del 2 al 3 de enero son opciones más seguras que el 1 de enero.",
+   "summary": "Un centro comercial outlet en Tuchoměřice, junto al aeropuerto de Praga, muy cerca para quienes se alojan al noroeste de la ciudad. Vayan el 30 de diciembre o el 2 o 3 de enero; en Año Nuevo está cerrado.",
    "highlights": [
     "Tiendas de marca con descuento",
     "Cerca del aeropuerto",
@@ -535,17 +535,17 @@ window.PLACES = [
   "pt": {
    "name": "Outlet POP Airport (antigo Prague The Style Outlets)",
    "hours": {
-    "dec30": "não confirmado",
-    "dec31": "não confirmado",
-    "jan1": "não confirmado",
-    "jan2": "não confirmado",
-    "jan3": "não confirmado",
-    "note": "Horário normal: todos os dias, 10:00-20:00. Não encontrei horários de feriado, e o site oficial recusou o acesso automatizado. Em 1º de janeiro, a lei tcheca obriga o fechamento de lojas com mais de 200 m2 de área de vendas; as menores podem abrir, mas isso não está confirmado aqui."
+    "dec30": "10:00-20:00 (horário normal)",
+    "dec31": "não confirmado (horário normal 10:00-20:00)",
+    "jan1": "fechado",
+    "jan2": "10:00-20:00 (horário normal)",
+    "jan3": "10:00-20:00 (horário normal)",
+    "note": "Segundo o órgão de turismo tcheco, abre todos os dias 10:00-20:00, exceto Ano-Novo, segunda-feira de Páscoa, 24 de dezembro a partir do meio-dia, 25 e 26 de dezembro. O outlet não mostra horário de fim de ano, então pode fechar mais cedo em 31 de dezembro."
    },
    "price": "Não há cobrança de entrada informada; o estacionamento é gratuito",
    "duration": "2-3 horas",
    "effort": "Caminhada fácil",
-   "summary": "Um shopping outlet em Tuchoměřice, ao lado do aeroporto de Praga, bem perto de quem está hospedado a noroeste da cidade. 30 de dezembro ou 2 e 3 de janeiro são opções mais seguras que 1º de janeiro.",
+   "summary": "Um shopping outlet em Tuchoměřice, ao lado do aeroporto de Praga, bem perto de quem está hospedado a noroeste da cidade. Vão em 30 de dezembro ou 2 e 3 de janeiro; no Ano-Novo fica fechado.",
    "highlights": [
     "Lojas de marca com desconto",
     "Perto do aeroporto",
@@ -679,12 +679,12 @@ window.PLACES = [
   "en": {
    "name": "Slaný indoor pool and aquapark",
    "hours": {
-    "dec30": "17:00-22:00",
-    "dec31": "not confirmed",
-    "jan1": "not confirmed",
+    "dec30": "09:00-22:00",
+    "dec31": "09:00-14:00",
+    "jan1": "closed",
     "jan2": "not confirmed",
     "jan3": "not confirmed",
-    "note": "30 Dec follows the posted December timetable (Wednesday); no Christmas-holiday changes are announced. Standard December hours: Mon and Wed 17:00-22:00, Tue and Thu 14:00-22:00, Fri-Sun 09:00-22:00; public holidays run as weekends. No January timetable or New Year's Eve notice was found. Last ticket is sold 1 hour before closing. Phone +420 606 693 862."
+    "note": "30 Dec to 1 Jan come from the pool's official December 2026 poster. No January timetable was found; regular hours on Saturday and Sunday are 09:00-22:00. The last ticket is sold 1 hour before closing. Reception +420 606 614 565."
    },
    "price": "Adult 110 CZK for 1 hour, 180 CZK for 2 hours, 210 CZK all day (current website, undated)",
    "duration": "2-3 hours",
@@ -695,17 +695,17 @@ window.PLACES = [
     "25 m pool with five lanes",
     "Whirlpool and air massage beds"
    ],
-   "tip": "Phone ahead for 31 Dec to 3 Jan, ideally with a Czech speaker or a simple written question by email."
+   "tip": "Phone ahead for 2 and 3 January, ideally with a Czech speaker or a simple written question by email."
   },
   "es": {
    "name": "Piscina cubierta y parque acuático de Slaný",
    "hours": {
-    "dec30": "17:00-22:00",
-    "dec31": "no confirmado",
-    "jan1": "no confirmado",
+    "dec30": "09:00-22:00",
+    "dec31": "09:00-14:00",
+    "jan1": "cerrado",
     "jan2": "no confirmado",
     "jan3": "no confirmado",
-    "note": "El 30 de diciembre sigue el horario publicado para diciembre (miércoles); no se anuncian cambios por las fiestas. Horario habitual de diciembre: lunes y miércoles 17:00-22:00, martes y jueves 14:00-22:00, viernes a domingo 09:00-22:00; los festivos tienen horario de fin de semana. No se encontró un horario de enero ni un aviso para el 31 de diciembre. La última entrada se vende 1 hora antes del cierre. Teléfono +420 606 693 862."
+    "note": "Los horarios del 30 de diciembre al 1 de enero son del aviso oficial de diciembre de 2026. No se encontró el horario de enero; el habitual de sábado y domingo es 09:00-22:00. La última boleta se vende 1 hora antes del cierre. Recepción +420 606 614 565."
    },
    "price": "Adulto 110 CZK por 1 hora, 180 CZK por 2 horas, 210 CZK todo el día (sitio web actual, sin fecha)",
    "duration": "2-3 horas",
@@ -716,17 +716,17 @@ window.PLACES = [
     "Piscina de 25 m con cinco carriles",
     "Jacuzzi y camas de masaje con aire"
    ],
-   "tip": "Llamen antes de ir del 31 de diciembre al 3 de enero, idealmente con ayuda de alguien que hable checo, o envíen una pregunta sencilla por correo electrónico."
+   "tip": "Llamen antes de ir el 2 o el 3 de enero, idealmente con ayuda de alguien que hable checo, o envíen una pregunta sencilla por correo electrónico."
   },
   "pt": {
    "name": "Piscina coberta e parque aquático de Slaný",
    "hours": {
-    "dec30": "17:00-22:00",
-    "dec31": "não confirmado",
-    "jan1": "não confirmado",
+    "dec30": "09:00-22:00",
+    "dec31": "09:00-14:00",
+    "jan1": "fechado",
     "jan2": "não confirmado",
     "jan3": "não confirmado",
-    "note": "O dia 30 de dezembro segue o horário publicado para dezembro (quarta-feira); não há mudanças anunciadas para as festas. Horário habitual de dezembro: segunda e quarta 17:00-22:00, terça e quinta 14:00-22:00, sexta a domingo 09:00-22:00; nos feriados vale o horário de fim de semana. Não foi encontrado horário de janeiro nem aviso para a véspera de Ano-Novo. O último ingresso é vendido 1 hora antes do fechamento. Telefone +420 606 693 862."
+    "note": "Os horários de 30 de dezembro a 1º de janeiro são do cartaz oficial de dezembro de 2026. Não foi encontrado o horário de janeiro; o normal de sábado e domingo é 09:00-22:00. O último ingresso é vendido 1 hora antes do fechamento. Recepção +420 606 614 565."
    },
    "price": "Adulto 110 CZK por 1 hora, 180 CZK por 2 horas, 210 CZK o dia todo (site atual, sem data)",
    "duration": "2-3 horas",
@@ -737,7 +737,7 @@ window.PLACES = [
     "Piscina de 25 m com cinco raias",
     "Hidromassagem e camas de massagem com ar"
    ],
-   "tip": "Liguem antes para saber sobre os dias de 31 de dezembro a 3 de janeiro, de preferência com a ajuda de alguém que fale tcheco, ou enviem uma pergunta simples por e-mail."
+   "tip": "Liguem antes de ir em 2 ou 3 de janeiro, de preferência com a ajuda de alguém que fale tcheco, ou enviem uma pergunta simples por e-mail."
   }
  },
  {
@@ -1234,12 +1234,12 @@ window.PLACES = [
   "en": {
    "name": "Bowling Manta, Prague 6 (west)",
    "hours": {
-    "dec30": "not confirmed",
+    "dec30": "11:00-24:00 (regular hours)",
     "dec31": "closed",
     "jan1": "from 15:00",
-    "jan2": "not confirmed",
-    "jan3": "not confirmed",
-    "note": "Holiday notice dated 1.12.2026 covers Dec 31 and Jan 1; no closing time is given for Jan 1. Standard hours: Mon-Thu and Sun 11:00-24:00, Fri-Sat 11:00-01:00 (Dec 30 is a Wednesday, Jan 2 a Saturday, Jan 3 a Sunday)."
+    "jan2": "11:00-01:00 (regular hours)",
+    "jan3": "11:00-24:00 (regular hours)",
+    "note": "The holiday notice dated 1.12.2026 changes only 24, 25 and 31 Dec and 1 Jan; the other days show the regular hours. No closing time is given for 1 Jan."
    },
    "price": "Per lane per hour (list valid from 1.9.2025): Dec 30 370 CZK 11:00-14:00, 470 CZK 14:00-17:00, 570 CZK from 17:00; Jan 1 (holiday rate) and Jan 2 490 CZK, 590 CZK from 17:00; Jan 3 490 CZK",
    "duration": "1-2 hours",
@@ -1255,12 +1255,12 @@ window.PLACES = [
   "es": {
    "name": "Bowling Manta, Praga 6 (oeste)",
    "hours": {
-    "dec30": "no confirmado",
+    "dec30": "11:00-24:00 (horario habitual)",
     "dec31": "cerrado",
     "jan1": "desde las 15:00",
-    "jan2": "no confirmado",
-    "jan3": "no confirmado",
-    "note": "El aviso de festivos con fecha 1.12.2026 cubre el 31 de diciembre y el 1 de enero; no indica hora de cierre para el 1 de enero. Horario normal: lunes a jueves y domingo 11:00-24:00, viernes y sábado 11:00-01:00 (el 30 de diciembre es miércoles, el 2 de enero sábado y el 3 de enero domingo)."
+    "jan2": "11:00-01:00 (horario habitual)",
+    "jan3": "11:00-24:00 (horario habitual)",
+    "note": "El aviso de festivos del 1.12.2026 solo cambia el 24, 25 y 31 de diciembre y el 1 de enero; los demás días muestran el horario habitual. No se indica hora de cierre para el 1 de enero."
    },
    "price": "Por pista y por hora (lista vigente desde 1.9.2025): 30 de diciembre 370 CZK 11:00-14:00, 470 CZK 14:00-17:00, 570 CZK desde las 17:00; 1 de enero (tarifa de festivo) y 2 de enero 490 CZK, 590 CZK desde las 17:00; 3 de enero 490 CZK",
    "duration": "1-2 horas",
@@ -1276,12 +1276,12 @@ window.PLACES = [
   "pt": {
    "name": "Bowling Manta, Praga 6 (oeste)",
    "hours": {
-    "dec30": "não confirmado",
+    "dec30": "11:00-24:00 (horário normal)",
     "dec31": "fechado",
     "jan1": "a partir das 15:00",
-    "jan2": "não confirmado",
-    "jan3": "não confirmado",
-    "note": "O aviso de feriados datado de 1.12.2026 cobre 31 de dezembro e 1º de janeiro; não informa o horário de fechamento em 1º de janeiro. Horário normal: segunda a quinta e domingo 11:00-24:00, sexta e sábado 11:00-01:00 (30 de dezembro é quarta-feira, 2 de janeiro é sábado e 3 de janeiro é domingo)."
+    "jan2": "11:00-01:00 (horário normal)",
+    "jan3": "11:00-24:00 (horário normal)",
+    "note": "O aviso de feriados de 1.12.2026 só muda 24, 25 e 31 de dezembro e 1º de janeiro; os outros dias mostram o horário normal. Não há horário de fechamento informado para 1º de janeiro."
    },
    "price": "Por pista e por hora (tabela válida desde 1.9.2025): 30 de dezembro 370 CZK 11:00-14:00, 470 CZK 14:00-17:00, 570 CZK a partir das 17:00; 1º de janeiro (tarifa de feriado) e 2 de janeiro 490 CZK, 590 CZK a partir das 17:00; 3 de janeiro 490 CZK",
    "duration": "1-2 horas",
@@ -1328,14 +1328,14 @@ window.PLACES = [
   "en": {
    "name": "Červený Jelen restaurant",
    "hours": {
-    "dec30": "open, hours not confirmed",
+    "dec30": "11:30-23:00 (regular hours)",
     "dec31": "12:00-22:00",
-    "jan1": "open, hours not confirmed",
-    "jan2": "not confirmed",
-    "jan3": "not confirmed",
-    "note": "The official holiday page says it is open from Christmas Eve to New Year's Day and gives hours for 31 Dec. Standard hours (not holiday-confirmed): Mon-Fri 11:30-23:00, Sat 12:00-23:00, Sun 12:00-22:00."
+    "jan1": "open, tables offered at 13:00 and 18:00",
+    "jan2": "12:00-23:00 (regular hours)",
+    "jan3": "12:00-22:00 (regular hours)",
+    "note": "Online booking checked on 30 Dec, early morning. 31 Dec: 12:00 was free for 2 or 4 people; no tested time was free for 6. 1, 2 and 3 Jan: 13:00 and 18:00 were free for 6. The 31 Dec hours are from the official holiday page; exact hours for 1 Jan are not given."
    },
-   "price": "31 Dec booking deposit 300 CZK per person. Weekend sharing lunch 590 CZK, Sat-Sun 12:00-17:00 (undated). Main-course prices not checked.",
+   "price": "Mains about 425-545 CZK, larger cuts to share up to 735 CZK (menu on the official site, undated). Weekend sharing lunch 590 CZK, Sat-Sun 12:00-17:00. 31 Dec booking deposit 300 CZK per person.",
    "duration": "About 2 hours",
    "effort": "Easy",
    "summary": "A central Prague restaurant serving Czech classics with a strong focus on grilling, so it is more modern than a strictly traditional pub. It announces opening on both 31 Dec and 1 Jan.",
@@ -1349,14 +1349,14 @@ window.PLACES = [
   "es": {
    "name": "Restaurante Červený Jelen",
    "hours": {
-    "dec30": "abierto, horario no confirmado",
+    "dec30": "11:30-23:00 (horario habitual)",
     "dec31": "12:00-22:00",
-    "jan1": "abierto, horario no confirmado",
-    "jan2": "no confirmado",
-    "jan3": "no confirmado",
-    "note": "La página oficial de las fiestas dice que abre desde Nochebuena hasta Año Nuevo y da el horario del 31 de diciembre. Horario habitual (no confirmado para las fiestas): lunes a viernes 11:30-23:00, sábado 12:00-23:00, domingo 12:00-22:00."
+    "jan1": "abierto, mesas disponibles a las 13:00 y 18:00",
+    "jan2": "12:00-23:00 (horario habitual)",
+    "jan3": "12:00-22:00 (horario habitual)",
+    "note": "Reservas en línea revisadas el 30 de diciembre temprano. 31 de diciembre: a las 12:00 había mesa para 2 o 4 personas; para 6 no había en ninguna de las horas revisadas. 1, 2 y 3 de enero: había mesa para 6 a las 13:00 y 18:00. El horario del 31 es de la página oficial de fiestas; no se indica el horario exacto del 1 de enero."
    },
-   "price": "Depósito de reserva para el 31 de diciembre: 300 CZK por persona. Almuerzo para compartir de fin de semana 590 CZK, sábado y domingo 12:00-17:00 (sin fecha). No se revisaron los precios de los platos principales.",
+   "price": "Platos fuertes unas 425-545 CZK, cortes grandes para compartir hasta 735 CZK (carta en el sitio oficial, sin fecha). Almuerzo para compartir de fin de semana 590 CZK, sábado y domingo 12:00-17:00. Depósito de reserva para el 31 de diciembre: 300 CZK por persona.",
    "duration": "Unas 2 horas",
    "effort": "Fácil",
    "summary": "Un restaurante en el centro de Praga con clásicos checos y mucho protagonismo de la parrilla, así que es más moderno que una taberna estrictamente tradicional. Anuncia que abre tanto el 31 de diciembre como el 1 de enero.",
@@ -1370,14 +1370,14 @@ window.PLACES = [
   "pt": {
    "name": "Restaurante Červený Jelen",
    "hours": {
-    "dec30": "aberto, horário não confirmado",
+    "dec30": "11:30-23:00 (horário normal)",
     "dec31": "12:00-22:00",
-    "jan1": "aberto, horário não confirmado",
-    "jan2": "não confirmado",
-    "jan3": "não confirmado",
-    "note": "A página oficial de fim de ano diz que o restaurante abre da véspera de Natal até o Ano-Novo e informa o horário de 31 de dezembro. Horário normal (não confirmado para os feriados): segunda a sexta 11:30-23:00, sábado 12:00-23:00, domingo 12:00-22:00."
+    "jan1": "aberto, mesas disponíveis às 13:00 e 18:00",
+    "jan2": "12:00-23:00 (horário normal)",
+    "jan3": "12:00-22:00 (horário normal)",
+    "note": "Reservas online verificadas em 30 de dezembro cedo. 31 de dezembro: às 12:00 havia mesa para 2 ou 4 pessoas; para 6 não havia em nenhum dos horários testados. 1, 2 e 3 de janeiro: havia mesa para 6 às 13:00 e 18:00. O horário do dia 31 é da página oficial de fim de ano; o horário exato de 1º de janeiro não é informado."
    },
-   "price": "Sinal de reserva para 31 de dezembro: 300 CZK por pessoa. Almoço compartilhado de fim de semana 590 CZK, sábado e domingo 12:00-17:00 (sem data). Preços dos pratos principais não verificados.",
+   "price": "Pratos principais cerca de 425-545 CZK, cortes maiores para dividir até 735 CZK (cardápio no site oficial, sem data). Almoço compartilhado de fim de semana 590 CZK, sábado e domingo 12:00-17:00. Sinal de reserva para 31 de dezembro: 300 CZK por pessoa.",
    "duration": "Cerca de 2 horas",
    "effort": "Fácil",
    "summary": "Um restaurante no centro de Praga com clássicos tchecos e forte destaque para a grelha, então é mais moderno do que um pub estritamente tradicional. Anuncia que abre tanto em 31 de dezembro quanto em 1º de janeiro.",
@@ -1763,8 +1763,8 @@ window.PLACES = [
   "id": "beerspa",
   "cat": "relax",
   "czName": "Pivní lázně Bernard (Beer Spa Bernard)",
-  "status": "unconfirmed",
-  "url": "https://www.beerspabernard.com/",
+  "status": "open",
+  "url": "https://www.beerspabernard.com/en/reservation/beer-spa",
   "lat": 50.08892,
   "lon": 14.42347,
   "min": 25,
@@ -1782,12 +1782,12 @@ window.PLACES = [
   "en": {
    "name": "Bernard Beer Spa, Old Town",
    "hours": {
-    "dec30": "not confirmed",
-    "dec31": "not confirmed",
-    "jan1": "not confirmed",
-    "jan2": "not confirmed",
-    "jan3": "not confirmed",
-    "note": "Standard hours: daily 11:30-22:00 all year. No holiday notice was found for these dates. Phone support 09:00-20:00, +420 777 00 18 18."
+    "dec30": "open, fully booked online",
+    "dec31": "open, a few slots left",
+    "jan1": "open, a few slots left",
+    "jan2": "open, slots for up to 4 people",
+    "jan3": "open, many slots left",
+    "note": "From the spa's booking system on 30 Dec, early morning, for 60-minute baths. Free for up to 4 people: 31 Dec 11:00, 18:30 and 21:00; 1 Jan 12:30 and 21:00. For 5-6 people: 31 Dec 11:00 and 21:00; 1 Jan 21:00; none on 2 Jan. The branch depends on the time. Regular hours: daily 11:30-22:00. Phone 09:00-20:00, +420 777 00 18 18."
    },
    "price": "One tub for 1-2 people: 3,290 CZK for 60 minutes, 4,990 CZK for 90 minutes; two tubs for 3-4 people for 60 minutes: 5,890 CZK (current website, undated)",
    "duration": "60-90 minutes",
@@ -1803,12 +1803,12 @@ window.PLACES = [
   "es": {
    "name": "Spa de cerveza Bernard, Ciudad Vieja",
    "hours": {
-    "dec30": "no confirmado",
-    "dec31": "no confirmado",
-    "jan1": "no confirmado",
-    "jan2": "no confirmado",
-    "jan3": "no confirmado",
-    "note": "Horario habitual: todos los días de 11:30-22:00 durante todo el año. No se encontró ningún aviso de fiestas para estas fechas. Atención telefónica 09:00-20:00, +420 777 00 18 18."
+    "dec30": "abierto, sin cupos en línea",
+    "dec31": "abierto, quedan algunos cupos",
+    "jan1": "abierto, quedan algunos cupos",
+    "jan2": "abierto, cupos para hasta 4 personas",
+    "jan3": "abierto, quedan muchos cupos",
+    "note": "Según el sistema de reservas del spa, el 30 de diciembre temprano, para baños de 60 minutos. Libre para hasta 4 personas: 31 de diciembre 11:00, 18:30 y 21:00; 1 de enero 12:30 y 21:00. Para 5-6 personas: 31 de diciembre 11:00 y 21:00; 1 de enero 21:00; nada el 2 de enero. La sede depende de la hora. Horario habitual: todos los días 11:30-22:00. Teléfono 09:00-20:00, +420 777 00 18 18."
    },
    "price": "Una tina para 1-2 personas: 3.290 CZK por 60 minutos, 4.990 CZK por 90 minutos; dos tinas para 3-4 personas por 60 minutos: 5.890 CZK (sitio web actual, sin fecha)",
    "duration": "60-90 minutos",
@@ -1824,12 +1824,12 @@ window.PLACES = [
   "pt": {
    "name": "Spa de cerveja Bernard, Cidade Velha",
    "hours": {
-    "dec30": "não confirmado",
-    "dec31": "não confirmado",
-    "jan1": "não confirmado",
-    "jan2": "não confirmado",
-    "jan3": "não confirmado",
-    "note": "Horário habitual: diariamente das 11:30-22:00 o ano todo. Não foi encontrado nenhum aviso de fim de ano para estas datas. Atendimento por telefone 09:00-20:00, +420 777 00 18 18."
+    "dec30": "aberto, sem vagas online",
+    "dec31": "aberto, restam alguns horários",
+    "jan1": "aberto, restam alguns horários",
+    "jan2": "aberto, vagas para até 4 pessoas",
+    "jan3": "aberto, muitas vagas",
+    "note": "Conforme o sistema de reservas do spa em 30 de dezembro cedo, para banhos de 60 minutos. Livre para até 4 pessoas: 31 de dezembro 11:00, 18:30 e 21:00; 1º de janeiro 12:30 e 21:00. Para 5-6 pessoas: 31 de dezembro 11:00 e 21:00; 1º de janeiro 21:00; nada em 2 de janeiro. A unidade depende do horário. Horário normal: todos os dias 11:30-22:00. Telefone 09:00-20:00, +420 777 00 18 18."
    },
    "price": "Uma banheira para 1-2 pessoas: 3.290 CZK por 60 minutos, 4.990 CZK por 90 minutos; duas banheiras para 3-4 pessoas por 60 minutos: 5.890 CZK (site atual, sem data)",
    "duration": "60-90 minutos",
@@ -1874,14 +1874,14 @@ window.PLACES = [
   "en": {
    "name": "Vltava sightseeing cruise, 50 minutes (Prague Boats)",
    "hours": {
-    "dec30": "10:00 and 10:30 listed; evening version 16:00 and 16:20",
+    "dec30": "every 20-40 minutes, 10:00-21:00",
     "dec31": "New Year's Eve cruises listed at 17:00, 20:30, 22:00 and 23:00; daytime 50-minute cruise times not confirmed",
     "jan1": "runs daily; departure times not confirmed",
     "jan2": "runs daily; departure times not confirmed",
     "jan3": "runs daily; departure times not confirmed",
-    "note": "The operator says sightseeing cruises run every day, year-round. Dec 30 times come from its booking listing seen on Dec 29 and may not be the full timetable. The New Year's Eve page does not state the year; some of those cruises are sold out or cannot be booked online. Check times in the booking calendar."
+    "note": "30 Dec comes from the operator's live timetable, which only shows the current day. It says sightseeing cruises run every day, all year. The New Year's Eve page does not state the year; some of those cruises are sold out or cannot be booked online. Check the other days in the booking calendar."
    },
-   "price": "Adult 18 EUR, 16.20 EUR online; child 3-11 10.80 EUR online; under 3 free (an older 2023 winter article said from 350 CZK). New Year's Eve cruises are much dearer: the one price shown is from 339 EUR.",
+   "price": "Adult 450 CZK, 405 CZK online; child 3-11 270 CZK online; under 3 free. New Year's Eve cruises are much dearer: the one price shown is from 339 EUR.",
    "duration": "50 minutes",
    "effort": "Very easy: seated; stairs to the open upper deck",
    "summary": "A short river trip past Charles Bridge and below Prague Castle on a heated boat with panoramic windows. A good rest after walking the Old Town.",
@@ -1895,14 +1895,14 @@ window.PLACES = [
   "es": {
    "name": "Crucero turístico por el río Moldava, 50 minutos (Prague Boats)",
    "hours": {
-    "dec30": "salidas anunciadas a las 10:00 y 10:30; versión vespertina a las 16:00 y 16:20",
+    "dec30": "cada 20-40 minutos, 10:00-21:00",
     "dec31": "cruceros de Fin de Año anunciados a las 17:00, 20:30, 22:00 y 23:00; horarios diurnos del crucero de 50 minutos no confirmados",
     "jan1": "sale todos los días; horarios no confirmados",
     "jan2": "sale todos los días; horarios no confirmados",
     "jan3": "sale todos los días; horarios no confirmados",
-    "note": "La empresa indica que los cruceros turísticos salen todos los días, todo el año. Los horarios del 30 de diciembre vienen de su lista de reservas consultada el 29 de diciembre y pueden no ser el horario completo. La página de Fin de Año no indica el año; algunos de esos cruceros están agotados o no se pueden reservar en línea. Revisen los horarios en el calendario de reservas."
+    "note": "El 30 de diciembre sale del horario en vivo de la empresa, que solo muestra el día actual. Indica que los cruceros turísticos salen todos los días, todo el año. La página de Fin de Año no indica el año; algunos de esos cruceros están agotados o no se pueden reservar en línea. Revisen los demás días en el calendario de reservas."
    },
-   "price": "Adulto 18 EUR, 16,20 EUR en línea; niños de 3 a 11 años 10,80 EUR en línea; menores de 3 gratis (un artículo de invierno de 2023 indicaba desde 350 CZK). Los cruceros de Fin de Año son mucho más caros: el único precio publicado es desde 339 EUR.",
+   "price": "Adulto 450 CZK, 405 CZK en línea; niños de 3 a 11 años 270 CZK en línea; menores de 3 gratis. Los cruceros de Fin de Año son mucho más caros: el único precio publicado es desde 339 EUR.",
    "duration": "50 minutos",
    "effort": "Muy fácil: se va sentado; hay escaleras a la cubierta superior al aire libre",
    "summary": "Un paseo corto por el río junto al Puente de Carlos y bajo el Castillo de Praga, en un barco con calefacción y ventanas panorámicas. Un buen descanso después de caminar por la Ciudad Vieja.",
@@ -1916,14 +1916,14 @@ window.PLACES = [
   "pt": {
    "name": "Cruzeiro turístico pelo rio Vltava, 50 minutos (Prague Boats)",
    "hours": {
-    "dec30": "saídas anunciadas às 10:00 e 10:30; versão do fim da tarde às 16:00 e 16:20",
+    "dec30": "a cada 20-40 minutos, 10:00-21:00",
     "dec31": "cruzeiros de Réveillon anunciados às 17:00, 20:30, 22:00 e 23:00; horários diurnos do cruzeiro de 50 minutos não confirmados",
     "jan1": "sai todos os dias; horários não confirmados",
     "jan2": "sai todos os dias; horários não confirmados",
     "jan3": "sai todos os dias; horários não confirmados",
-    "note": "A empresa informa que os cruzeiros turísticos saem todos os dias, o ano inteiro. Os horários de 30 de dezembro vêm da lista de reservas dela, consultada em 29 de dezembro, e podem não ser a grade completa. A página de Réveillon não informa o ano; alguns desses cruzeiros estão esgotados ou não podem ser reservados online. Confiram os horários no calendário de reservas."
+    "note": "30 de dezembro vem da grade ao vivo da empresa, que só mostra o dia atual. Ela informa que os cruzeiros turísticos saem todos os dias, o ano inteiro. A página de Réveillon não informa o ano; alguns desses cruzeiros estão esgotados ou não podem ser reservados online. Confiram os outros dias no calendário de reservas."
    },
-   "price": "Adulto 18 EUR, 16,20 EUR online; criança de 3 a 11 anos 10,80 EUR online; menores de 3 não pagam (um artigo de inverno de 2023 indicava a partir de 350 CZK). Os cruzeiros de Réveillon são bem mais caros: o único preço publicado é a partir de 339 EUR.",
+   "price": "Adulto 450 CZK, 405 CZK online; criança de 3 a 11 anos 270 CZK online; menores de 3 não pagam. Os cruzeiros de Réveillon são bem mais caros: o único preço publicado é a partir de 339 EUR.",
    "duration": "50 minutos",
    "effort": "Muito fácil: passeio sentado; há escadas para o deque superior aberto",
    "summary": "Um passeio curto pelo rio, passando pela Ponte Carlos e abaixo do Castelo de Praga, em um barco aquecido com janelas panorâmicas. Um bom descanso depois de caminhar pela Cidade Velha.",
@@ -2124,7 +2124,7 @@ window.PLACES = [
   "id": "escape",
   "cat": "active",
   "czName": "Questerland - únikové hry",
-  "status": "unconfirmed",
+  "status": "open",
   "url": "https://questerland.cz/en/",
   "lat": 50.07764,
   "lon": 14.4426,
@@ -2153,14 +2153,14 @@ window.PLACES = [
   "en": {
    "name": "Questerland escape rooms (English)",
    "hours": {
-    "dec30": "not confirmed",
-    "dec31": "not confirmed",
-    "jan1": "not confirmed",
-    "jan2": "not confirmed",
-    "jan3": "not confirmed",
-    "note": "Standard hours: every day 10:00-22:00. The site lists no holiday exceptions, so check that your date and time can be booked."
+    "dec30": "games 09:45-22:30, few slots left",
+    "dec31": "games 09:45-13:00, few slots left",
+    "jan1": "games 16:00-22:30",
+    "jan2": "games 09:45-22:30",
+    "jan3": "games 09:45-22:30",
+    "note": "Start times still free across the five rooms in the booking calendar on 30 Dec, early morning. On 31 Dec only a few starts up to 13:00 were left; 2 and 3 Jan had the most choice."
    },
-   "price": "From 1,690-1,790 CZK per team, not per person (undated)",
+   "price": "From 2,190-2,290 CZK per team on these dates, not per person (booking calendar, 30 Dec); rooms take 2-5 or 2-6 players",
    "duration": "60 minutes per game; allow about 1-1.5 hours",
    "effort": "Low physical effort; puzzle solving",
    "summary": "Five themed escape rooms near the city centre, all playable in English or Czech. I found no indoor Prague escape room that clearly offers Spanish.",
@@ -2174,14 +2174,14 @@ window.PLACES = [
   "es": {
    "name": "Salas de escape Questerland (en inglés)",
    "hours": {
-    "dec30": "no confirmado",
-    "dec31": "no confirmado",
-    "jan1": "no confirmado",
-    "jan2": "no confirmado",
-    "jan3": "no confirmado",
-    "note": "Horario normal: todos los días de 10:00-22:00. El sitio no indica excepciones por festivos, así que comprueben que se pueda reservar su fecha y hora."
+    "dec30": "juegos 09:45-22:30, quedan pocos cupos",
+    "dec31": "juegos 09:45-13:00, quedan pocos cupos",
+    "jan1": "juegos 16:00-22:30",
+    "jan2": "juegos 09:45-22:30",
+    "jan3": "juegos 09:45-22:30",
+    "note": "Horas de inicio aún libres entre las cinco salas en el calendario de reservas, el 30 de diciembre temprano. El 31 solo quedaban unas pocas hasta las 13:00; el 2 y el 3 de enero había más opciones."
    },
-   "price": "Desde 1.690-1.790 CZK por equipo, no por persona (sin fecha)",
+   "price": "Desde 2.190-2.290 CZK por equipo en estas fechas, no por persona (calendario de reservas, 30 de diciembre); salas para 2-5 o 2-6 jugadores",
    "duration": "60 minutos por juego; calculen entre 1 y 1,5 horas",
    "effort": "Poco esfuerzo físico; resolución de acertijos",
    "summary": "Cinco salas de escape temáticas cerca del centro, todas disponibles en inglés o checo. No encontré ninguna sala de escape bajo techo en Praga que ofrezca claramente español.",
@@ -2195,14 +2195,14 @@ window.PLACES = [
   "pt": {
    "name": "Salas de fuga Questerland (em inglês)",
    "hours": {
-    "dec30": "não confirmado",
-    "dec31": "não confirmado",
-    "jan1": "não confirmado",
-    "jan2": "não confirmado",
-    "jan3": "não confirmado",
-    "note": "Horário normal: todos os dias, 10:00-22:00. O site não informa exceções de feriado, então confiram se dá para reservar a data e o horário desejados."
+    "dec30": "jogos 09:45-22:30, poucas vagas",
+    "dec31": "jogos 09:45-13:00, poucas vagas",
+    "jan1": "jogos 16:00-22:30",
+    "jan2": "jogos 09:45-22:30",
+    "jan3": "jogos 09:45-22:30",
+    "note": "Horários de início ainda livres nas cinco salas no calendário de reservas, em 30 de dezembro cedo. No dia 31 restavam só alguns até as 13:00; 2 e 3 de janeiro tinham mais opções."
    },
-   "price": "A partir de 1.690-1.790 CZK por equipe, não por pessoa (sem data)",
+   "price": "A partir de 2.190-2.290 CZK por equipe nessas datas, não por pessoa (calendário de reservas, 30 de dezembro); salas para 2-5 ou 2-6 jogadores",
    "duration": "60 minutos por jogo; reservem cerca de 1 a 1,5 hora",
    "effort": "Pouco esforço físico; resolução de enigmas",
    "summary": "Cinco salas de fuga temáticas perto do centro, todas disponíveis em inglês ou tcheco. Não encontrei nenhuma sala de fuga em ambiente fechado em Praga que ofereça claramente espanhol.",
@@ -2252,7 +2252,7 @@ window.PLACES = [
     "jan3": "10:00-23:00",
     "note": "The official Christmas 2026 notice says it is closed on 24 Dec and keeps regular hours (daily 10:00-23:00) on all other days. No separate New Year's Eve programme or menu notice was found."
    },
-   "price": "No entry fee mentioned; food and drink prices not checked",
+   "price": "Mains 309-389 CZK (goulash 309, pork knuckle 389), beer 99 CZK for 0.4 l (official 2026 menu). Aperitifs offered by the waiters are not free: 79 CZK each.",
    "duration": "1.5-2.5 hours",
    "effort": "Easy",
    "summary": "A famous Prague beer hall that brews its own beer, with several large halls and a garden. Lively and touristy, and roomy enough for a family group.",
@@ -2273,7 +2273,7 @@ window.PLACES = [
     "jan3": "10:00-23:00",
     "note": "El aviso oficial de Navidad 2026 dice que cierra el 24 de diciembre y mantiene el horario habitual (todos los días 10:00-23:00) los demás días. No se encontró un aviso aparte sobre programa o menú de Año Nuevo."
    },
-   "price": "No se menciona cobro de entrada; no se revisaron los precios de comida y bebida",
+   "price": "Platos fuertes 309-389 CZK (goulash 309, codillo de cerdo 389), cerveza 99 CZK por 0,4 l (carta oficial de 2026). Los aperitivos que ofrecen los meseros no son gratis: 79 CZK cada uno.",
    "duration": "1,5-2,5 horas",
    "effort": "Fácil",
    "summary": "Una famosa cervecería de Praga que elabora su propia cerveza, con varios salones grandes y un jardín. Animada y turística, con espacio de sobra para un grupo familiar.",
@@ -2294,7 +2294,7 @@ window.PLACES = [
     "jan3": "10:00-23:00",
     "note": "O aviso oficial de Natal de 2026 diz que a casa fecha em 24 de dezembro e mantém o horário normal (todos os dias 10:00-23:00) nos demais dias. Não foi encontrado aviso separado sobre programação ou cardápio de Réveillon."
    },
-   "price": "Nenhuma taxa de entrada é mencionada; preços de comida e bebida não verificados",
+   "price": "Pratos principais 309-389 CZK (goulash 309, joelho de porco 389), cerveja 99 CZK por 0,4 l (cardápio oficial de 2026). Os aperitivos oferecidos pelos garçons não são grátis: 79 CZK cada.",
    "duration": "1,5-2,5 horas",
    "effort": "Fácil",
    "summary": "Uma famosa cervejaria de Praga que produz a própria cerveja, com vários salões grandes e um jardim. Animada e turística, com espaço de sobra para um grupo em família.",
@@ -2530,10 +2530,10 @@ window.PLACES = [
     "jan3": "La bohème 19:00",
     "note": "'Closed' means no La bohème that day. Other options: 30 Dec Nutcracker ballet 15:00 and 19:00 (only 2 and 1 tickets left), Die Zauberflöte sold out. 1 Jan Hänsel und Gretel 17:00 (State Opera) or The Bartered Bride 17:00 (National Theatre), tickets available. 2 Jan Nutcracker sold out. La bohème is sung in Italian with English surtitles."
    },
-   "price": "31 Dec: 790-1990 CZK. 3 Jan: 490-1490 CZK (ticket reseller listing).",
+   "price": "Seats still free: 31 Dec 1,190-1,590 CZK, 3 Jan 490-1,490 CZK (official box office, 30 Dec).",
    "duration": "2 hours 15 minutes with one 20-minute interval",
    "effort": "Easy, seated",
-   "summary": "Puccini's love story of young artists in Paris at the State Opera house. Tickets were still on sale; a reseller showed under 10% of seats left for 31 Dec and under 25% for 3 Jan.",
+   "summary": "Puccini's love story of young artists in Paris at the State Opera house. On the morning of 30 Dec only 7 single seats were left for 31 Dec, but 124 for 3 Jan, many side by side.",
    "highlights": [
     "Famous Puccini score",
     "Ornate historic opera house",
@@ -2551,10 +2551,10 @@ window.PLACES = [
     "jan3": "La bohème 19:00",
     "note": "'Cerrado' significa que ese día no hay La bohème. Otras opciones: 30 de diciembre, ballet Cascanueces 15:00 y 19:00 (solo quedan 2 y 1 boletas), Die Zauberflöte (La flauta mágica) agotada. 1 de enero, Hänsel und Gretel 17:00 (Ópera Estatal) o La novia vendida 17:00 (Teatro Nacional), con boletas disponibles. 2 de enero, Cascanueces agotado. La bohème se canta en italiano con sobretítulos en inglés."
    },
-   "price": "31 de diciembre: 790-1990 CZK. 3 de enero: 490-1490 CZK (según un revendedor).",
+   "price": "Sillas aún libres: 31 de diciembre 1.190-1.590 CZK, 3 de enero 490-1.490 CZK (taquilla oficial, 30 de diciembre).",
    "duration": "2 horas 15 minutos con un intermedio de 20 minutos",
    "effort": "Fácil, sentados",
-   "summary": "La historia de amor de Puccini sobre jóvenes artistas en París, en la Ópera Estatal. Todavía había boletas a la venta; un revendedor indicaba menos del 10% de las sillas libres para el 31 de diciembre y menos del 25% para el 3 de enero.",
+   "summary": "La historia de amor de Puccini sobre jóvenes artistas en París, en la Ópera Estatal. En la mañana del 30 de diciembre solo quedaban 7 sillas sueltas para el 31, pero 124 para el 3 de enero, muchas juntas.",
    "highlights": [
     "La famosa música de Puccini",
     "Un teatro de ópera histórico y muy ornamentado",
@@ -2572,10 +2572,10 @@ window.PLACES = [
     "jan3": "La bohème 19:00",
     "note": "'Fechado' significa que não há La bohème nesse dia. Outras opções: 30/12, balé O Quebra-Nozes 15:00 e 19:00 (restam só 2 e 1 ingressos), Die Zauberflöte (A Flauta Mágica) esgotada. 1/1, Hänsel und Gretel 17:00 (Ópera Estatal) ou A Noiva Vendida 17:00 (Teatro Nacional), com ingressos disponíveis. 2/1, O Quebra-Nozes esgotado. La bohème é cantada em italiano com legendas em inglês."
    },
-   "price": "31/12: 790-1990 CZK. 3/1: 490-1490 CZK (segundo um revendedor).",
+   "price": "Lugares ainda livres: 31 de dezembro 1.190-1.590 CZK, 3 de janeiro 490-1.490 CZK (bilheteria oficial, 30 de dezembro).",
    "duration": "2 horas e 15 minutos com um intervalo de 20 minutos",
    "effort": "Fácil, sentados",
-   "summary": "A história de amor de Puccini sobre jovens artistas em Paris, na Ópera Estatal. Ainda havia ingressos à venda; um revendedor mostrava menos de 10% dos lugares livres para 31/12 e menos de 25% para 3/1.",
+   "summary": "A história de amor de Puccini sobre jovens artistas em Paris, na Ópera Estatal. Na manhã de 30 de dezembro restavam só 7 lugares avulsos para o dia 31, mas 124 para 3 de janeiro, muitos lado a lado.",
    "highlights": [
     "A famosa música de Puccini",
     "Casa de ópera histórica e ricamente decorada",
@@ -2796,7 +2796,7 @@ window.PLACES = [
     "dec31": "09:00-21:00",
     "jan1": "12:00-22:30",
     "jan2": "09:00-22:30",
-    "jan3": "not confirmed",
+    "jan3": "09:00-22:30 (regular hours)",
     "note": "From the official 2026 Christmas timetable for the whole centre (30 Dec 07:00-22:30, 31 Dec 07:00-21:00, 1 Jan 12:00-22:30, 2 Jan 07:00-22:30), combined with the sauna world's usual 09:00 opening. Standard sauna world hours, including for 3 Jan: 09:00-22:30. Phone +420 733 141 630."
    },
    "price": "Adult sauna and water world: 475-550 CZK for 90 minutes, 545-620 CZK for 120 minutes, depending on day and time (undated price list; holiday rate is stated inconsistently)",
@@ -2817,7 +2817,7 @@ window.PLACES = [
     "dec31": "09:00-21:00",
     "jan1": "12:00-22:30",
     "jan2": "09:00-22:30",
-    "jan3": "no confirmado",
+    "jan3": "09:00-22:30 (horario habitual)",
     "note": "Según el horario oficial de Navidad 2026 para todo el centro (30 dic 07:00-22:30, 31 dic 07:00-21:00, 1 ene 12:00-22:30, 2 ene 07:00-22:30), combinado con la apertura habitual del área de saunas a las 09:00. Horario habitual del área de saunas, también para el 3 de enero: 09:00-22:30. Teléfono +420 733 141 630."
    },
    "price": "Adulto, saunas y área de agua: 475-550 CZK por 90 minutos, 545-620 CZK por 120 minutos, según el día y la hora (lista de precios sin fecha; la tarifa de festivos aparece de forma contradictoria)",
@@ -2838,7 +2838,7 @@ window.PLACES = [
     "dec31": "09:00-21:00",
     "jan1": "12:00-22:30",
     "jan2": "09:00-22:30",
-    "jan3": "não confirmado",
+    "jan3": "09:00-22:30 (horário normal)",
     "note": "Com base no horário oficial de Natal de 2026 para o centro todo (30 dez 07:00-22:30, 31 dez 07:00-21:00, 1º jan 12:00-22:30, 2 jan 07:00-22:30), combinado com a abertura habitual da área de saunas às 09:00. Horário habitual da área de saunas, inclusive para 3 de janeiro: 09:00-22:30. Telefone +420 733 141 630."
    },
    "price": "Adulto, saunas e área aquática: 475-550 CZK por 90 minutos, 545-620 CZK por 120 minutos, conforme o dia e o horário (tabela sem data; o preço de feriado aparece de forma contraditória)",
@@ -3075,9 +3075,9 @@ window.PLACES = [
     "jan1": "New Year's Concert 15:00 and 19:30",
     "jan2": "closed",
     "jan3": "closed",
-    "note": "'Closed' means this concert is not on that day. Tchaikovsky Violin Concerto and Symphony No. 5, conductor Tomáš Netopil, violin Roman Patočka. Availability was not visible. Alternative: Czech Philharmonic at the Rudolfinum, 31 Dec 15:00, 1 Jan 15:00 and 20:00."
+    "note": "'Closed' means this concert is not on that day. Tchaikovsky Violin Concerto and Symphony No. 5, conductor Tomáš Netopil, violin Roman Patočka. On the morning of 30 Dec, 98 seats were free for 15:00 and 79 for 19:30; seats side by side were almost only in the organ gallery. Alternative: Czech Philharmonic at the Rudolfinum, 31 Dec 15:00, 1 Jan 15:00 and 20:00."
    },
-   "price": "From about 600 CZK (reseller price for 15:00; official price not seen)",
+   "price": "Free seats 600-1,500 CZK, organ gallery 600 CZK (official box office, 30 Dec)",
    "duration": "About 2 hours",
    "effort": "Easy, seated",
    "summary": "Prague's city orchestra opens 2027 with an all-Tchaikovsky programme in the Art Nouveau Smetana Hall. No Czech needed.",
@@ -3096,9 +3096,9 @@ window.PLACES = [
     "jan1": "Concierto de Año Nuevo 15:00 y 19:30",
     "jan2": "cerrado",
     "jan3": "cerrado",
-    "note": "'Cerrado' significa que este concierto no se presenta ese día. Concierto para violín y Sinfonía n.º 5 de Chaikovski, director Tomáš Netopil, violín Roman Patočka. No se veía la disponibilidad. Alternativa: Filarmónica Checa en el Rudolfinum, 31 de diciembre 15:00, 1 de enero 15:00 y 20:00."
+    "note": "'Cerrado' significa que este concierto no se presenta ese día. Concierto para violín y Sinfonía n.º 5 de Chaikovski, director Tomáš Netopil, violín Roman Patočka. En la mañana del 30 de diciembre había 98 sillas libres para las 15:00 y 79 para las 19:30; sillas juntas, casi solo en la tribuna del órgano. Alternativa: Filarmónica Checa en el Rudolfinum, 31 de diciembre 15:00, 1 de enero 15:00 y 20:00."
    },
-   "price": "Desde unas 600 CZK (precio de un revendedor para las 15:00; no vimos el precio oficial)",
+   "price": "Sillas libres 600-1.500 CZK, tribuna del órgano 600 CZK (taquilla oficial, 30 de diciembre)",
    "duration": "Alrededor de 2 horas",
    "effort": "Fácil, sentados",
    "summary": "La orquesta de la ciudad de Praga abre 2027 con un programa dedicado a Chaikovski en la sala Smetana, de estilo art nouveau. No hace falta saber checo.",
@@ -3117,9 +3117,9 @@ window.PLACES = [
     "jan1": "Concerto de Ano-Novo 15:00 e 19:30",
     "jan2": "fechado",
     "jan3": "fechado",
-    "note": "'Fechado' significa que este concerto não acontece nesse dia. Concerto para violino e Sinfonia n.º 5 de Tchaikovsky, regência de Tomáš Netopil, violino Roman Patočka. A disponibilidade não estava visível. Alternativa: Filarmônica Tcheca no Rudolfinum, 31/12 às 15:00, 1/1 às 15:00 e 20:00."
+    "note": "'Fechado' significa que este concerto não acontece nesse dia. Concerto para violino e Sinfonia n.º 5 de Tchaikovsky, regência de Tomáš Netopil, violino Roman Patočka. Na manhã de 30 de dezembro havia 98 lugares livres às 15:00 e 79 às 19:30; lugares lado a lado, quase só na galeria do órgão. Alternativa: Filarmônica Tcheca no Rudolfinum, 31/12 às 15:00, 1/1 às 15:00 e 20:00."
    },
-   "price": "A partir de cerca de 600 CZK (preço de um revendedor para as 15:00; não vimos o preço oficial)",
+   "price": "Lugares livres 600-1.500 CZK, galeria do órgão 600 CZK (bilheteria oficial, 30 de dezembro)",
    "duration": "Cerca de 2 horas",
    "effort": "Fácil, sentados",
    "summary": "A orquestra da cidade de Praga abre 2027 com um programa só de Tchaikovsky na Sala Smetana, em estilo art nouveau. Não precisa saber tcheco.",
@@ -3706,7 +3706,7 @@ window.PLACES = [
    "hours": {
     "dec30": "no event",
     "dec31": "from 19:00, first course 20:00",
-    "jan1": "not confirmed",
+    "jan1": "no event",
     "jan2": "no event",
     "jan3": "no event",
     "note": "Seats left are not shown. The view of fireworks depends on private fireworks and the weather; there is no city display."
@@ -3727,7 +3727,7 @@ window.PLACES = [
    "hours": {
     "dec30": "sin evento",
     "dec31": "desde las 19:00, primer plato a las 20:00",
-    "jan1": "sin confirmar",
+    "jan1": "sin evento",
     "jan2": "sin evento",
     "jan3": "sin evento",
     "note": "No se muestra cuántos cupos quedan. La vista de los fuegos artificiales depende de la pirotecnia particular y del clima; no hay espectáculo municipal."
@@ -3748,7 +3748,7 @@ window.PLACES = [
    "hours": {
     "dec30": "sem evento",
     "dec31": "a partir das 19:00, primeiro prato às 20:00",
-    "jan1": "não confirmado",
+    "jan1": "sem evento",
     "jan2": "sem evento",
     "jan3": "sem evento",
     "note": "Não é informado quantos lugares restam. A vista dos fogos depende de fogos particulares e do tempo; não há show da prefeitura."
@@ -4414,7 +4414,7 @@ window.PLACES = [
  {
   "id": "brandys",
   "czName": "Zámek Brandýs nad Labem",
-  "status": "unconfirmed",
+  "status": "open",
   "url": "https://www.brandysko.cz/zamek-brandys-nad-labem/d-6307",
   "lat": 50.18725,
   "lon": 14.66656,
@@ -4441,14 +4441,14 @@ window.PLACES = [
   "en": {
    "name": "Brandýs nad Labem Chateau",
    "hours": {
-    "dec30": "not confirmed",
-    "dec31": "not confirmed",
+    "dec30": "Christmas exhibition 10:00-18:00",
+    "dec31": "Christmas exhibition 10:00-18:00",
     "jan1": "not confirmed",
-    "jan2": "not confirmed",
-    "jan3": "not confirmed",
-    "note": "Standard November-March hours, not confirmed for these dates: tours on weekdays except Monday at 11:00 and 14:00, weekends hourly 10:00-16:00. These come from the official site as shown in a search excerpt; the official pages could not be opened directly. Some other listings say weekends only outside the main season. A Christmas exhibition, 'U babičky', is advertised at the chateau from 21 November to 31 December 2026, without daily times."
+    "jan2": "tours hourly 10:00-16:00 (regular hours)",
+    "jan3": "tours hourly 10:00-16:00 (regular hours)",
+    "note": "30 and 31 Dec: the Christmas exhibition 'U babičky' in the chateau, times from the organiser. Regular guided tours (Czech tourist board listing): Tue-Fri 14:00 in winter, Sat-Sun hourly 10:00-16:00, at least 5 people. No holiday notice for the tours was found and nothing is confirmed for 1 Jan."
    },
-   "price": "Adult 200 CZK, reduced 130 CZK (undated; seen only in a search excerpt of the official pages).",
+   "price": "Christmas exhibition: adult 80 CZK, reduced 50 CZK, family 210 CZK. Guided tour: adult 200 CZK, reduced 130 CZK (undated; seen only in a search excerpt of the official pages).",
    "duration": "About 1-1.5 hours (estimate).",
    "effort": "Low to moderate: guided walk with stairs likely inside, cobbled approach and courtyard.",
    "summary": "A Renaissance chateau with sgraffito decoration that was a favourite Habsburg residence; Karl I, the last Austrian emperor, lived here while serving in the local regiment. It shows restored halls and historical exhibitions.",
@@ -4462,14 +4462,14 @@ window.PLACES = [
   "es": {
    "name": "Palacio de Brandýs nad Labem",
    "hours": {
-    "dec30": "no confirmado",
-    "dec31": "no confirmado",
+    "dec30": "exposición navideña 10:00-18:00",
+    "dec31": "exposición navideña 10:00-18:00",
     "jan1": "no confirmado",
-    "jan2": "no confirmado",
-    "jan3": "no confirmado",
-    "note": "Horario estándar de noviembre-marzo, no confirmado para estas fechas: visitas entre semana, excepto los lunes, a las 11:00 y 14:00, fines de semana cada hora 10:00-16:00. Provienen del sitio oficial tal como aparece en un extracto de buscador; las páginas oficiales no se pudieron abrir directamente. Algunas otras fuentes dicen que solo abre los fines de semana fuera de la temporada principal. Se anuncia una exposición navideña, 'U babičky', en el palacio del 21 de noviembre al 31 de diciembre de 2026, sin horarios diarios."
+    "jan2": "visitas cada hora 10:00-16:00 (horario habitual)",
+    "jan3": "visitas cada hora 10:00-16:00 (horario habitual)",
+    "note": "30 y 31 de diciembre: exposición navideña 'U babičky' en el palacio, con horario del organizador. Visitas guiadas habituales (según la oficina de turismo checa): martes a viernes 14:00 en invierno, sábado y domingo cada hora 10:00-16:00, mínimo 5 personas. No se encontró un aviso de fiestas para las visitas y no hay nada confirmado para el 1 de enero."
    },
-   "price": "Adulto 200 CZK, reducido 130 CZK (sin fecha; visto solo en un extracto de buscador de las páginas oficiales).",
+   "price": "Exposición navideña: adulto 80 CZK, reducido 50 CZK, familia 210 CZK. Visita guiada: adulto 200 CZK, reducido 130 CZK (sin fecha; visto solo en un extracto de buscador de las páginas oficiales).",
    "duration": "Cerca de 1-1,5 horas (estimación).",
    "effort": "Bajo a moderado: visita guiada con probables escaleras adentro, acceso y patio adoquinados.",
    "summary": "Un palacio renacentista con decoración de esgrafiado que fue una residencia favorita de los Habsburgo; Carlos I, el último emperador austríaco, vivió aquí mientras servía en el regimiento local. Muestra salas restauradas y exposiciones históricas.",
@@ -4483,14 +4483,14 @@ window.PLACES = [
   "pt": {
    "name": "Palácio de Brandýs nad Labem",
    "hours": {
-    "dec30": "não confirmado",
-    "dec31": "não confirmado",
+    "dec30": "exposição de Natal 10:00-18:00",
+    "dec31": "exposição de Natal 10:00-18:00",
     "jan1": "não confirmado",
-    "jan2": "não confirmado",
-    "jan3": "não confirmado",
-    "note": "Horário padrão de novembro-março, não confirmado para essas datas: visitas em dias úteis exceto segunda às 11:00 e 14:00, fins de semana de hora em hora 10:00-16:00. Vêm do site oficial como exibido em um trecho de busca; as páginas oficiais não puderam ser abertas diretamente. Algumas outras listagens dizem que fora da temporada principal abre só nos fins de semana. Uma exposição de Natal, 'U babičky', é anunciada no palácio de 21 de novembro a 31 de dezembro de 2026, sem horários diários."
+    "jan2": "visitas de hora em hora 10:00-16:00 (horário normal)",
+    "jan3": "visitas de hora em hora 10:00-16:00 (horário normal)",
+    "note": "30 e 31 de dezembro: exposição de Natal 'U babičky' no palácio, com horário do organizador. Visitas guiadas normais (segundo o órgão de turismo tcheco): terça a sexta 14:00 no inverno, sábado e domingo de hora em hora 10:00-16:00, mínimo de 5 pessoas. Não foi encontrado aviso de fim de ano para as visitas e nada está confirmado para 1º de janeiro."
    },
-   "price": "Adulto 200 CZK, meia 130 CZK (sem data; visto apenas em um trecho de busca das páginas oficiais).",
+   "price": "Exposição de Natal: adulto 80 CZK, meia 50 CZK, família 210 CZK. Visita guiada: adulto 200 CZK, meia 130 CZK (sem data; visto apenas em um trecho de busca das páginas oficiais).",
    "duration": "Cerca de 1-1,5 hora (estimativa).",
    "effort": "Baixo a moderado: visita guiada com provável presença de escadas no interior, acesso e pátio de paralelepípedos.",
    "summary": "Um palácio renascentista com decoração em esgrafito que foi uma das residências favoritas dos Habsburgo; Carlos I, o último imperador austríaco, morou aqui enquanto servia no regimento local. Mostra salões restaurados e exposições históricas.",
