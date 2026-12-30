@@ -1,6 +1,7 @@
 window.PLACES = [
  {
   "id": "okor",
+  "maps": "Hrad Okoř",
   "czName": "Zřícenina hradu Okoř",
   "status": "partial",
   "url": "https://www.okor.cz/",
@@ -186,6 +187,7 @@ window.PLACES = [
  },
  {
   "id": "lidice",
+  "maps": "Památník Lidice",
   "czName": "Památník Lidice",
   "status": "partial",
   "url": "https://www.lidice-memorial.cz/en/",
@@ -278,6 +280,7 @@ window.PLACES = [
  },
  {
   "id": "karting",
+  "maps": "CMKarting Zličín, Praha",
   "cat": "active",
   "czName": "CMKarting Zličín - motokáry",
   "status": "open",
@@ -372,6 +375,7 @@ window.PLACES = [
  },
  {
   "id": "petrin",
+  "maps": "Petřínská rozhledna, Praha",
   "cat": "sights",
   "czName": "Petřínská rozhledna a zrcadlové bludiště",
   "status": "open",
@@ -464,6 +468,7 @@ window.PLACES = [
  },
  {
   "id": "unetice",
+  "maps": "Únětický pivovar, Únětice",
   "cat": "food",
   "czName": "Únětický pivovar",
   "status": "open",
@@ -556,6 +561,7 @@ window.PLACES = [
  },
  {
   "id": "outlet",
+  "maps": "POP Airport, Tuchoměřice",
   "cat": "sights",
   "czName": "POP Airport (dříve Prague The Style Outlets)",
   "status": "open",
@@ -648,6 +654,7 @@ window.PLACES = [
  },
  {
   "id": "sarka",
+  "maps": "Divoká Šárka, Praha",
   "czName": "Divoká Šárka",
   "status": "outdoor",
   "url": "https://prague.eu/cs/objevujte/divoka-sarka/",
@@ -740,6 +747,7 @@ window.PLACES = [
  },
  {
   "id": "crystalgarden",
+  "maps": "Botanická zahrada Praha, Troja",
   "cat": "nature",
   "czName": "Botanická zahrada Praha, Křišťálová zahrada a skleník Fata Morgana",
   "status": "open",
@@ -832,6 +840,7 @@ window.PLACES = [
  },
  {
   "id": "slany",
+  "maps": "Aquapark Slaný",
   "cat": "relax",
   "czName": "Aquapark Slaný (VSH Slaný)",
   "status": "open",
@@ -1018,6 +1027,7 @@ window.PLACES = [
  },
  {
   "id": "roztoky",
+  "maps": "Středočeské muzeum v Roztokách u Prahy",
   "czName": "Středočeské muzeum v Roztokách u Prahy",
   "status": "open",
   "url": "https://www.muzeum-roztoky.cz/",
@@ -1110,6 +1120,7 @@ window.PLACES = [
  },
  {
   "id": "jewish",
+  "maps": "Židovské muzeum v Praze",
   "cat": "culture",
   "czName": "Židovské muzeum v Praze, Josefov",
   "status": "open",
@@ -1202,6 +1213,7 @@ window.PLACES = [
  },
  {
   "id": "hvezda",
+  "maps": "Letohrádek Hvězda, Praha",
   "czName": "Letohrádek Hvězda a obora Hvězda",
   "status": "partial",
   "url": "https://pamatniknarodnihopisemnictvi.cz/letohradek-hvezda",
@@ -1294,6 +1306,7 @@ window.PLACES = [
  },
  {
   "id": "lights",
+  "maps": "Story of Lights Praha, Žluté lázně",
   "cat": "party",
   "czName": "Story of Lights Praha - Karel IV. (Žluté lázně)",
   "status": "open",
@@ -1387,6 +1400,7 @@ window.PLACES = [
  },
  {
   "id": "cafelouvre",
+  "maps": "Café Louvre, Národní, Praha",
   "cat": "food",
   "czName": "Café Louvre",
   "status": "open",
@@ -1479,6 +1493,7 @@ window.PLACES = [
  },
  {
   "id": "prague-castle",
+  "maps": "Pražský hrad",
   "czName": "Pražský hrad",
   "status": "open",
   "url": "https://www.hrad.cz/en/prague-castle-for-visitors/opening-hours",
@@ -1663,6 +1678,7 @@ window.PLACES = [
  },
  {
   "id": "bowling",
+  "maps": "Bowling Manta, Praha 6",
   "cat": "active",
   "czName": "Bowling Manta",
   "status": "open",
@@ -1757,6 +1773,7 @@ window.PLACES = [
  },
  {
   "id": "restaurant",
+  "maps": "Červený Jelen, Praha",
   "cat": "food",
   "czName": "Červený Jelen",
   "status": "open",
@@ -1851,6 +1868,7 @@ window.PLACES = [
  },
  {
   "id": "mayrau",
+  "maps": "Hornický skanzen Mayrau, Vinařice",
   "czName": "Hornický skanzen Mayrau",
   "status": "open",
   "url": "https://dul-mayrau.cz/",
@@ -1943,6 +1961,7 @@ window.PLACES = [
  },
  {
   "id": "natmuseum",
+  "maps": "Národní muzeum, Václavské náměstí, Praha",
   "cat": "culture",
   "czName": "Národní muzeum",
   "status": "open",
@@ -2034,6 +2053,7 @@ window.PLACES = [
  },
  {
   "id": "oldtown",
+  "maps": "Staroměstská radnice s orlojem, Praha",
   "cat": "sights",
   "czName": "Staroměstská radnice s orlojem, Staré Město a Karlův most",
   "status": "outdoor",
@@ -2220,6 +2240,7 @@ window.PLACES = [
  },
  {
   "id": "pruhonice",
+  "maps": "Průhonický park, Průhonice",
   "czName": "Průhonický park",
   "status": "open",
   "url": "https://www.pruhonickypark.cz/",
@@ -2312,6 +2333,7 @@ window.PLACES = [
  },
  {
   "id": "vysehrad",
+  "maps": "Vyšehrad, Praha",
   "cat": "sights",
   "czName": "Vyšehrad",
   "status": "outdoor",
@@ -2404,6 +2426,7 @@ window.PLACES = [
  },
  {
   "id": "beerspa",
+  "maps": "Beer Spa Bernard, Praha",
   "cat": "relax",
   "czName": "Pivní lázně Bernard (Beer Spa Bernard)",
   "status": "open",
@@ -2497,6 +2520,7 @@ window.PLACES = [
  },
  {
   "id": "cruise",
+  "maps": "Prague Boats, Praha",
   "cat": "sights",
   "czName": "Vyhlídková plavba po Vltavě (Prague Boats)",
   "status": "open",
@@ -2589,6 +2613,7 @@ window.PLACES = [
  },
  {
   "id": "ntm",
+  "maps": "Národní technické muzeum, Praha",
   "czName": "Národní technické muzeum",
   "status": "open",
   "url": "https://www.ntm.cz/en/for-visitors",
@@ -2774,6 +2799,7 @@ window.PLACES = [
  },
  {
   "id": "escape",
+  "maps": "Questerland, Praha",
   "cat": "active",
   "czName": "Questerland - únikové hry",
   "status": "open",
@@ -2868,6 +2894,7 @@ window.PLACES = [
  },
  {
   "id": "beerhall",
+  "maps": "U Fleků, Praha",
   "cat": "food",
   "czName": "Pivovar a restaurace U Fleků",
   "status": "open",
@@ -2960,6 +2987,7 @@ window.PLACES = [
  },
  {
   "id": "veltrusy",
+  "maps": "Zámek Veltrusy",
   "czName": "Zámek Veltrusy – zámecký park",
   "status": "partial",
   "url": "https://www.zamek-veltrusy.cz/cs",
@@ -3146,6 +3174,7 @@ window.PLACES = [
  },
  {
   "id": "opera",
+  "maps": "Státní opera, Praha",
   "cat": "culture",
   "czName": "La bohème - Státní opera",
   "status": "open",
@@ -3238,6 +3267,7 @@ window.PLACES = [
  },
  {
   "id": "jazzdock",
+  "maps": "Jazz Dock, Praha",
   "cat": "culture",
   "czName": "Jazz Dock",
   "status": "open",
@@ -3322,6 +3352,7 @@ window.PLACES = [
  },
  {
   "id": "mnisek",
+  "maps": "Zámek Mníšek pod Brdy",
   "czName": "Zámek Mníšek pod Brdy",
   "status": "open",
   "url": "https://zamek-mnisek.cz/cs",
@@ -3414,6 +3445,7 @@ window.PLACES = [
  },
  {
   "id": "amerika",
+  "maps": "Lom Velká Amerika, Mořina",
   "czName": "Lom Velká Amerika",
   "status": "outdoor",
   "url": "https://www.strednicechy.cz/zazitek/lom-velka-amerika/",
@@ -3506,6 +3538,7 @@ window.PLACES = [
  },
  {
   "id": "thermal",
+  "maps": "Infinit Step, Praha 9",
   "cat": "relax",
   "czName": "Infinit Step – vodní a saunový svět",
   "status": "open",
@@ -3694,6 +3727,7 @@ window.PLACES = [
  },
  {
   "id": "zoo",
+  "maps": "Zoo Praha",
   "czName": "Zoo Praha",
   "status": "open",
   "url": "https://www.zoopraha.cz/en",
@@ -3786,6 +3820,7 @@ window.PLACES = [
  },
  {
   "id": "strahov",
+  "maps": "Strahovská knihovna, Praha",
   "cat": "culture",
   "czName": "Strahovská knihovna",
   "status": "open",
@@ -3878,6 +3913,7 @@ window.PLACES = [
  },
  {
   "id": "concert",
+  "maps": "Obecní dům, Praha",
   "cat": "culture",
   "czName": "Novoroční koncert FOK - Obecní dům, Smetanova síň",
   "status": "open",
@@ -4064,6 +4100,7 @@ window.PLACES = [
  },
  {
   "id": "klementinum",
+  "maps": "Klementinum, Praha",
   "cat": "culture",
   "czName": "Klementinum, Astronomická věž a Barokní knihovna",
   "status": "open",
@@ -4148,6 +4185,7 @@ window.PLACES = [
  },
  {
   "id": "brewerytour",
+  "maps": "Pilsner Urquell: The Original Beer Experience, Praha",
   "cat": "food",
   "czName": "Pilsner Urquell: The Original Beer Experience",
   "status": "open",
@@ -4242,6 +4280,7 @@ window.PLACES = [
  },
  {
   "id": "mucha",
+  "maps": "Muchovo muzeum, Praha",
   "cat": "culture",
   "czName": "Muchovo muzeum, palác Savarin",
   "status": "open",
@@ -4326,6 +4365,7 @@ window.PLACES = [
  },
  {
   "id": "karlstejn",
+  "maps": "Hrad Karlštejn",
   "czName": "Hrad Karlštejn",
   "status": "open",
   "url": "https://www.hrad-karlstejn.cz/cs",
@@ -4418,6 +4458,7 @@ window.PLACES = [
  },
  {
   "id": "nye-letna",
+  "maps": "Letenské sady, Praha",
   "cat": "party",
   "czName": "Letenská pláň (vyhlídka o silvestrovské půlnoci)",
   "status": "outdoor",
@@ -4511,6 +4552,7 @@ window.PLACES = [
  },
  {
   "id": "melnik",
+  "maps": "Zámek Mělník",
   "czName": "Zámek Mělník",
   "status": "open",
   "url": "https://lobkowicz-melnik.cz/",
@@ -4603,6 +4645,7 @@ window.PLACES = [
  },
  {
   "id": "theatre",
+  "maps": "WOW Black Light Theatre, Praha",
   "cat": "culture",
   "czName": "WOW Black Light Theatre (černé divadlo)",
   "status": "open",
@@ -4697,6 +4740,7 @@ window.PLACES = [
  },
  {
   "id": "nye-oblaca",
+  "maps": "Oblaca, Žižkovská věž, Praha",
   "cat": "party",
   "czName": "Silvestr v oblacích, Oblaca (Žižkovská věž)",
   "status": "open",
@@ -4789,6 +4833,7 @@ window.PLACES = [
  },
  {
   "id": "rip",
+  "maps": "Hora Říp",
   "czName": "Hora Říp",
   "status": "outdoor",
   "url": "https://rotundarip.cz/",
@@ -4881,6 +4926,7 @@ window.PLACES = [
  },
  {
   "id": "aquapalace",
+  "maps": "Aquapalace Praha, Čestlice",
   "czName": "Aquapalace Praha",
   "status": "open",
   "url": "https://www.aquapalace.cz/en",
@@ -4973,6 +5019,7 @@ window.PLACES = [
  },
  {
   "id": "krivoklat",
+  "maps": "Hrad Křivoklát",
   "czName": "Hrad Křivoklát",
   "status": "open",
   "url": "https://www.hrad-krivoklat.cz/cs",
@@ -5065,6 +5112,7 @@ window.PLACES = [
  },
  {
   "id": "wintersport",
+  "maps": "Skiareál Chotouň",
   "cat": "active",
   "czName": "Skiareál Chotouň",
   "status": "open",
@@ -5159,6 +5207,7 @@ window.PLACES = [
  },
  {
   "id": "winery",
+  "maps": "Zámek Mělník",
   "cat": "food",
   "czName": "Zámek Mělník a vinné sklepy Jiřího Lobkowicze",
   "status": "open",
@@ -5251,6 +5300,7 @@ window.PLACES = [
  },
  {
   "id": "terezin",
+  "maps": "Památník Terezín",
   "czName": "Památník Terezín",
   "status": "open",
   "url": "https://www.pamatnik-terezin.cz/",
@@ -5435,6 +5485,7 @@ window.PLACES = [
  },
  {
   "id": "brandys",
+  "maps": "Zámek Brandýs nad Labem",
   "czName": "Zámek Brandýs nad Labem",
   "status": "open",
   "url": "https://www.brandysko.cz/zamek-brandys-nad-labem/d-6307",
