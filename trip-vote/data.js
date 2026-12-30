@@ -371,6 +371,98 @@ window.PLACES = [
   }
  },
  {
+  "id": "petrin",
+  "cat": "sights",
+  "czName": "Petřínská rozhledna a zrcadlové bludiště",
+  "status": "open",
+  "url": "https://prague.eu/en/objevujte/petrin-tower-petrinska-rozhledna/",
+  "lat": 50.08351,
+  "lon": 14.39508,
+  "min": 25,
+  "max": 30,
+  "images": [
+   {
+    "src": "img/petrin-1.jpg",
+    "alt": "Petřín Tower rising above autumn trees under a blue sky",
+    "credit": "SimcaCZE",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pet%C5%99%C3%ADnsk%C3%A1rozhledna2016.jpg"
+   },
+   {
+    "src": "img/petrin-2.jpg",
+    "alt": "View from Petřín Tower over the red roofs of Prague and the Vltava",
+    "credit": "Lady Rose MacClare",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:View-from-petrin-tower.jpg"
+   }
+  ],
+  "en": {
+   "name": "Petřín Tower and Mirror Maze",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-16:00",
+    "jan1": "11:00-19:00",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "Holiday hours of the tower from the official page; hours of the mirror maze were not checked separately. The Petřín funicular reopened in September 2026 (100 CZK one way); check that it is running that day."
+   },
+   "price": "Tower 250 CZK adult, 200 CZK ages 16-26, 170 CZK over 65; lift 150 CZK extra. Tower and mirror maze 300 CZK. Half price in the first hour, except on 1 January.",
+   "duration": "1.5-2 hours (estimate)",
+   "effort": "Moderate: 299 steps or a lift, plus a hill you can climb on foot or by funicular",
+   "summary": "Prague's little Eiffel Tower stands on a wooded hill above the city. The view takes in the Castle, the river and the Old Town, and a mirror maze is a few steps away.",
+   "highlights": [
+    "Wide view over Prague Castle and the Old Town",
+    "Mirror maze next to the tower",
+    "Funicular ride with new cabins"
+   ],
+   "tip": "Go about an hour before sunset (around 16:00) to see the city by day and with its lights on. On 31 December it closes at 16:00."
+  },
+  "es": {
+   "name": "Torre de Petřín y Laberinto de Espejos",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-16:00",
+    "jan1": "11:00-19:00",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "Horario de fiestas de la torre según la página oficial; el del laberinto de espejos no se revisó por separado. El funicular de Petřín reabrió en septiembre de 2026 (100 CZK por trayecto); confirma que esté funcionando ese día."
+   },
+   "price": "Torre 250 CZK adulto, 200 CZK de 16 a 26 años, 170 CZK mayores de 65; ascensor 150 CZK adicionales. Torre y laberinto de espejos 300 CZK. Mitad de precio en la primera hora, excepto el 1 de enero.",
+   "duration": "1,5-2 horas (estimación)",
+   "effort": "Moderado: 299 escalones o ascensor, más una colina que se sube a pie o en funicular",
+   "summary": "La pequeña Torre Eiffel de Praga está en una colina arbolada sobre la ciudad. Desde arriba se ven el Castillo, el río y la Ciudad Vieja, y al lado hay un laberinto de espejos.",
+   "highlights": [
+    "Vista amplia del Castillo de Praga y la Ciudad Vieja",
+    "Laberinto de espejos al lado de la torre",
+    "Paseo en funicular con cabinas nuevas"
+   ],
+   "tip": "Ve más o menos una hora antes del atardecer (hacia las 16:00) para ver la ciudad de día y con las luces encendidas. El 31 de diciembre cierra a las 16:00."
+  },
+  "pt": {
+   "name": "Torre de Petřín e Labirinto de Espelhos",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-16:00",
+    "jan1": "11:00-19:00",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "Horário de festas da torre segundo a página oficial; o do labirinto de espelhos não foi verificado à parte. O funicular de Petřín reabriu em setembro de 2026 (100 CZK por trecho); confirme se está funcionando no dia."
+   },
+   "price": "Torre 250 CZK adulto, 200 CZK de 16 a 26 anos, 170 CZK acima de 65; elevador 150 CZK à parte. Torre e labirinto de espelhos 300 CZK. Metade do preço na primeira hora, exceto em 1º de janeiro.",
+   "duration": "1,5-2 horas (estimativa)",
+   "effort": "Moderado: 299 degraus ou elevador, mais uma colina que se sobe a pé ou de funicular",
+   "summary": "A pequena Torre Eiffel de Praga fica numa colina arborizada acima da cidade. Lá de cima dá para ver o Castelo, o rio e a Cidade Velha, e ao lado há um labirinto de espelhos.",
+   "highlights": [
+    "Vista ampla do Castelo de Praga e da Cidade Velha",
+    "Labirinto de espelhos ao lado da torre",
+    "Passeio de funicular com cabines novas"
+   ],
+   "tip": "Vá cerca de uma hora antes do pôr do sol (por volta das 16:00) para ver a cidade de dia e com as luzes acesas. Em 31 de dezembro fecha às 16:00."
+  }
+ },
+ {
   "id": "unetice",
   "cat": "food",
   "czName": "Únětický pivovar",
@@ -645,6 +737,98 @@ window.PLACES = [
    "tip": "Fique na trilha do vale se as pedras estiverem molhadas ou com gelo, e termine antes do anoitecer (por volta das 16:00 no fim de dezembro)."
   },
   "cat": "nature"
+ },
+ {
+  "id": "crystalgarden",
+  "cat": "nature",
+  "czName": "Botanická zahrada Praha, Křišťálová zahrada a skleník Fata Morgana",
+  "status": "open",
+  "url": "https://www.botanicka.cz/en/for-visitors/basic-info/opening-hours",
+  "lat": 50.1215,
+  "lon": 14.414,
+  "min": 30,
+  "max": 45,
+  "images": [
+   {
+    "src": "img/crystalgarden-1.jpg",
+    "alt": "Tropical plants inside the Fata Morgana greenhouse",
+    "credit": "Skot",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Tropick%C3%BD_sklen%C3%ADk_Fata_Morgana_(Botanick%C3%A1_zahrada_Praha),_%C4%8D%C3%A1st_N%C3%AD%C5%BEinn%C3%BD_de%C5%A1tn%C3%BD_les_04.jpg"
+   },
+   {
+    "src": "img/crystalgarden-2.jpg",
+    "alt": "Curved glass front of the Fata Morgana greenhouse",
+    "credit": "Lopatalopez",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Fata_Morgana_Botanick%C3%A1_Praha.jpg"
+   }
+  ],
+  "en": {
+   "name": "Crystal Garden lights and tropical greenhouse, Troja",
+   "hours": {
+    "dec30": "09:00-16:00, greenhouse 09:00-16:00 (no evening lights)",
+    "dec31": "09:00-14:00, greenhouse 09:00-14:00 (no evening lights)",
+    "jan1": "09:00-21:00, greenhouse 09:00-16:00, lights 17:00-21:00",
+    "jan2": "09:00-21:00, greenhouse 09:00-16:00, lights 17:00-21:00",
+    "jan3": "09:00-21:00, greenhouse 09:00-16:00, lights 17:00-21:00",
+    "note": "The evening show runs Thursday to Sunday, but not on 31 December. In the evening enter only through Kovárna or Nádvorní 134; ticket sales end at 20:30."
+   },
+   "price": "240 CZK adult at the desk, 210 CZK online. Half price on 1 January from 09:00 to 16:00, which does not cover the evening show.",
+   "duration": "2-3 hours (estimate)",
+   "effort": "Easy to moderate: outdoor paths with some slopes, dress warmly",
+   "summary": "Glass flowers and sculptures light up the botanical garden and the vineyard of St Claire after dark, with music and projections. By day you can warm up in the tropical Fata Morgana greenhouse.",
+   "highlights": [
+    "Illuminated Czech glass art with music",
+    "Tropical greenhouse Fata Morgana",
+    "Vineyard of St Claire"
+   ],
+   "tip": "Come on 1, 2 or 3 January around 15:00: first the warm greenhouse, then the lights from 17:00. The zoo is close by."
+  },
+  "es": {
+   "name": "Jardín de Cristal con luces e invernadero tropical, Troja",
+   "hours": {
+    "dec30": "09:00-16:00, invernadero 09:00-16:00 (sin luces nocturnas)",
+    "dec31": "09:00-14:00, invernadero 09:00-14:00 (sin luces nocturnas)",
+    "jan1": "09:00-21:00, invernadero 09:00-16:00, luces 17:00-21:00",
+    "jan2": "09:00-21:00, invernadero 09:00-16:00, luces 17:00-21:00",
+    "jan3": "09:00-21:00, invernadero 09:00-16:00, luces 17:00-21:00",
+    "note": "El recorrido nocturno abre de jueves a domingo, pero no el 31 de diciembre. De noche se entra solo por Kovárna o por Nádvorní 134; la venta de boletas termina a las 20:30."
+   },
+   "price": "240 CZK adulto en taquilla, 210 CZK en línea. Mitad de precio el 1 de enero de 09:00 a 16:00, sin incluir el recorrido nocturno.",
+   "duration": "2-3 horas (estimación)",
+   "effort": "Fácil a moderado: senderos al aire libre con algunas pendientes; abrígate bien",
+   "summary": "Flores y esculturas de vidrio iluminan de noche el jardín botánico y el viñedo de Santa Clara, con música y proyecciones. De día puedes calentarte en el invernadero tropical Fata Morgana.",
+   "highlights": [
+    "Arte checo en vidrio iluminado, con música",
+    "Invernadero tropical Fata Morgana",
+    "Viñedo de Santa Clara"
+   ],
+   "tip": "Ve el 1, 2 o 3 de enero hacia las 15:00: primero el invernadero calientico y luego las luces desde las 17:00. El zoológico queda cerca."
+  },
+  "pt": {
+   "name": "Jardim de Cristal com luzes e estufa tropical, Troja",
+   "hours": {
+    "dec30": "09:00-16:00, estufa 09:00-16:00 (sem luzes à noite)",
+    "dec31": "09:00-14:00, estufa 09:00-14:00 (sem luzes à noite)",
+    "jan1": "09:00-21:00, estufa 09:00-16:00, luzes 17:00-21:00",
+    "jan2": "09:00-21:00, estufa 09:00-16:00, luzes 17:00-21:00",
+    "jan3": "09:00-21:00, estufa 09:00-16:00, luzes 17:00-21:00",
+    "note": "A programação noturna funciona de quinta a domingo, mas não em 31 de dezembro. À noite a entrada é só pela Kovárna ou pela Nádvorní 134; a venda de ingressos termina às 20:30."
+   },
+   "price": "240 CZK adulto na bilheteria, 210 CZK online. Metade do preço em 1º de janeiro das 09:00 às 16:00, sem incluir a programação noturna.",
+   "duration": "2-3 horas (estimativa)",
+   "effort": "Fácil a moderado: caminhos ao ar livre com algumas ladeiras; agasalhe-se bem",
+   "summary": "Flores e esculturas de vidro iluminam à noite o jardim botânico e o vinhedo de Santa Clara, com música e projeções. De dia dá para se aquecer na estufa tropical Fata Morgana.",
+   "highlights": [
+    "Arte tcheca em vidro iluminado, com música",
+    "Estufa tropical Fata Morgana",
+    "Vinhedo de Santa Clara"
+   ],
+   "tip": "Vá em 1º, 2 ou 3 de janeiro por volta das 15:00: primeiro a estufa quentinha, depois as luzes a partir das 17:00. O zoológico fica perto."
+  }
  },
  {
   "id": "slany",
@@ -925,6 +1109,98 @@ window.PLACES = [
   "cat": "culture"
  },
  {
+  "id": "jewish",
+  "cat": "culture",
+  "czName": "Židovské muzeum v Praze, Josefov",
+  "status": "open",
+  "url": "https://www.jewishmuseum.cz/en/info/visit/opening-hours/",
+  "lat": 50.08995,
+  "lon": 14.417,
+  "min": 25,
+  "max": 35,
+  "images": [
+   {
+    "src": "img/jewish-1.jpg",
+    "alt": "Leaning gravestones in the Old Jewish Cemetery",
+    "credit": "Postdlf",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "link": "https://commons.wikimedia.org/wiki/File:Old_Jewish_Cemetery,_Prague_047.jpg"
+   },
+   {
+    "src": "img/jewish-2.jpg",
+    "alt": "Golden Moorish interior of the Spanish Synagogue",
+    "credit": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Spanish_Synagogue_in_Prague_inside.jpg"
+   }
+  ],
+  "en": {
+   "name": "Jewish Quarter: synagogues and Old Cemetery",
+   "hours": {
+    "dec30": "09:00-16:30",
+    "dec31": "09:00-16:30",
+    "jan1": "11:00-16:30",
+    "jan2": "closed (Saturday)",
+    "jan3": "09:00-16:30 (usual winter hours)",
+    "note": "Official hours of the Jewish Museum sites. The Old-New Synagogue has slightly different hours. Everything is closed on Saturdays."
+   },
+   "price": "600 CZK adult, one ticket for all open museum sites including the Old Jewish Cemetery",
+   "duration": "2-3 hours (estimate)",
+   "effort": "Easy: short walks between nearby buildings",
+   "summary": "Historic synagogues and a cemetery with thousands of leaning gravestones, all within a few streets of the Old Town. The Pinkas Synagogue walls carry the names of Czech and Moravian Holocaust victims.",
+   "highlights": [
+    "Old Jewish Cemetery",
+    "Golden Moorish interior of the Spanish Synagogue",
+    "Memorial in the Pinkas Synagogue"
+   ],
+   "tip": "Do not plan it for Saturday 2 January. Start early and visit the cemetery first, before the groups arrive."
+  },
+  "es": {
+   "name": "Barrio judío: sinagogas y Cementerio Viejo",
+   "hours": {
+    "dec30": "09:00-16:30",
+    "dec31": "09:00-16:30",
+    "jan1": "11:00-16:30",
+    "jan2": "cerrado (sábado)",
+    "jan3": "09:00-16:30 (horario habitual de invierno)",
+    "note": "Horario oficial de las sedes del Museo Judío. La Sinagoga Vieja-Nueva tiene un horario un poco distinto. Los sábados todo está cerrado."
+   },
+   "price": "600 CZK adulto, una sola boleta para todas las sedes abiertas del museo, incluido el Cementerio Judío Viejo",
+   "duration": "2-3 horas (estimación)",
+   "effort": "Fácil: caminatas cortas entre edificios cercanos",
+   "summary": "Sinagogas históricas y un cementerio con miles de lápidas inclinadas, todo a pocas calles en la Ciudad Vieja. Las paredes de la Sinagoga Pinkas llevan los nombres de las víctimas checas y moravas del Holocausto.",
+   "highlights": [
+    "Cementerio Judío Viejo",
+    "Interior morisco dorado de la Sinagoga Española",
+    "Memorial en la Sinagoga Pinkas"
+   ],
+   "tip": "No lo dejes para el sábado 2 de enero. Empieza temprano y visita primero el cementerio, antes de que lleguen los grupos."
+  },
+  "pt": {
+   "name": "Bairro judaico: sinagogas e Cemitério Antigo",
+   "hours": {
+    "dec30": "09:00-16:30",
+    "dec31": "09:00-16:30",
+    "jan1": "11:00-16:30",
+    "jan2": "fechado (sábado)",
+    "jan3": "09:00-16:30 (horário habitual de inverno)",
+    "note": "Horário oficial dos espaços do Museu Judaico. A Sinagoga Velha-Nova tem horário um pouco diferente. Aos sábados tudo fica fechado."
+   },
+   "price": "600 CZK adulto, um só ingresso para todos os espaços abertos do museu, incluindo o Antigo Cemitério Judaico",
+   "duration": "2-3 horas (estimativa)",
+   "effort": "Fácil: caminhadas curtas entre prédios próximos",
+   "summary": "Sinagogas históricas e um cemitério com milhares de lápides inclinadas, tudo em poucas ruas da Cidade Velha. As paredes da Sinagoga Pinkas trazem os nomes das vítimas tchecas e morávias do Holocausto.",
+   "highlights": [
+    "Antigo Cemitério Judaico",
+    "Interior mourisco dourado da Sinagoga Espanhola",
+    "Memorial na Sinagoga Pinkas"
+   ],
+   "tip": "Não deixe para o sábado, 2 de janeiro. Comece cedo e visite primeiro o cemitério, antes de os grupos chegarem."
+  }
+ },
+ {
   "id": "hvezda",
   "czName": "Letohrádek Hvězda a obora Hvězda",
   "status": "partial",
@@ -1110,6 +1386,98 @@ window.PLACES = [
   }
  },
  {
+  "id": "cafelouvre",
+  "cat": "food",
+  "czName": "Café Louvre",
+  "status": "open",
+  "url": "https://www.cafelouvre.cz/en",
+  "lat": 50.082,
+  "lon": 14.41879,
+  "min": 25,
+  "max": 35,
+  "images": [
+   {
+    "src": "img/cafelouvre-1.jpg",
+    "alt": "Waiters and guests in the Café Louvre",
+    "credit": "Dobroš",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Caf%C3%A9_Louvre_Praha_-_interi%C3%A9r.jpg"
+   },
+   {
+    "src": "img/cafelouvre-2.jpg",
+    "alt": "Dining room of the Café Louvre with large lamps",
+    "credit": "VitVit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Praha_Caf%C3%A9_Louvre_kav%C3%A1rna.jpg"
+   }
+  ],
+  "en": {
+   "name": "Café Louvre, grand café from 1902",
+   "hours": {
+    "dec30": "08:00-23:30",
+    "dec31": "not confirmed (usually 08:00-23:30)",
+    "jan1": "not confirmed (usually 08:00-23:30)",
+    "jan2": "09:00-23:30",
+    "jan3": "09:00-23:30",
+    "note": "Regular hours from the café's website. It says nothing about 31 December or 1 January, so call or book before you go."
+   },
+   "price": "Free entry; you pay for what you order. Menu prices not checked.",
+   "duration": "1-1.5 hours (estimate)",
+   "effort": "Easy: seated, in the centre",
+   "summary": "An elegant café on Národní street that opened in 1902. Good for breakfast, a Czech lunch or cake on a cold afternoon, and it has its own billiards room.",
+   "highlights": [
+    "Historic café rooms",
+    "Cakes, breakfast and Czech dishes",
+    "Billiards room"
+   ],
+   "tip": "Book a table online for a larger family. It fits well after a walk through the Old Town."
+  },
+  "es": {
+   "name": "Café Louvre, gran café de 1902",
+   "hours": {
+    "dec30": "08:00-23:30",
+    "dec31": "sin confirmar (normalmente 08:00-23:30)",
+    "jan1": "sin confirmar (normalmente 08:00-23:30)",
+    "jan2": "09:00-23:30",
+    "jan3": "09:00-23:30",
+    "note": "Horario habitual según el sitio del café. No dice nada sobre el 31 de diciembre ni el 1 de enero, así que llama o reserva antes de ir."
+   },
+   "price": "Entrada gratis; pagas lo que pidas. Precios del menú sin revisar.",
+   "duration": "1-1,5 horas (estimación)",
+   "effort": "Fácil: sentados, en el centro",
+   "summary": "Un café elegante en la calle Národní, abierto en 1902. Ideal para desayunar, almorzar comida checa o comer torta en una tarde fría, y tiene su propio salón de billar.",
+   "highlights": [
+    "Salones históricos",
+    "Tortas, desayunos y platos checos",
+    "Salón de billar"
+   ],
+   "tip": "Reserva mesa en línea si van varios de la familia. Queda muy bien después de caminar por la Ciudad Vieja."
+  },
+  "pt": {
+   "name": "Café Louvre, grande café de 1902",
+   "hours": {
+    "dec30": "08:00-23:30",
+    "dec31": "não confirmado (normalmente 08:00-23:30)",
+    "jan1": "não confirmado (normalmente 08:00-23:30)",
+    "jan2": "09:00-23:30",
+    "jan3": "09:00-23:30",
+    "note": "Horário normal segundo o site do café. Ele não diz nada sobre 31 de dezembro nem 1º de janeiro, então ligue ou reserve antes de ir."
+   },
+   "price": "Entrada grátis; você paga o que pedir. Preços do cardápio não verificados.",
+   "duration": "1-1,5 hora (estimativa)",
+   "effort": "Fácil: sentados, no centro",
+   "summary": "Um café elegante na rua Národní, aberto em 1902. Ótimo para café da manhã, almoço tcheco ou um bolo numa tarde fria, e tem seu próprio salão de bilhar.",
+   "highlights": [
+    "Salões históricos",
+    "Bolos, café da manhã e pratos tchecos",
+    "Salão de bilhar"
+   ],
+   "tip": "Reserve mesa online se a família for grande. Combina bem com um passeio pela Cidade Velha."
+  }
+ },
+ {
   "id": "prague-castle",
   "czName": "Pražský hrad",
   "status": "open",
@@ -1200,6 +1568,98 @@ window.PLACES = [
    "tip": "Em 31 de dezembro, visite primeiro a catedral, já que a última entrada é às 14:40, e use sapatos quentes com boa aderência por causa dos paralelepípedos."
   },
   "cat": "sights"
+ },
+ {
+  "id": "tram42",
+  "cat": "sights",
+  "czName": "Historická tramvaj 42",
+  "status": "open",
+  "url": "https://dpp.cz/en/entertainment-and-experience/dpp-history/historic-tram-lines-nos-42-and-43",
+  "lat": 50.0813,
+  "lon": 14.414,
+  "min": 25,
+  "max": 35,
+  "images": [
+   {
+    "src": "img/tram42-1.jpg",
+    "alt": "Red and cream historic tram on line 42",
+    "credit": "PetrS.",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:2272%2B1200%2B1202_2017-09-23_Nadrazni_01.jpg"
+   },
+   {
+    "src": "img/tram42-2.jpg",
+    "alt": "Historic Tatra T1 tram in Prague",
+    "credit": "ŠJů",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:T1_5001_cropped.jpg"
+   }
+  ],
+  "en": {
+   "name": "Historic tram 42 through the city",
+   "hours": {
+    "dec30": "about 09:30-18:00, every 30 minutes",
+    "dec31": "about 09:30-18:00, every 30 minutes",
+    "jan1": "about 09:30-18:00, every 30 minutes",
+    "jan2": "about 09:30-18:00, every 30 minutes",
+    "jan3": "about 09:30-18:00, every 30 minutes",
+    "note": "The operator says the line runs daily all year. It gives no special hours for 31 December and 1 January, so check on the day. The route has been changed around Prague Castle since March 2026."
+   },
+   "price": "450 CZK for 24 hours, 300 CZK for students up to 26 and people from 65. Normal transport tickets are not valid.",
+   "duration": "About 1 hour for the ride, longer with stops",
+   "effort": "Very easy: seated sightseeing, but old trams have steps",
+   "summary": "A vintage tram that loops past the Castle side, the Lesser Town, the river and Wenceslas Square. Hop on and off all day with one ticket.",
+   "highlights": [
+    "Ride in a historic tram car",
+    "Main sights without walking in the cold",
+    "Hop on and off for 24 hours"
+   ],
+   "tip": "Ask for the 50 CZK discount on the tram ticket if you show a Petřín Tower ticket from the same day."
+  },
+  "es": {
+   "name": "Tranvía histórico 42 por la ciudad",
+   "hours": {
+    "dec30": "más o menos 09:30-18:00, cada 30 minutos",
+    "dec31": "más o menos 09:30-18:00, cada 30 minutos",
+    "jan1": "más o menos 09:30-18:00, cada 30 minutos",
+    "jan2": "más o menos 09:30-18:00, cada 30 minutos",
+    "jan3": "más o menos 09:30-18:00, cada 30 minutos",
+    "note": "El operador dice que la línea funciona todos los días del año. No indica horarios especiales para el 31 de diciembre ni el 1 de enero, así que confirma ese mismo día. La ruta cambió cerca del Castillo de Praga desde marzo de 2026."
+   },
+   "price": "450 CZK por 24 horas, 300 CZK para estudiantes hasta 26 años y personas desde 65. Los tiquetes normales de transporte no sirven.",
+   "duration": "Alrededor de 1 hora de recorrido, más si haces paradas",
+   "effort": "Muy fácil: paseo sentados, aunque los tranvías antiguos tienen escalones",
+   "summary": "Un tranvía antiguo que recorre la zona del Castillo, la Ciudad Pequeña, el río y la Plaza de Wenceslao. Te subes y te bajas todo el día con una sola boleta.",
+   "highlights": [
+    "Paseo en un vagón histórico",
+    "Los lugares principales sin caminar en el frío",
+    "Subir y bajar durante 24 horas"
+   ],
+   "tip": "Pide el descuento de 50 CZK en la boleta del tranvía si muestras una entrada del mismo día a la Torre de Petřín."
+  },
+  "pt": {
+   "name": "Bonde histórico 42 pela cidade",
+   "hours": {
+    "dec30": "cerca de 09:30-18:00, a cada 30 minutos",
+    "dec31": "cerca de 09:30-18:00, a cada 30 minutos",
+    "jan1": "cerca de 09:30-18:00, a cada 30 minutos",
+    "jan2": "cerca de 09:30-18:00, a cada 30 minutos",
+    "jan3": "cerca de 09:30-18:00, a cada 30 minutos",
+    "note": "A operadora diz que a linha funciona todos os dias do ano. Não informa horários especiais para 31 de dezembro e 1º de janeiro, então confirme no dia. O trajeto mudou perto do Castelo de Praga desde março de 2026."
+   },
+   "price": "450 CZK por 24 horas, 300 CZK para estudantes até 26 anos e pessoas a partir de 65. As passagens comuns de transporte não valem.",
+   "duration": "Cerca de 1 hora de trajeto, mais se fizer paradas",
+   "effort": "Muito fácil: passeio sentado, mas os bondes antigos têm degraus",
+   "summary": "Um bonde antigo que passa pela região do Castelo, pela Cidade Baixa, pelo rio e pela Praça Venceslau. Você sobe e desce o dia todo com um só bilhete.",
+   "highlights": [
+    "Passeio num vagão histórico",
+    "Os principais pontos sem caminhar no frio",
+    "Subir e descer por 24 horas"
+   ],
+   "tip": "Peça o desconto de 50 CZK no bilhete do bonde mostrando um ingresso do mesmo dia da Torre de Petřín."
+  }
  },
  {
   "id": "bowling",
@@ -1482,6 +1942,97 @@ window.PLACES = [
   "cat": "culture"
  },
  {
+  "id": "natmuseum",
+  "cat": "culture",
+  "czName": "Národní muzeum",
+  "status": "open",
+  "url": "https://nm.cz/en/visit-us/buildings/museum-complex-of-the-national-museum",
+  "lat": 50.079,
+  "lon": 14.4308,
+  "min": 25,
+  "max": 35,
+  "images": [
+   {
+    "src": "img/natmuseum-1.jpg",
+    "alt": "National Museum floodlit at night",
+    "credit": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Museo_Nacional,_Praga,_Rep%C3%BAblica_Checa,_2022-07-02,_DD_265-267_HDR.jpg"
+   },
+   {
+    "src": "img/natmuseum-2.jpg",
+    "alt": "Monumental staircase inside the National Museum",
+    "credit": "Wikimedia Commons",
+    "license": "Public domain",
+    "link": "https://commons.wikimedia.org/wiki/File:NM_interior_2.jpg"
+   }
+  ],
+  "en": {
+   "name": "National Museum, Wenceslas Square",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-18:00 (no holiday change listed)",
+    "jan1": "closed",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "The official page lists only 1 January as closed. When the building is full, entry pauses for about 30-45 minutes, mostly around noon at weekends and holidays."
+   },
+   "price": "360 CZK adult, 260 CZK students up to 26 and over 65",
+   "duration": "2-3 hours (estimate)",
+   "effort": "Easy to moderate: indoors, several floors",
+   "summary": "The grand palace at the top of Wenceslas Square, with a monumental staircase and the Pantheon hall. Inside are minerals, evolution and Czech history.",
+   "highlights": [
+    "Main staircase and Pantheon",
+    "Halls of Minerals",
+    "The Miracles of Evolution exhibition"
+   ],
+   "tip": "Go right at 10:00 or after 15:00 to avoid the queue. The Christmas market on Wenceslas Square is right outside."
+  },
+  "es": {
+   "name": "Museo Nacional, Plaza de Wenceslao",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-18:00 (sin cambio festivo indicado)",
+    "jan1": "cerrado",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "La página oficial solo indica cierre el 1 de enero. Cuando el edificio está lleno, el ingreso se detiene unos 30-45 minutos, sobre todo hacia el mediodía en fines de semana y festivos."
+   },
+   "price": "360 CZK adulto, 260 CZK estudiantes hasta 26 años y mayores de 65",
+   "duration": "2-3 horas (estimación)",
+   "effort": "Fácil a moderado: bajo techo, varios pisos",
+   "summary": "El gran palacio en lo alto de la Plaza de Wenceslao, con una escalera monumental y la sala del Panteón. Adentro hay minerales, evolución e historia checa.",
+   "highlights": [
+    "Escalera principal y Panteón",
+    "Salas de Minerales",
+    "Exposición Los Milagros de la Evolución"
+   ],
+   "tip": "Ve a las 10:00 en punto o después de las 15:00 para evitar la fila. Al lado está el mercado navideño de la Plaza de Wenceslao."
+  },
+  "pt": {
+   "name": "Museu Nacional, Praça Venceslau",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-18:00 (sem alteração de feriado indicada)",
+    "jan1": "fechado",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "A página oficial só indica fechamento em 1º de janeiro. Quando o prédio lota, a entrada para por uns 30-45 minutos, principalmente por volta do meio-dia nos fins de semana e feriados."
+   },
+   "price": "360 CZK adulto, 260 CZK estudantes até 26 anos e acima de 65",
+   "duration": "2-3 horas (estimativa)",
+   "effort": "Fácil a moderado: ambiente interno, vários andares",
+   "summary": "O grande palácio no alto da Praça Venceslau, com uma escadaria monumental e a sala do Panteão. Lá dentro há minerais, evolução e história tcheca.",
+   "highlights": [
+    "Escadaria principal e Panteão",
+    "Salas de Minerais",
+    "Exposição Os Milagres da Evolução"
+   ],
+   "tip": "Vá às 10:00 em ponto ou depois das 15:00 para evitar a fila. Ao lado fica o mercado de Natal da Praça Venceslau."
+  }
+ },
+ {
   "id": "oldtown",
   "cat": "sights",
   "czName": "Staroměstská radnice s orlojem, Staré Město a Karlův most",
@@ -1758,6 +2309,98 @@ window.PLACES = [
    "tip": "Use sapatos impermeáveis com boa aderência e comece cedo, porque a luz de inverno vai embora antes do fechamento às 17:00."
   },
   "cat": "nature"
+ },
+ {
+  "id": "vysehrad",
+  "cat": "sights",
+  "czName": "Vyšehrad",
+  "status": "outdoor",
+  "url": "https://praha-vysehrad.cz/en/news/",
+  "lat": 50.06445,
+  "lon": 14.42005,
+  "min": 30,
+  "max": 40,
+  "images": [
+   {
+    "src": "img/vysehrad-1.jpg",
+    "alt": "Vyšehrad rock with the basilica towers above the Vltava and a passing boat",
+    "credit": "Jirka.h23",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Vysehrad_as_seen_over_the_Vltava_from_Cisarska_louka_732_cropped.jpg"
+   },
+   {
+    "src": "img/vysehrad-2.jpg",
+    "alt": "Brick ramparts of Vyšehrad in autumn",
+    "credit": "Oslavy 17 11 2024",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Vy%C5%A1ehrad_20241117_125028.jpg"
+   }
+  ],
+  "en": {
+   "name": "Vyšehrad fortress above the river",
+   "hours": {
+    "dec30": "Grounds always open; exhibitions 10:00-18:00",
+    "dec31": "Grounds always open; exhibition hours not confirmed",
+    "jan1": "Grounds always open; casemate tours 10:00-18:00, last at 17:00",
+    "jan2": "Grounds always open; exhibitions 10:00-18:00",
+    "jan3": "Grounds always open; exhibitions 10:00-18:00",
+    "note": "The ramparts are free and open all year. The underground casemates are guided tours of 45-60 minutes; book online because places are limited. The basilica may have scaffolding because its roof is being repaired."
+   },
+   "price": "Grounds free. Casemate tour 330 CZK adult, 295 CZK online; half price advertised for 1 January.",
+   "duration": "1.5-2.5 hours (estimate)",
+   "effort": "Easy to moderate: a short climb, then level paths on the ramparts",
+   "summary": "An old fortress on a rock over the Vltava, quieter than Prague Castle. Walk the ramparts for the river view and see the basilica and the cemetery where Dvořák and Mucha lie.",
+   "highlights": [
+    "River view from the ramparts",
+    "Cemetery of famous Czech artists",
+    "Underground casemates"
+   ],
+   "tip": "Come for sunset, around 16:00. The metro stop Vyšehrad (line C) is a level walk away."
+  },
+  "es": {
+   "name": "Fortaleza de Vyšehrad sobre el río",
+   "hours": {
+    "dec30": "Recinto siempre abierto; exposiciones 10:00-18:00",
+    "dec31": "Recinto siempre abierto; horario de exposiciones sin confirmar",
+    "jan1": "Recinto siempre abierto; visitas a las casamatas 10:00-18:00, última a las 17:00",
+    "jan2": "Recinto siempre abierto; exposiciones 10:00-18:00",
+    "jan3": "Recinto siempre abierto; exposiciones 10:00-18:00",
+    "note": "Las murallas son gratis y están abiertas todo el año. Las casamatas subterráneas se visitan con guía en 45-60 minutos; reserva en línea porque hay cupos limitados. La basílica puede tener andamios por la reparación del techo."
+   },
+   "price": "Recinto gratis. Visita a las casamatas 330 CZK adulto, 295 CZK en línea; anuncian mitad de precio para el 1 de enero.",
+   "duration": "1,5-2,5 horas (estimación)",
+   "effort": "Fácil a moderado: una subida corta y luego caminos planos por las murallas",
+   "summary": "Una antigua fortaleza sobre una roca junto al Moldava, más tranquila que el Castillo de Praga. Camina por las murallas para ver el río y visita la basílica y el cementerio donde están Dvořák y Mucha.",
+   "highlights": [
+    "Vista del río desde las murallas",
+    "Cementerio de artistas checos famosos",
+    "Casamatas subterráneas"
+   ],
+   "tip": "Ve a ver el atardecer, hacia las 16:00. La estación de metro Vyšehrad (línea C) queda a una caminata plana."
+  },
+  "pt": {
+   "name": "Fortaleza de Vyšehrad acima do rio",
+   "hours": {
+    "dec30": "Área externa sempre aberta; exposições 10:00-18:00",
+    "dec31": "Área externa sempre aberta; horário das exposições não confirmado",
+    "jan1": "Área externa sempre aberta; visitas às casamatas 10:00-18:00, última às 17:00",
+    "jan2": "Área externa sempre aberta; exposições 10:00-18:00",
+    "jan3": "Área externa sempre aberta; exposições 10:00-18:00",
+    "note": "As muralhas são gratuitas e abertas o ano todo. As casamatas subterrâneas são visitadas com guia em 45-60 minutos; reserve online porque as vagas são limitadas. A basílica pode ter andaimes por causa da reforma do telhado."
+   },
+   "price": "Área externa grátis. Visita às casamatas 330 CZK adulto, 295 CZK online; metade do preço anunciada para 1º de janeiro.",
+   "duration": "1,5-2,5 horas (estimativa)",
+   "effort": "Fácil a moderado: uma subida curta e depois caminhos planos nas muralhas",
+   "summary": "Uma antiga fortaleza sobre uma rocha à beira do Moldava, mais tranquila que o Castelo de Praga. Caminhe pelas muralhas para ver o rio e visite a basílica e o cemitério onde estão Dvořák e Mucha.",
+   "highlights": [
+    "Vista do rio do alto das muralhas",
+    "Cemitério de artistas tchecos famosos",
+    "Casamatas subterrâneas"
+   ],
+   "tip": "Vá ver o pôr do sol, por volta das 16:00. A estação de metrô Vyšehrad (linha C) fica a uma caminhada plana."
+  }
  },
  {
   "id": "beerspa",
@@ -2594,6 +3237,90 @@ window.PLACES = [
   }
  },
  {
+  "id": "jazzdock",
+  "cat": "culture",
+  "czName": "Jazz Dock",
+  "status": "open",
+  "url": "https://www.jazzdock.cz/en/program",
+  "lat": 50.0774,
+  "lon": 14.4085,
+  "min": 25,
+  "max": 35,
+  "images": [
+   {
+    "src": "img/jazzdock-1.jpg",
+    "alt": "Jazz Dock club lit up at night on the river",
+    "credit": "Jakub Lederer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Jazz_Dock.jpg"
+   }
+  ],
+  "en": {
+   "name": "Live jazz on the river at Jazz Dock",
+   "hours": {
+    "dec30": "Renata Drössler, chanson, 20:00",
+    "dec31": "closed to new guests (New Year's Eve party sold out)",
+    "jan1": "Chuck Wansley & The Mother Funkers, 21:00",
+    "jan2": "Šindler & Brunner Duo, 19:00; Juwana Jenkins, 22:00",
+    "jan3": "Sunday Dixie, 16:00; Jan Spálený & A.S.P.M., 20:00",
+    "note": "Programme read on 29 December. Only New Year's Eve was marked sold out; how many seats are left for the other nights is not shown."
+   },
+   "price": "Seats 350-900 CZK, standing 200-450 CZK, depending on the concert. On 1 January: seat 900 CZK, standing 450 CZK.",
+   "duration": "2-3 hours (estimate)",
+   "effort": "Easy, an evening out",
+   "summary": "A small glass-walled club right on the Vltava in Smíchov, with concerts every evening. Jazz, blues, soul and funk, with drinks and food until midnight.",
+   "highlights": [
+    "Funk and soul on New Year's Day",
+    "Dixieland on Sunday afternoon",
+    "River view from the bar"
+   ],
+   "tip": "Buy seats online, as standing tickets do not include a chair. For the drive home, 0.0 alcohol applies in Czechia."
+  },
+  "es": {
+   "name": "Jazz en vivo junto al río en Jazz Dock",
+   "hours": {
+    "dec30": "Renata Drössler, chanson, 20:00",
+    "dec31": "cerrado para nuevos invitados (fiesta de Fin de Año agotada)",
+    "jan1": "Chuck Wansley & The Mother Funkers, 21:00",
+    "jan2": "Šindler & Brunner Duo, 19:00; Juwana Jenkins, 22:00",
+    "jan3": "Sunday Dixie, 16:00; Jan Spálený & A.S.P.M., 20:00",
+    "note": "Programa consultado el 29 de diciembre. Solo Fin de Año aparecía agotado; no se muestra cuántas sillas quedan para las otras noches."
+   },
+   "price": "Sillas 350-900 CZK, de pie 200-450 CZK, según el concierto. El 1 de enero: silla 900 CZK, de pie 450 CZK.",
+   "duration": "2-3 horas (estimación)",
+   "effort": "Fácil, plan de noche",
+   "summary": "Un club pequeño con paredes de vidrio a orillas del Moldava, en Smíchov, con conciertos cada noche. Jazz, blues, soul y funk, con tragos y comida hasta la medianoche.",
+   "highlights": [
+    "Funk y soul el 1 de enero",
+    "Dixieland el domingo por la tarde",
+    "Vista al río desde la barra"
+   ],
+   "tip": "Compra sillas en línea, porque la boleta de pie no incluye asiento. Para manejar de regreso, en Chequia rige 0,0 de alcohol."
+  },
+  "pt": {
+   "name": "Jazz ao vivo à beira do rio no Jazz Dock",
+   "hours": {
+    "dec30": "Renata Drössler, chanson, 20:00",
+    "dec31": "fechado para novos convidados (festa de Réveillon esgotada)",
+    "jan1": "Chuck Wansley & The Mother Funkers, 21:00",
+    "jan2": "Šindler & Brunner Duo, 19:00; Juwana Jenkins, 22:00",
+    "jan3": "Sunday Dixie, 16:00; Jan Spálený & A.S.P.M., 20:00",
+    "note": "Programação consultada em 29 de dezembro. Só o Réveillon aparecia esgotado; não mostra quantos lugares restam nas outras noites."
+   },
+   "price": "Lugares sentados 350-900 CZK, em pé 200-450 CZK, conforme o show. Em 1º de janeiro: sentado 900 CZK, em pé 450 CZK.",
+   "duration": "2-3 horas (estimativa)",
+   "effort": "Fácil, programa de noite",
+   "summary": "Um clube pequeno com paredes de vidro à beira do Moldava, em Smíchov, com shows toda noite. Jazz, blues, soul e funk, com drinques e comida até a meia-noite.",
+   "highlights": [
+    "Funk e soul em 1º de janeiro",
+    "Dixieland no domingo à tarde",
+    "Vista do rio a partir do bar"
+   ],
+   "tip": "Compre lugares sentados online, porque o ingresso em pé não inclui cadeira. Para dirigir na volta, na Tchéquia vale 0,0 de álcool."
+  }
+ },
+ {
   "id": "mnisek",
   "czName": "Zámek Mníšek pod Brdy",
   "status": "open",
@@ -3058,6 +3785,98 @@ window.PLACES = [
   "cat": "sights"
  },
  {
+  "id": "strahov",
+  "cat": "culture",
+  "czName": "Strahovská knihovna",
+  "status": "open",
+  "url": "https://www.strahovskyklaster.cz/en/for-visitors",
+  "lat": 50.0861,
+  "lon": 14.3892,
+  "min": 25,
+  "max": 30,
+  "images": [
+   {
+    "src": "img/strahov-1.jpg",
+    "alt": "Philosophical Hall of the Strahov library with its painted ceiling",
+    "credit": "Bjørn Erik Pedersen",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Philosophical_Hall_(Strahov_Monastery)_3.jpg"
+   },
+   {
+    "src": "img/strahov-2.jpg",
+    "alt": "Theological Hall of the Strahov library with globes",
+    "credit": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Strahov_Theological_Hall,_Prague_-_7585.jpg"
+   }
+  ],
+  "en": {
+   "name": "Strahov Monastery library",
+   "hours": {
+    "dec30": "09:00-17:00",
+    "dec31": "09:00-12:00",
+    "jan1": "12:00-17:00",
+    "jan2": "09:00-17:00",
+    "jan3": "09:00-17:00",
+    "note": "Official holiday hours. Tickets are normally sold until 16:15. With a regular ticket you see the two halls from the doorway, you do not walk in. The Cabinet of Curiosities is partly closed for conservation."
+   },
+   "price": "Library 220 CZK adult; library and gallery 390 CZK",
+   "duration": "45-60 minutes (estimate)",
+   "effort": "Easy: short indoor visit",
+   "summary": "Two Baroque library halls with painted ceilings, old globes and walls of books. The monastery stands on the hill above Prague Castle, with a fine view of the city.",
+   "highlights": [
+    "Theological Hall",
+    "Philosophical Hall",
+    "City view from the monastery terrace"
+   ],
+   "tip": "Combine it with Petřín Tower or walk downhill to Prague Castle."
+  },
+  "es": {
+   "name": "Biblioteca del Monasterio de Strahov",
+   "hours": {
+    "dec30": "09:00-17:00",
+    "dec31": "09:00-12:00",
+    "jan1": "12:00-17:00",
+    "jan2": "09:00-17:00",
+    "jan3": "09:00-17:00",
+    "note": "Horario oficial de fiestas. Normalmente venden boletas hasta las 16:15. Con la boleta normal ves las dos salas desde la puerta, sin entrar. El Gabinete de Curiosidades está parcialmente cerrado por restauración."
+   },
+   "price": "Biblioteca 220 CZK adulto; biblioteca y galería 390 CZK",
+   "duration": "45-60 minutos (estimación)",
+   "effort": "Fácil: visita corta bajo techo",
+   "summary": "Dos salas barrocas con techos pintados, globos terráqueos antiguos y paredes llenas de libros. El monasterio está en la colina sobre el Castillo de Praga, con una linda vista de la ciudad.",
+   "highlights": [
+    "Sala Teológica",
+    "Sala Filosófica",
+    "Vista de la ciudad desde la terraza del monasterio"
+   ],
+   "tip": "Combínalo con la Torre de Petřín o baja caminando hasta el Castillo de Praga."
+  },
+  "pt": {
+   "name": "Biblioteca do Mosteiro de Strahov",
+   "hours": {
+    "dec30": "09:00-17:00",
+    "dec31": "09:00-12:00",
+    "jan1": "12:00-17:00",
+    "jan2": "09:00-17:00",
+    "jan3": "09:00-17:00",
+    "note": "Horário oficial de festas. Normalmente vendem ingressos até as 16:15. Com o ingresso normal você vê as duas salas da porta, sem entrar. O Gabinete de Curiosidades está parcialmente fechado para restauração."
+   },
+   "price": "Biblioteca 220 CZK adulto; biblioteca e galeria 390 CZK",
+   "duration": "45-60 minutos (estimativa)",
+   "effort": "Fácil: visita curta em ambiente interno",
+   "summary": "Duas salas barrocas com tetos pintados, globos antigos e paredes cheias de livros. O mosteiro fica na colina acima do Castelo de Praga, com uma bela vista da cidade.",
+   "highlights": [
+    "Sala Teológica",
+    "Sala Filosófica",
+    "Vista da cidade do terraço do mosteiro"
+   ],
+   "tip": "Combine com a Torre de Petřín ou desça a pé até o Castelo de Praga."
+  }
+ },
+ {
   "id": "concert",
   "cat": "culture",
   "czName": "Novoroční koncert FOK - Obecní dům, Smetanova síň",
@@ -3244,6 +4063,90 @@ window.PLACES = [
   }
  },
  {
+  "id": "klementinum",
+  "cat": "culture",
+  "czName": "Klementinum, Astronomická věž a Barokní knihovna",
+  "status": "open",
+  "url": "https://prague.eu/en/objevujte/the-clementinum-astronomical-tower-and-baroque-library/",
+  "lat": 50.08667,
+  "lon": 14.41653,
+  "min": 25,
+  "max": 35,
+  "images": [
+   {
+    "src": "img/klementinum-1.jpg",
+    "alt": "Baroque library hall of the Klementinum with globes and a painted ceiling",
+    "credit": "Václav Jiroušek",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Clementinum_baroque_library_2.jpg"
+   }
+  ],
+  "en": {
+   "name": "Klementinum: Baroque library and tower",
+   "hours": {
+    "dec30": "08:00-21:00",
+    "dec31": "08:00-16:00",
+    "jan1": "11:00-21:00",
+    "jan2": "08:00-21:00",
+    "jan3": "08:00-21:00",
+    "note": "Hours from the Czech page of the city tourist office, which lists the holiday dates; its English page shows older times. Guided tours only."
+   },
+   "price": "380 CZK adult, 300 CZK ages 16-26, 230 CZK over 65. The first two morning tours are half price, except on 1 January.",
+   "duration": "About 45-50 minutes, guided",
+   "effort": "Moderate: 172 steps, some steep, and no lift",
+   "summary": "A guided tour past a Baroque library hall with frescoes and globes, up to a tower balcony in the middle of the Old Town. Charles Bridge is around the corner.",
+   "highlights": [
+    "Baroque library hall",
+    "Balcony view at 52 metres",
+    "Historic Meridian Hall"
+   ],
+   "tip": "Book a time slot in English in advance. An evening tour shows the Old Town with its lights on."
+  },
+  "es": {
+   "name": "Klementinum: biblioteca barroca y torre",
+   "hours": {
+    "dec30": "08:00-21:00",
+    "dec31": "08:00-16:00",
+    "jan1": "11:00-21:00",
+    "jan2": "08:00-21:00",
+    "jan3": "08:00-21:00",
+    "note": "Horario de la página checa de la oficina de turismo de la ciudad, que indica las fechas festivas; la página en inglés muestra horas anteriores. Solo con visita guiada."
+   },
+   "price": "380 CZK adulto, 300 CZK de 16 a 26 años, 230 CZK mayores de 65. Las dos primeras visitas de la mañana cuestan la mitad, excepto el 1 de enero.",
+   "duration": "Unos 45-50 minutos, con guía",
+   "effort": "Moderado: 172 escalones, algunos empinados, y sin ascensor",
+   "summary": "Una visita guiada que pasa por una sala de biblioteca barroca con frescos y globos y sube al balcón de una torre en plena Ciudad Vieja. El Puente de Carlos está a la vuelta.",
+   "highlights": [
+    "Sala de la biblioteca barroca",
+    "Vista desde el balcón a 52 metros",
+    "Histórica Sala del Meridiano"
+   ],
+   "tip": "Reserva con tiempo un horario en inglés. En una visita nocturna se ve la Ciudad Vieja iluminada."
+  },
+  "pt": {
+   "name": "Klementinum: biblioteca barroca e torre",
+   "hours": {
+    "dec30": "08:00-21:00",
+    "dec31": "08:00-16:00",
+    "jan1": "11:00-21:00",
+    "jan2": "08:00-21:00",
+    "jan3": "08:00-21:00",
+    "note": "Horário da página tcheca do escritório de turismo da cidade, que indica as datas festivas; a página em inglês mostra horários antigos. Só com visita guiada."
+   },
+   "price": "380 CZK adulto, 300 CZK de 16 a 26 anos, 230 CZK acima de 65. As duas primeiras visitas da manhã custam metade, exceto em 1º de janeiro.",
+   "duration": "Cerca de 45-50 minutos, com guia",
+   "effort": "Moderado: 172 degraus, alguns íngremes, e sem elevador",
+   "summary": "Uma visita guiada que passa por uma sala de biblioteca barroca com afrescos e globos e sobe até a varanda de uma torre no meio da Cidade Velha. A Ponte Carlos fica logo ali.",
+   "highlights": [
+    "Sala da biblioteca barroca",
+    "Vista da varanda a 52 metros",
+    "Histórica Sala do Meridiano"
+   ],
+   "tip": "Reserve com antecedência um horário em inglês. Numa visita à noite dá para ver a Cidade Velha iluminada."
+  }
+ },
+ {
   "id": "brewerytour",
   "cat": "food",
   "czName": "Pilsner Urquell: The Original Beer Experience",
@@ -3335,6 +4238,90 @@ window.PLACES = [
     "Aula para tirar chope na Tapster Academy"
    ],
    "tip": "Comprem online um ingresso com horário marcado. Para reservas de grupos, escrevam para info@pilsnerexperience.com ou liguem para +420 601 601 842 (segunda a sexta)."
+  }
+ },
+ {
+  "id": "mucha",
+  "cat": "culture",
+  "czName": "Muchovo muzeum, palác Savarin",
+  "status": "open",
+  "url": "https://www.mucha.eu/en",
+  "lat": 50.08496,
+  "lon": 14.42492,
+  "min": 25,
+  "max": 35,
+  "images": [
+   {
+    "src": "img/mucha-1.jpg",
+    "alt": "Baroque front of the Savarin Palace on Na Příkopě",
+    "credit": "Crestyl",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pal%C3%A1c_Savarin_pr%C5%AF%C4%8Del%C3%AD.jpg"
+   }
+  ],
+  "en": {
+   "name": "Mucha Museum in the Savarin Palace",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-16:00",
+    "jan1": "10:00-18:00 (regular hours)",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "Open daily; only 24 December is listed as closed. No special hours are listed for 1 January."
+   },
+   "price": "350 CZK adult, 250 CZK students and from 65",
+   "duration": "1-1.5 hours (estimate)",
+   "effort": "Easy: indoors, lift available",
+   "summary": "More than eighty works by Alphonse Mucha, the master of Art Nouveau posters, from his family's collection. Includes a digital look at his Slav Epic, in a Baroque palace in the centre.",
+   "highlights": [
+    "Famous Art Nouveau posters",
+    "Digital Slav Epic projections",
+    "Works from the family collection"
+   ],
+   "tip": "There is an older, separate Mucha museum in Prague. For this one, go to Na Příkopě 10."
+  },
+  "es": {
+   "name": "Museo Mucha en el Palacio Savarin",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-16:00",
+    "jan1": "10:00-18:00 (horario habitual)",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "Abre todos los días; solo figura cerrado el 24 de diciembre. No hay horario especial indicado para el 1 de enero."
+   },
+   "price": "350 CZK adulto, 250 CZK estudiantes y desde 65 años",
+   "duration": "1-1,5 horas (estimación)",
+   "effort": "Fácil: bajo techo, hay ascensor",
+   "summary": "Más de ochenta obras de Alphonse Mucha, el maestro de los afiches art nouveau, de la colección de su familia. Incluye una mirada digital a su Epopeya Eslava, en un palacio barroco del centro.",
+   "highlights": [
+    "Afiches famosos del art nouveau",
+    "Proyecciones digitales de la Epopeya Eslava",
+    "Obras de la colección familiar"
+   ],
+   "tip": "En Praga hay otro museo Mucha más antiguo. Para este, ve a Na Příkopě 10."
+  },
+  "pt": {
+   "name": "Museu Mucha no Palácio Savarin",
+   "hours": {
+    "dec30": "10:00-18:00",
+    "dec31": "10:00-16:00",
+    "jan1": "10:00-18:00 (horário normal)",
+    "jan2": "10:00-18:00",
+    "jan3": "10:00-18:00",
+    "note": "Abre todos os dias; só 24 de dezembro consta como fechado. Não há horário especial indicado para 1º de janeiro."
+   },
+   "price": "350 CZK adulto, 250 CZK estudantes e a partir de 65 anos",
+   "duration": "1-1,5 hora (estimativa)",
+   "effort": "Fácil: ambiente interno, há elevador",
+   "summary": "Mais de oitenta obras de Alphonse Mucha, o mestre dos cartazes art nouveau, da coleção da família. Inclui um olhar digital sobre sua Epopeia Eslava, num palácio barroco no centro.",
+   "highlights": [
+    "Cartazes famosos do art nouveau",
+    "Projeções digitais da Epopeia Eslava",
+    "Obras da coleção da família"
+   ],
+   "tip": "Em Praga há outro museu Mucha, mais antigo. Para este, vá à Na Příkopě 10."
   }
  },
  {
