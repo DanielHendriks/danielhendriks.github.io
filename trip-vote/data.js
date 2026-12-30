@@ -66,7 +66,7 @@ window.PLACES = [
     "Vistas de las ruinas desde la pradera de abajo",
     "Entorno en el valle junto al arroyo Zákolany"
    ],
-   "tip": "Ve a primera hora de la tarde, cuando todavía hay buena luz, y usa botas con buen agarre. No cuentes con poder entrar."
+   "tip": "Ve temprano en la tarde, cuando todavía hay buena luz, y usa botas con buen agarre. No cuentes con poder entrar."
   },
   "pt": {
    "name": "Ruínas do Castelo de Okoř",
@@ -142,7 +142,7 @@ window.PLACES = [
    "tip": "Park at a P+R near a metro station and ride in. From the north-west, check the last metro (about 01:40-01:50 from the line ends) and do not rely on trains, which wind down from about 18:00-20:00. For a view over the city you could try Letná, but expect no organised show, and fireworks are banned there."
   },
   "es": {
-   "name": "Fiesta de Nochevieja en la Plaza de la Ciudad Vieja",
+   "name": "Fiesta de Fin de Año en la Plaza de la Ciudad Vieja",
    "hours": {
     "dec30": "cerrado",
     "dec31": "17:00-24:00 (show familiar 17:00, banda en vivo y DJ 19:00-24:00)",
@@ -160,7 +160,7 @@ window.PLACES = [
     "Show familiar a las 17:00",
     "Mercado y árbol de Navidad en la misma plaza"
    ],
-   "tip": "Estacionen en un P+R junto a una estación de metro y sigan en metro. Si vuelven hacia el noroeste, revisen el último metro (entre 01:40 y 01:50 aprox. desde las terminales) y no cuenten con los trenes, que van reduciendo el servicio desde las 18:00-20:00 aprox. Para ver la ciudad desde arriba pueden probar Letná, pero no habrá show organizado y allí la pirotecnia está prohibida."
+   "tip": "Parqueen en un P+R junto a una estación de metro y sigan en metro. Si vuelven hacia el noroeste, revisen el último metro (entre 01:40 y 01:50 aprox. desde las terminales) y no cuenten con los trenes, que van reduciendo el servicio desde las 18:00-20:00 aprox. Para ver la ciudad desde arriba pueden probar Letná, pero no habrá show organizado y allí la pirotecnia está prohibida."
   },
   "pt": {
    "name": "Festa de Réveillon na Praça da Cidade Velha",
@@ -251,7 +251,7 @@ window.PLACES = [
     "Cimientos de la antigua iglesia y la escuela",
     "Fosa común de los hombres y la vista a través del valle"
    ],
-   "tip": "El valle está expuesto, así que abrígate contra el viento. Puedes descargar la audioguía gratuita en tu teléfono."
+   "tip": "El valle está expuesto, así que abrígate contra el viento. Puedes descargar la audioguía gratuita en tu celular."
   },
   "pt": {
    "name": "Memorial de Lidice",
@@ -328,14 +328,14 @@ window.PLACES = [
     "jan3": "no confirmado",
     "note": "Los horarios festivos publicados por el local llegan hasta el 1 de enero. Horario normal de sábado y domingo (del 2 al 3 de enero): 10:00-22:00."
    },
-   "price": "Vuelta de adulto de 10 minutos 350 CZK (350-400 CZK con horario reservado en línea en fines de semana y feriados); pasamontañas 100 CZK (sin fecha)",
+   "price": "Vuelta de adulto de 10 minutos 350 CZK (350-400 CZK con horario reservado en línea en fines de semana y festivos); pasamontañas 100 CZK (sin fecha)",
    "duration": "Alrededor de 1 hora, con registro y una o dos tandas",
    "effort": "Moderado",
-   "summary": "Un kartódromo eléctrico bajo techo en el borde oeste de Praga, con dos pistas y un bistró. Se llega fácil en auto desde el noroeste.",
+   "summary": "Un kartódromo eléctrico bajo techo en el borde oeste de Praga, con dos pistas y un bistró. Se llega fácil en carro desde el noroeste.",
    "highlights": [
     "Karts eléctricos bajo techo",
-    "Tandas para niños y karts de dos plazas",
-    "Estacionamiento gratis y bistró en el lugar"
+    "Tandas para niños y karts de dos puestos",
+    "Parqueadero gratis y bistró en el lugar"
    ],
    "tip": "Las tandas de adultos son para mayores de 12 años con más de 155 cm de estatura. Reserven en línea; pueden llevar su propio pasamontañas."
   },
@@ -496,14 +496,14 @@ window.PLACES = [
     "jan3": "no confirmado",
     "note": "Horario normal: todos los días 10:00-20:00. No se encontraron horarios festivos y el sitio oficial rechazó el acceso automatizado. El 1 de enero la ley checa obliga a cerrar las tiendas con más de 200 m2 de superficie de venta; las más pequeñas pueden abrir, pero esto no está confirmado aquí."
    },
-   "price": "No se indica cobro de entrada; el estacionamiento es gratis",
+   "price": "No se indica cobro de entrada; el parqueadero es gratis",
    "duration": "2-3 horas",
    "effort": "Caminata fácil",
    "summary": "Un centro comercial outlet en Tuchoměřice, junto al aeropuerto de Praga, muy cerca para quienes se alojan al noroeste de la ciudad. El 30 de diciembre o del 2 al 3 de enero son opciones más seguras que el 1 de enero.",
    "highlights": [
     "Tiendas de marca con descuento",
     "Cerca del aeropuerto",
-    "Estacionamiento gratis"
+    "Parqueadero gratis"
    ],
    "tip": "Antes de ir, llamen al +420 702 222 433 o revisen pop.cz para conocer los horarios festivos."
   },
@@ -671,7 +671,7 @@ window.PLACES = [
     "jan1": "no confirmado",
     "jan2": "no confirmado",
     "jan3": "no confirmado",
-    "note": "El 30 de diciembre sigue el horario publicado para diciembre (miércoles); no se anuncian cambios por las fiestas. Horario habitual de diciembre: lunes y miércoles 17:00-22:00, martes y jueves 14:00-22:00, viernes a domingo 09:00-22:00; los feriados tienen horario de fin de semana. No se encontró un horario de enero ni un aviso para Nochevieja. La última entrada se vende 1 hora antes del cierre. Teléfono +420 606 693 862."
+    "note": "El 30 de diciembre sigue el horario publicado para diciembre (miércoles); no se anuncian cambios por las fiestas. Horario habitual de diciembre: lunes y miércoles 17:00-22:00, martes y jueves 14:00-22:00, viernes a domingo 09:00-22:00; los festivos tienen horario de fin de semana. No se encontró un horario de enero ni un aviso para el 31 de diciembre. La última entrada se vende 1 hora antes del cierre. Teléfono +420 606 693 862."
    },
    "price": "Adulto 110 CZK por 1 hora, 180 CZK por 2 horas, 210 CZK todo el día (sitio web actual, sin fecha)",
    "duration": "2-3 horas",
@@ -774,7 +774,7 @@ window.PLACES = [
     "Comida y bebidas calientes checas",
     "Cuarteto de jazz el 2 de enero de 16:00 a 19:00"
    ],
-   "tip": "Las dos plazas están a unos 10 minutos a pie. Vayan en metro (Staroměstská o Můstek) en lugar de entrar en auto al centro, y vayan por la mañana para encontrar menos gente."
+   "tip": "Las dos plazas están a unos 10 minutos a pie. Vayan en metro (Staroměstská o Můstek) en lugar de entrar en carro al centro, y vayan en la mañana para encontrar menos gente."
   },
   "pt": {
    "name": "Feiras de Natal: Praça da Cidade Velha e Praça Venceslau",
@@ -857,7 +857,7 @@ window.PLACES = [
     "note": "Del 30 dic al 1 ene, según el aviso de Navidad del museo. Los días 2 y 3 ene (sáb-dom) no figuran en ese aviso; siguen el horario publicado de miércoles a domingo 10:00-18:00, que también aparece en los listados de exposiciones actuales que se extienden hasta 2027. El café tiene el mismo horario que el museo del 30 dic al 1 ene."
    },
    "price": "Adulto 90 CZK las exposiciones permanentes del palacio; exposición arqueológica Archevita 160 CZK (lista de precios oficial)",
-   "duration": "Cerca de 1.5-2 horas (estimación)",
+   "duration": "Cerca de 1,5-2 horas (estimación)",
    "effort": "Fácil a moderado: exposiciones bajo techo en un palacio histórico; cuenta con algunas escaleras",
    "summary": "Museo regional en el palacio de Roztoky, justo al norte de Praga, con muestras permanentes sobre la administración de la finca y la vida de veraneo. También tiene exposiciones temporales y una exposición arqueológica aparte, Archevita.",
    "highlights": [
@@ -865,7 +865,7 @@ window.PLACES = [
     "La vida de veraneo en el antiguo Roztoky",
     "Exposición de juguetes populares (11 dic 2026 - 27 jun 2027)"
    ],
-   "tip": "Es una buena opción calentita para la tarde del día de Año Nuevo; Roztoky está a un corto viaje en tren suburbano desde Praga."
+   "tip": "Es una buena opción bajo techo para la tarde del día de Año Nuevo; Roztoky está a un corto viaje en tren suburbano desde Praga."
   },
   "pt": {
    "name": "Museu da Boêmia Central, Roztoky",
@@ -949,7 +949,7 @@ window.PLACES = [
     "note": "El palacete abre solo de abril a octubre (mar-dom 10:00-18:00, horario estándar de temporada). El sitio de turismo de la ciudad dice que el parque es de libre acceso todo el año."
    },
    "price": "Parque gratis. Palacete adulto 120 CZK (cerrado en estas fechas)",
-   "duration": "Cerca de 1-1.5 horas (estimación)",
+   "duration": "Cerca de 1-1,5 horas (estimación)",
    "effort": "Fácil: caminata casi plana por avenidas anchas, con una pendiente empinada en una pequeña parte al oeste",
    "summary": "Pabellón de caza renacentista de 1555-1556, con planta de estrella de seis puntas, dentro de un antiguo parque de caza amurallado. La Batalla de la Montaña Blanca de 1620 se libró junto al muro del parque.",
    "highlights": [
@@ -1042,16 +1042,16 @@ window.PLACES = [
     "jan3": "16:00-21:00",
     "note": "Página oficial: abierto todos los días de 16:00 a 21:00, último ingreso 20:30. Temporada del 16 de octubre de 2026 al 31 de enero de 2027; cerrado el 24 de diciembre."
    },
-   "price": "Adulto: 30 y 31 de diciembre, 370 CZK en boletería y 300 en línea. Del 1 al 3 de enero (feriado/fin de semana), 420 en boletería y 400 en línea. Familia 2+2 en línea: 850 (30 y 31 de diciembre), 1200 (del 1 al 3 de enero).",
+   "price": "Adulto: 30 y 31 de diciembre, 370 CZK en taquilla y 300 en línea. Del 1 al 3 de enero (festivo/fin de semana), 420 en taquilla y 400 en línea. Familia 2+2 en línea: 850 (30 y 31 de diciembre), 1200 (del 1 al 3 de enero).",
    "duration": "Alrededor de 1 hora o más (estimado)",
    "effort": "Caminata fácil al aire libre",
    "summary": "Un recorrido de luces al aire libre junto al río Moldava que cuenta la historia del emperador Carlos IV con miles de luces LED y esculturas, incluidos un Puente de Carlos y una corona iluminados.",
    "highlights": [
     "Modelos de luz de edificios famosos y las joyas de la corona",
     "A orillas del río",
-    "Paseo en barco iluminado opcional el 30 de diciembre y del 1 al 3 de enero (boleto aparte o combinado)"
+    "Paseo en barco iluminado opcional el 30 de diciembre y del 1 al 3 de enero (boleta aparte o combinada)"
    ],
-   "tip": "Compren en línea para ahorrar y abríguense bien. Estacionamiento: lugares reservados en Podolské nábřeží, el estacionamiento del Plavecký stadion Podolí o el estacionamiento vigilado en Dvorecké náměstí. El estacionamiento dentro del recinto está cerrado en invierno."
+   "tip": "Compren en línea para ahorrar y abríguense bien. Parqueadero: cupos reservados en Podolské nábřeží, el parqueadero del Plavecký stadion Podolí o el parqueadero vigilado en Dvorecké náměstí. El parqueadero dentro del recinto está cerrado en invierno."
   },
   "pt": {
    "name": "Parque de luzes Story of Lights: Carlos IV",
@@ -1217,16 +1217,16 @@ window.PLACES = [
     "jan1": "desde las 15:00",
     "jan2": "no confirmado",
     "jan3": "no confirmado",
-    "note": "El aviso de feriados con fecha 1.12.2026 cubre el 31 de diciembre y el 1 de enero; no indica hora de cierre para el 1 de enero. Horario normal: lunes a jueves y domingo 11:00-24:00, viernes y sábado 11:00-01:00 (el 30 de diciembre es miércoles, el 2 de enero sábado y el 3 de enero domingo)."
+    "note": "El aviso de festivos con fecha 1.12.2026 cubre el 31 de diciembre y el 1 de enero; no indica hora de cierre para el 1 de enero. Horario normal: lunes a jueves y domingo 11:00-24:00, viernes y sábado 11:00-01:00 (el 30 de diciembre es miércoles, el 2 de enero sábado y el 3 de enero domingo)."
    },
-   "price": "Por pista y por hora (lista vigente desde 1.9.2025): 30 de diciembre 370 CZK 11:00-14:00, 470 CZK 14:00-17:00, 570 CZK desde las 17:00; 1 de enero (tarifa de feriado) y 2 de enero 490 CZK, 590 CZK desde las 17:00; 3 de enero 490 CZK",
+   "price": "Por pista y por hora (lista vigente desde 1.9.2025): 30 de diciembre 370 CZK 11:00-14:00, 470 CZK 14:00-17:00, 570 CZK desde las 17:00; 1 de enero (tarifa de festivo) y 2 de enero 490 CZK, 590 CZK desde las 17:00; 3 de enero 490 CZK",
    "duration": "1-2 horas",
    "effort": "Ligero a moderado",
-   "summary": "Un boliche de seis pistas con restaurante en el lado oeste de Praga, práctico para llegar en auto desde el noroeste. Abre la tarde de Año Nuevo.",
+   "summary": "Una bolera de seis pistas con restaurante en el lado oeste de Praga, práctica para llegar en carro desde el noroeste. Abre la tarde de Año Nuevo.",
    "highlights": [
     "Seis pistas profesionales",
     "Restaurante en el lugar",
-    "Lugares de estacionamiento frente al edificio"
+    "Cupos de parqueadero frente al edificio"
    ],
    "tip": "Como solo hay seis pistas, reserven antes en línea (bowlingmanta.isportsystem.cz) o llamen al +420 235 302 220. El local recomienda un máximo de 6 personas por pista."
   },
@@ -1393,7 +1393,7 @@ window.PLACES = [
     "jan1": "cerrado",
     "jan2": "09:00-15:00",
     "jan3": "09:00-15:00",
-    "note": "Según el aviso de Navidad 2026 del museo. Las visitas guiadas empiezan a la hora en punto; la última visita corta (A) es 1 hora antes del cierre y la última visita completa (B) 2 horas antes. El sitio también anuncia un evento de paseo en tren de Año Nuevo (13:00-16:00, 200 CZK, solo boletos en línea) sin indicar la fecha; el aviso muestra el 31 dic cerrado, así que no cuentes con él."
+    "note": "Según el aviso de Navidad 2026 del museo. Las visitas guiadas empiezan a la hora en punto; la última visita corta (A) es 1 hora antes del cierre y la última visita completa (B) 2 horas antes. El sitio también anuncia un evento de paseo en tren de Año Nuevo (13:00-16:00, 200 CZK, solo boletas en línea) sin indicar la fecha; el aviso muestra el 31 dic cerrado, así que no cuentes con él."
    },
    "price": "Adulto 100 CZK la visita corta A, 160 CZK la visita completa B (lista de precios oficial)",
    "duration": "1 hora (visita A) o 2 horas (visita B)",
@@ -1489,7 +1489,7 @@ window.PLACES = [
     "La vista de la Ciudad Vieja desde la torre",
     "El Puente de Carlos, con sus estatuas y la vista del castillo"
    ],
-   "tip": "Habrá mucha gente por Año Nuevo, así que vayan temprano y cuiden sus bolsos. Dejen el auto fuera del centro y usen el transporte público."
+   "tip": "Habrá mucha gente por Año Nuevo, así que vayan temprano y cuiden sus bolsos. Dejen el carro fuera del centro y usen el transporte público."
   },
   "pt": {
    "name": "Passeio pela Cidade Velha, Relógio Astronômico e Ponte Carlos",
@@ -1565,7 +1565,7 @@ window.PLACES = [
    "tip": "Drive there early and set the map to Královice u Slaného; the driver should not drink, as Czech law allows zero alcohol."
   },
   "es": {
-   "name": "Fuegos artificiales del pueblo en Nochevieja, Královice",
+   "name": "Fuegos artificiales del pueblo el 31 de diciembre, Královice",
    "hours": {
     "dec30": "sin evento",
     "dec31": "17:30 programa, 18:00 fuegos artificiales",
@@ -1579,11 +1579,11 @@ window.PLACES = [
    "effort": "Fácil; campo al aire libre",
    "summary": "El espectáculo organizado del 31 de diciembre que encontramos al noroeste de Praga. El programa empieza a las 17:30 y los fuegos son a las 18:00.",
    "highlights": [
-    "Fuegos artificiales en la propia Nochevieja",
+    "Fuegos artificiales la misma noche del 31",
     "Se anuncia vino espumoso para el brindis de Año Nuevo",
     "Temprano, así la medianoche se puede pasar en otro lugar"
    ],
-   "tip": "Vayan en auto con tiempo y busquen Královice u Slaného en el mapa; quien maneja no debe beber, ya que la ley checa exige cero alcohol."
+   "tip": "Vayan en carro con tiempo y busquen Královice u Slaného en el mapa; quien maneja no debe beber, ya que la ley checa exige cero alcohol."
   },
   "pt": {
    "name": "Fogos da vila na noite de Réveillon, Královice",
@@ -1750,7 +1750,7 @@ window.PLACES = [
     "jan3": "no confirmado",
     "note": "Horario habitual: todos los días de 11:30-22:00 durante todo el año. No se encontró ningún aviso de fiestas para estas fechas. Atención telefónica 09:00-20:00, +420 777 00 18 18."
    },
-   "price": "Una tina para 1-2 personas: 3,290 CZK por 60 minutos, 4,990 CZK por 90 minutos; dos tinas para 3-4 personas por 60 minutos: 5,890 CZK (sitio web actual, sin fecha)",
+   "price": "Una tina para 1-2 personas: 3.290 CZK por 60 minutos, 4.990 CZK por 90 minutos; dos tinas para 3-4 personas por 60 minutos: 5.890 CZK (sitio web actual, sin fecha)",
    "duration": "60-90 minutos",
    "effort": "Muy fácil",
    "summary": "Un baño privado en una tina tibia con lúpulo y levadura de cerveza, con cerveza Bernard ilimitada durante la sesión. Tiene varias sucursales en Praga.",
@@ -1828,13 +1828,13 @@ window.PLACES = [
    "name": "Crucero turístico por el río Moldava, 50 minutos (Prague Boats)",
    "hours": {
     "dec30": "salidas anunciadas a las 10:00 y 10:30; versión vespertina a las 16:00 y 16:20",
-    "dec31": "cruceros de Nochevieja anunciados a las 17:00, 20:30, 22:00 y 23:00; horarios diurnos del crucero de 50 minutos no confirmados",
+    "dec31": "cruceros de Fin de Año anunciados a las 17:00, 20:30, 22:00 y 23:00; horarios diurnos del crucero de 50 minutos no confirmados",
     "jan1": "sale todos los días; horarios no confirmados",
     "jan2": "sale todos los días; horarios no confirmados",
     "jan3": "sale todos los días; horarios no confirmados",
-    "note": "La empresa indica que los cruceros turísticos salen todos los días, todo el año. Los horarios del 30 de diciembre vienen de su lista de reservas consultada el 29 de diciembre y pueden no ser el horario completo. La página de Nochevieja no indica el año; algunos de esos cruceros están agotados o no se pueden reservar en línea. Revisen los horarios en el calendario de reservas."
+    "note": "La empresa indica que los cruceros turísticos salen todos los días, todo el año. Los horarios del 30 de diciembre vienen de su lista de reservas consultada el 29 de diciembre y pueden no ser el horario completo. La página de Fin de Año no indica el año; algunos de esos cruceros están agotados o no se pueden reservar en línea. Revisen los horarios en el calendario de reservas."
    },
-   "price": "Adulto 18 EUR, 16.20 EUR en línea; niños de 3 a 11 años 10.80 EUR en línea; menores de 3 gratis (un artículo de invierno de 2023 indicaba desde 350 CZK). Los cruceros de Nochevieja son mucho más caros: el único precio publicado es desde 339 EUR.",
+   "price": "Adulto 18 EUR, 16,20 EUR en línea; niños de 3 a 11 años 10,80 EUR en línea; menores de 3 gratis (un artículo de invierno de 2023 indicaba desde 350 CZK). Los cruceros de Fin de Año son mucho más caros: el único precio publicado es desde 339 EUR.",
    "duration": "50 minutos",
    "effort": "Muy fácil: se va sentado; hay escaleras a la cubierta superior al aire libre",
    "summary": "Un paseo corto por el río junto al Puente de Carlos y bajo el Castillo de Praga, en un barco con calefacción y ventanas panorámicas. Un buen descanso después de caminar por la Ciudad Vieja.",
@@ -1923,15 +1923,15 @@ window.PLACES = [
     "jan1": "11:00-18:00",
     "jan2": "09:00-18:00",
     "jan3": "09:00-18:00 (entrada gratis)",
-    "note": "Horario oficial de Navidad 2026 para el edificio principal en Letná. La venta de boletos termina 30 minutos antes del cierre. El 3 de enero no se venden ni se reservan boletos, y la mina de carbón y minerales y el estudio de TV están cerrados."
+    "note": "Horario oficial de Navidad 2026 para el edificio principal en Letná. La venta de boletas termina 30 minutos antes del cierre. El 3 de enero no se venden ni se reservan boletas, y la mina de carbón y minerales y el estudio de TV están cerrados."
    },
    "price": "330 CZK adulto (lista de precios oficial 2026); gratis el 3 de enero de 2027. Recargo por la mina 60 CZK.",
    "duration": "2-4 horas (estimación)",
    "effort": "Bajo a moderado: caminata bajo techo por varios pisos",
-   "summary": "El principal museo checo de tecnología, en el distrito de Letná de Praga. Su sala de transporte exhibe locomotoras, autos y aviones, y hay otras exposiciones sobre temas como astronomía y minería.",
+   "summary": "El principal museo checo de tecnología, en el distrito de Letná de Praga. Su sala de transporte exhibe locomotoras, carros y aviones, y hay otras exposiciones sobre temas como astronomía y minería.",
    "highlights": [
     "Sala de transporte con aviones colgando del techo",
-    "Autos y locomotoras históricos",
+    "Carros y locomotoras históricos",
     "Instrumentos astronómicos de la época de Rodolfo II"
    ],
    "tip": "El 3 de enero es gratis, pero el día gratuito puede estar muy lleno y la mina está cerrada, así que paga otro día si quieres verla."
@@ -2028,7 +2028,7 @@ window.PLACES = [
     "Una plaza histórica como punto de observación",
     "Al noroeste de Praga"
    ],
-   "tip": "Lleguen bastante antes de las 18:00 y estacionen fuera de la plaza; revisen ese día si hay cambios de tránsito."
+   "tip": "Lleguen bastante antes de las 18:00 y parqueen fuera de la plaza; revisen ese día si hay cambios de tránsito."
   },
   "pt": {
    "name": "Fogos de Ano-Novo em Slaný",
@@ -2102,10 +2102,10 @@ window.PLACES = [
     "jan1": "no confirmado",
     "jan2": "no confirmado",
     "jan3": "no confirmado",
-    "note": "Horario normal: todos los días de 10:00-22:00. El sitio no indica excepciones por feriados, así que comprueben que se pueda reservar su fecha y hora."
+    "note": "Horario normal: todos los días de 10:00-22:00. El sitio no indica excepciones por festivos, así que comprueben que se pueda reservar su fecha y hora."
    },
-   "price": "Desde 1,690-1,790 CZK por equipo, no por persona (sin fecha)",
-   "duration": "60 minutos por juego; calculen entre 1 y 1.5 horas",
+   "price": "Desde 1.690-1.790 CZK por equipo, no por persona (sin fecha)",
+   "duration": "60 minutos por juego; calculen entre 1 y 1,5 horas",
    "effort": "Poco esfuerzo físico; resolución de acertijos",
    "summary": "Cinco salas de escape temáticas cerca del centro, todas disponibles en inglés o checo. No encontré ninguna sala de escape bajo techo en Praga que ofrezca claramente español.",
    "highlights": [
@@ -2279,9 +2279,9 @@ window.PLACES = [
     "jan3": "Parque 08:00-17:00",
     "note": "Los horarios del parque son del calendario mensual oficial de diciembre y enero. El mismo sitio también dice que el parque abre desde el amanecer hasta el anochecer, así que planea salir antes de que oscurezca. Interiores: tres recorridos figuran como cerrados hasta el 31 de diciembre, los demás (incluidas las visitas de Adviento) no muestran fechas, y no hay visitas interiores publicadas del 1 al 3 de enero. Considera que el interior del palacio no está abierto."
    },
-   "price": "Parque: las páginas oficiales no indican cobro de entrada (verifícalo al llegar); los estacionamientos son de pago. Las visitas interiores (ninguna publicada para estos días) cuestan 160-280 CZK por adulto según la lista de precios sin fecha.",
-   "duration": "1.5-3 horas (estimación).",
-   "effort": "Caminata fácil y plana, pero las distancias son largas en un parque de casi 300 ha; los estacionamientos principales están a unos 800-1200 m del palacio.",
+   "price": "Parque: las páginas oficiales no indican cobro de entrada (verifícalo al llegar); los parqueaderos son de pago. Las visitas interiores (ninguna publicada para estos días) cuestan 160-280 CZK por adulto según la lista de precios sin fecha.",
+   "duration": "1,5-3 horas (estimación).",
+   "effort": "Caminata fácil y plana, pero las distancias son largas en un parque de casi 300 ha; los parqueaderos principales están a unos 800-1200 m del palacio.",
    "summary": "Un palacio barroco de la familia Chotek en un gran parque paisajístico junto al Moldava, con pabellones, puentes y un recinto de gamos. En este período, cuenta solo con el parque y los exteriores.",
    "highlights": [
     "Palacio barroco con cúpula y explanada formal",
@@ -2383,7 +2383,7 @@ window.PLACES = [
     "Entorno junto al río",
     "Una hora después del espectáculo de Slaný, la misma tarde"
    ],
-   "tip": "Vayan temprano, porque estacionar cerca del río puede ser difícil, y revisen ese día el sitio web de la ciudad."
+   "tip": "Vayan temprano, porque parquear cerca del río puede ser difícil, y revisen ese día el sitio web de la ciudad."
   },
   "pt": {
    "name": "Fogos de Ano-Novo à beira do rio, Kralupy",
@@ -2464,18 +2464,18 @@ window.PLACES = [
     "jan1": "cerrado",
     "jan2": "cerrado",
     "jan3": "La bohème 19:00",
-    "note": "'Cerrado' significa que ese día no hay La bohème. Otras opciones: 30 de diciembre, ballet Cascanueces 15:00 y 19:00 (solo quedan 2 y 1 boletos), Die Zauberflöte (La flauta mágica) agotada. 1 de enero, Hänsel und Gretel 17:00 (Ópera Estatal) o La novia vendida 17:00 (Teatro Nacional), con boletos disponibles. 2 de enero, Cascanueces agotado. La bohème se canta en italiano con sobretítulos en inglés."
+    "note": "'Cerrado' significa que ese día no hay La bohème. Otras opciones: 30 de diciembre, ballet Cascanueces 15:00 y 19:00 (solo quedan 2 y 1 boletas), Die Zauberflöte (La flauta mágica) agotada. 1 de enero, Hänsel und Gretel 17:00 (Ópera Estatal) o La novia vendida 17:00 (Teatro Nacional), con boletas disponibles. 2 de enero, Cascanueces agotado. La bohème se canta en italiano con sobretítulos en inglés."
    },
    "price": "31 de diciembre: 790-1990 CZK. 3 de enero: 490-1490 CZK (según un revendedor).",
    "duration": "2 horas 15 minutos con un intermedio de 20 minutos",
    "effort": "Fácil, sentados",
-   "summary": "La historia de amor de Puccini sobre jóvenes artistas en París, en la Ópera Estatal. Todavía había boletos a la venta; un revendedor indicaba menos del 10% de las butacas libres para el 31 de diciembre y menos del 25% para el 3 de enero.",
+   "summary": "La historia de amor de Puccini sobre jóvenes artistas en París, en la Ópera Estatal. Todavía había boletas a la venta; un revendedor indicaba menos del 10% de las sillas libres para el 31 de diciembre y menos del 25% para el 3 de enero.",
    "highlights": [
     "La famosa música de Puccini",
     "Un teatro de ópera histórico y muy ornamentado",
     "Sobretítulos en inglés"
    ],
-   "tip": "Reserven cuanto antes en el sitio del Teatro Nacional. Hay un estacionamiento techado (Parking Centrum) al que se entra desde la calle Wilsonova, junto al edificio, a 60 CZK por hora."
+   "tip": "Reserven cuanto antes en el sitio del Teatro Nacional. Hay un parqueadero cubierto (Parking Centrum) al que se entra desde la calle Wilsonova, junto al edificio, a 60 CZK por hora."
   },
   "pt": {
    "name": "La bohème (Puccini) na Ópera Estatal",
@@ -2551,15 +2551,15 @@ window.PLACES = [
    "name": "Palacio de Mníšek pod Brdy",
    "hours": {
     "dec30": "Cerrado",
-    "dec31": "10:00-14:00 (programa de Nochevieja)",
+    "dec31": "10:00-14:00 (programa de Fin de Año)",
     "jan1": "13:00-15:00 (programa de Año Nuevo)",
     "jan2": "11:00-14:00",
     "jan3": "11:00-14:00",
     "note": "Sitio oficial: cerrado del 23 al 30 dic. El horario del 2-3 ene es el de fin de semana de enero de la visita principal (salones de representación). La visita a las habitaciones privadas está cerrada del 23 al 31 dic y no figuran fechas de enero para ella. Las visitas requieren reserva previa."
    },
    "price": "180 CZK adulto (25-64), visita a los salones de representación principales; visitas de Año Nuevo con trajes de época 260 CZK",
-   "duration": "Visita principal de unos 45 minutos; calcula 1-1.5 horas",
-   "effort": "Bajo (estimación): una visita guiada corta bajo techo, con estacionamiento gratis a unos 50 m del palacio; no se publica la cantidad de escaleras",
+   "duration": "Visita principal de unos 45 minutos; calcula 1-1,5 horas",
+   "effort": "Bajo (estimación): una visita guiada corta bajo techo, con parqueadero gratis a unos 50 m del palacio; no se publica la cantidad de escaleras",
    "summary": "Un palacio de época barroca con torres de cúpulas bulbosas, amueblado para mostrar la vida de la baja nobleza a principios del siglo XX. Ofrece programas con trajes de época y para familias el 31 dic y el 1 ene.",
    "highlights": [
     "Once salas de época, incluidas la capilla y la biblioteca",
@@ -2649,7 +2649,7 @@ window.PLACES = [
     "jan3": "siempre accesible",
     "note": "Esto aplica solo a los miradores del borde. Está prohibido entrar a la cantera misma y nadar, y el ingreso no autorizado puede ser multado."
    },
-   "price": "Gratis (miradores). Se reporta un pequeño estacionamiento de pago del lado de Mořina; su precio no está confirmado",
+   "price": "Gratis (miradores). Se reporta un pequeño parqueadero de pago del lado de Mořina; su precio no está confirmado",
    "duration": "Cerca de 30-60 minutos en los miradores (estimación, sin cifra oficial); medio día si sigues caminando hasta Karlštejn",
    "effort": "Fácil a moderado (estimación): un sendero con marcas amarillas por el borde norte con varias plataformas de observación; el castillo de Karlštejn está a unos 4 km a pie",
    "summary": "Una antigua cantera de caliza inundada cerca de Mořina, a menudo llamada el Gran Cañón checo, de unos 800 m de largo y aproximadamente 100 m de profundidad según el portal regional de turismo. Se ve desde el borde y ha servido como locación de cine.",
@@ -2735,7 +2735,7 @@ window.PLACES = [
     "jan3": "no confirmado",
     "note": "Según el horario oficial de Navidad 2026 para todo el centro (30 dic 07:00-22:30, 31 dic 07:00-21:00, 1 ene 12:00-22:30, 2 ene 07:00-22:30), combinado con la apertura habitual del área de saunas a las 09:00. Horario habitual del área de saunas, también para el 3 de enero: 09:00-22:30. Teléfono +420 733 141 630."
    },
-   "price": "Adulto, saunas y área de agua: 475-550 CZK por 90 minutos, 545-620 CZK por 120 minutos, según el día y la hora (lista de precios sin fecha; la tarifa de feriados aparece de forma contradictoria)",
+   "price": "Adulto, saunas y área de agua: 475-550 CZK por 90 minutos, 545-620 CZK por 120 minutos, según el día y la hora (lista de precios sin fecha; la tarifa de festivos aparece de forma contradictoria)",
    "duration": "2-3 horas",
    "effort": "Fácil",
    "summary": "Un centro de bienestar para pasar el día, con seis saunas, piscina cubierta, jacuzzi y baño de vapor. Una sola entrada incluye el área de saunas y la de agua.",
@@ -2744,7 +2744,7 @@ window.PLACES = [
     "Piscina, jacuzzi y baño de vapor",
     "Piscina de agua fría y salas de descanso"
    ],
-   "tip": "Reserven o consulten por teléfono, no por correo electrónico. En las piscinas es obligatorio usar traje de baño, pero en las saunas se quita: se sientan sobre una sábana o se envuelven en ella. Fuera de las cabinas hay que estar cubiertos con la sábana."
+   "tip": "Reserven o consulten por teléfono, no por correo electrónico. En las piscinas es obligatorio usar vestido de baño, pero en las saunas se quita: se sientan sobre una sábana o se envuelven en ella. Fuera de las cabinas hay que estar cubiertos con la sábana."
   },
   "pt": {
    "name": "Infinit Step, mundo das saunas e das águas, Praga 9",
@@ -2832,13 +2832,13 @@ window.PLACES = [
    "price": "No se indica cobro (CZK)",
    "duration": "Menos de 1 hora (no se indica la duración)",
    "effort": "Fácil; de pie al aire libre",
-   "summary": "Un espectáculo de Año Nuevo organizado en la terminal de autobuses, al oeste de Praga. El organizador dice que debería ser más grande que el del año pasado.",
+   "summary": "Un espectáculo de Año Nuevo organizado en la terminal de buses, al oeste de Praga. El organizador dice que debería ser más grande que el del año pasado.",
    "highlights": [
     "Espectáculo organizado",
     "Breves efectos de aviso antes del inicio",
     "Una alternativa a Slaný o Kralupy"
    ],
-   "tip": "De los tres espectáculos del 1 de enero es el más alejado de Praga, así que revisen antes el tiempo de viaje en auto."
+   "tip": "De los tres espectáculos del 1 de enero es el más alejado de Praga, así que revisen antes el tiempo de viaje en carro."
   },
   "pt": {
    "name": "Fogos de Ano-Novo em Rakovník",
@@ -2918,16 +2918,16 @@ window.PLACES = [
     "jan1": "09:00-16:00",
     "jan2": "09:00-16:00",
     "jan3": "09:00-16:00",
-    "note": "Las entradas dejan de admitir gente antes de que cierre el zoológico. En días hábiles (30 y 31 de diciembre) la entrada norte está cerrada, la entrada principal admite hasta las 15:30, y las entradas sur y Sklenářka hasta las 14:00. En fines de semana y feriados (1-3 de enero) todas las entradas admiten hasta las 15:30."
+    "note": "Las entradas dejan de admitir gente antes de que cierre el zoológico. En días hábiles (30 y 31 de diciembre) la entrada norte está cerrada, la entrada principal admite hasta las 15:30, y las entradas sur y Sklenářka hasta las 14:00. En fines de semana y festivos (1-3 de enero) todas las entradas admiten hasta las 15:30."
    },
-   "price": "100 CZK para adultos del 23 de diciembre de 2026 al 3 de enero de 2027, boletos comprados en las taquillas del zoológico (precio habitual en taquilla 330 CZK)",
+   "price": "100 CZK para adultos del 23 de diciembre de 2026 al 3 de enero de 2027, boletas compradas en las taquillas del zoológico (precio habitual en taquilla 330 CZK)",
    "duration": "3-5 horas (estimación)",
    "effort": "Moderado a alto: un gran recinto al aire libre con caminatas largas y tramos con pendientes",
    "summary": "El zoológico de Praga, en el distrito de Troja, combina recintos al aire libre con pabellones cubiertos. Abre todos los días durante las fiestas con precio de temporada reducido.",
    "highlights": [
     "Pabellón de hipopótamos con una cría",
     "Reserva Dja con gorilas y monos guereza jóvenes",
-    "Charlas de los cuidadores y alimentación de animales en Nochevieja"
+    "Charlas de los cuidadores y alimentación de animales el 31 de diciembre"
    ],
    "tip": "Compra en la taquilla para conseguir el precio de 100 CZK, llega temprano y usa los pabellones cubiertos para entrar en calor."
   },
@@ -3022,7 +3022,7 @@ window.PLACES = [
     "Concierto para violín y Quinta Sinfonía de Chaikovski",
     "Función de tarde o de noche"
    ],
-   "tip": "Compren pronto desde los enlaces de boletos de FOK o de la Casa Municipal. La estación de metro Náměstí Republiky está al lado."
+   "tip": "Compren pronto desde los enlaces de boletas de FOK o de la Casa Municipal. La estación de metro Náměstí Republiky está al lado."
   },
   "pt": {
    "name": "Concerto de Ano-Novo, Orquestra Sinfônica de Praga, Casa Municipal",
@@ -3116,7 +3116,7 @@ window.PLACES = [
     "Alquiler de patines y cascos",
     "Se puede alquilar un apoyo para patinar por 50 CZK"
    ],
-   "tip": "Dejen el auto en un estacionamiento disuasorio (park and ride) y tomen el metro hasta Muzeum o Můstek. Organicen la visita para evitar las pausas de mantenimiento del hielo."
+   "tip": "Dejen el carro en un parqueadero P+R (park and ride) y tomen el metro hasta Muzeum o Můstek. Organicen la visita para evitar las pausas de mantenimiento del hielo."
   },
   "pt": {
    "name": "Pista de patinação ao ar livre na Praça Venceslau",
@@ -3195,11 +3195,11 @@ window.PLACES = [
    "price": "579 CZK el recorrido Original Tour; 1.049 CZK Tapster Academy; 1.460 CZK ambos (sin fecha)",
    "duration": "60-90 minutos; 2-2,5 horas con Tapster Academy",
    "effort": "Fácil",
-   "summary": "Una exposición sobre la cerveza en el centro de Praga, con degustación. El recorrido principal se hace por cuenta propia con audioguía, no es una visita guiada a una fábrica; Tapster Academy es el complemento para aprender a tirar cerveza.",
+   "summary": "Una exposición sobre la cerveza en el centro de Praga, con degustación. El recorrido principal se hace por cuenta propia con audioguía, no es una visita guiada a una fábrica; Tapster Academy es el complemento para aprender a servir cerveza de barril.",
    "highlights": [
     "Audioguía en 11 idiomas, incluidos inglés, español y portugués",
     "Incluye fichas de cerveza para degustar",
-    "Clase de tirado de cerveza en Tapster Academy"
+    "Clase para servir cerveza de barril en Tapster Academy"
    ],
    "tip": "Compren en línea una entrada con horario. Para reservas de grupos, escriban a info@pilsnerexperience.com o llamen al +420 601 601 842 (lunes a viernes)."
   },
@@ -3284,8 +3284,8 @@ window.PLACES = [
     "note": "Horario oficial del NPÚ para la visita básica (Residencia imperial de Carlos IV): 26-31 dic mar-dom, enero vie-dom. La hora de cierre es cuando empieza la última visita. El circuito de las capillas y las visitas exclusivas figuran como cerrados."
    },
    "price": "300 CZK adulto (25-64), visita básica, lista de precios oficial vigente; 240 CZK para edades de 18-24 y 65+",
-   "duration": "Visita de 55 minutos; calcula 2.5-3 horas incluyendo la caminata de subida y bajada",
-   "effort": "Moderado: casi 2 km cuesta arriba desde el estacionamiento central (unos 25-30 minutos) y 192 escalones en la visita básica (95 de subida, 97 de bajada); los escalones son muy altos y no hay ascensor",
+   "duration": "Visita de 55 minutos; calcula 2,5-3 horas incluyendo la caminata de subida y bajada",
+   "effort": "Moderado: casi 2 km cuesta arriba desde el parqueadero central (unos 25-30 minutos) y 192 escalones en la visita básica (95 de subida, 97 de bajada); los escalones son muy altos y no hay ascensor",
    "summary": "Castillo gótico fundado por Carlos IV, que se alza sobre el pueblo de Karlštejn a unos 40 km de Praga. El interior se visita solo con guía.",
    "highlights": [
     "Dormitorio de Carlos IV con la Capilla de San Wenceslao",
@@ -3458,12 +3458,12 @@ window.PLACES = [
     "jan1": "09:00-17:00",
     "jan2": "09:00-18:00",
     "jan3": "09:00-18:00",
-    "note": "Las fechas son del aviso oficial de horarios del palacio para Navidad 2026. Las horas de inicio de las visitas para estas fechas no están confirmadas. Horarios estándar de visita: mié-vie 10:00, 12:00, 14:00, 16:00; fines de semana y feriados cada hora desde las 10:00, la última a las 17:00; mínimo 5 personas. El aviso muestra el palacio cerrado del 4 al 28 de enero. El sitio web dice que el restaurante está cerrado temporalmente."
+    "note": "Las fechas son del aviso oficial de horarios del palacio para Navidad 2026. Las horas de inicio de las visitas para estas fechas no están confirmadas. Horarios estándar de visita: mié-vie 10:00, 12:00, 14:00, 16:00; fines de semana y festivos cada hora desde las 10:00, la última a las 17:00; mínimo 5 personas. El aviso muestra el palacio cerrado del 4 al 28 de enero. El sitio web dice que el restaurante está cerrado temporalmente."
    },
    "price": "Adulto 230 CZK con guía (lista de precios válida desde el 30 de enero de 2026); visita a la bodega de vinos 70 CZK.",
-   "duration": "Cerca de 1 hora para el palacio; 2-3 horas con las bodegas y el casco antiguo (estimación).",
+   "duration": "Cerca de 1 hora para el palacio; 2-3 horas con las bodegas y el centro histórico (estimación).",
    "effort": "Moderado a bajo: escaleras en el palacio, más escalones para bajar a las bodegas en tres niveles subterráneos, caminatas cortas por las calles de la ciudad.",
-   "summary": "Un palacio de la familia Lobkowicz en una colina sobre la confluencia de los ríos Elba y Moldava, con salas amuebladas, pinturas y bodegas de vino históricas. Está junto al casco antiguo de Mělník y la Iglesia de San Pedro y San Pablo.",
+   "summary": "Un palacio de la familia Lobkowicz en una colina sobre la confluencia de los ríos Elba y Moldava, con salas amuebladas, pinturas y bodegas de vino históricas. Está junto al centro histórico de Mělník y la Iglesia de San Pedro y San Pablo.",
    "highlights": [
     "Vista de la confluencia del Elba y el Moldava y los viñedos",
     "Colecciones familiares con obras de pintores como Škréta y Brandl",
@@ -3553,7 +3553,7 @@ window.PLACES = [
     "jan1": "Black Light Show 20:00-21:05",
     "jan2": "Black Light Show 20:00-21:05",
     "jan3": "Black Light Show 20:00-21:05",
-    "note": "Fechas publicadas en el sitio oficial. Boletería de 12:00 a 20:00 todos los días."
+    "note": "Fechas publicadas en el sitio oficial. Taquilla de 12:00 a 20:00 todos los días."
    },
    "price": "650 CZK adulto, 600 estudiante, 500 niño de 3 a 10 años (página oficial de precios)",
    "duration": "65 minutos, sin intermedio",
@@ -3564,7 +3564,7 @@ window.PLACES = [
     "Ilusiones luminosas e interacción",
     "Función todas las noches del 30 de diciembre al 3 de enero"
    ],
-   "tip": "Los asientos no están numerados, así que lleguen temprano. Como alternativa clásica y más pequeña, el Black Light Theatre Srnec (Národní 20, 650 CZK, unos 90 minutos) tiene función el 30 de diciembre a las 18:00, el 31 a las 17:00 y el 1 de enero a las 20:00. Usen el metro (Můstek o Náměstí Republiky), porque hay poco estacionamiento en el centro."
+   "tip": "Los asientos no están numerados, así que lleguen temprano. Como alternativa clásica y más pequeña, el Black Light Theatre Srnec (Národní 20, 650 CZK, unos 90 minutos) tiene función el 30 de diciembre a las 18:00, el 31 a las 17:00 y el 1 de enero a las 20:00. Usen el metro (Můstek o Náměstí Republiky), porque hay pocos parqueaderos en el centro."
   },
   "pt": {
    "name": "Teatro negro WOW Show (sem palavras)",
@@ -3631,25 +3631,25 @@ window.PLACES = [
    "tip": "Ask about free seats before paying (info@towerpark.cz, +420 210 320 086); the voucher is non-refundable."
   },
   "es": {
-   "name": "Cena de Nochevieja en la Torre de TV",
+   "name": "Cena de Fin de Año en la Torre de TV",
    "hours": {
     "dec30": "sin evento",
     "dec31": "desde las 19:00, primer plato a las 20:00",
     "jan1": "sin confirmar",
     "jan2": "sin evento",
     "jan3": "sin evento",
-    "note": "No se muestra cuántos lugares quedan. La vista de fuegos depende de la pirotecnia particular y del clima; no hay espectáculo municipal."
+    "note": "No se muestra cuántos cupos quedan. La vista de los fuegos artificiales depende de la pirotecnia particular y del clima; no hay espectáculo municipal."
    },
    "price": "5.999 CZK; 8.498 CZK con maridaje de vinos",
    "duration": "La noche hasta la medianoche",
    "effort": "Fácil; sentados bajo techo",
-   "summary": "Cena de seis platos a 66 m de altura en la Torre de Žižkov, con brindis de champán a medianoche. El local anuncia vista a fuegos artificiales en toda Praga.",
+   "summary": "Cena de seis platos a 66 m de altura en la Torre de Žižkov, con brindis de champaña a medianoche. El local anuncia vista a fuegos artificiales en toda Praga.",
    "highlights": [
     "Mirador cálido bajo techo",
     "Seis platos",
-    "Champán a medianoche"
+    "Champaña a medianoche"
    ],
-   "tip": "Pregunten si quedan lugares antes de pagar (info@towerpark.cz, +420 210 320 086); el cupón no es reembolsable."
+   "tip": "Pregunten si quedan cupos antes de pagar (info@towerpark.cz, +420 210 320 086); el cupón no es reembolsable."
   },
   "pt": {
    "name": "Ceia de Réveillon na Torre de TV",
@@ -3740,7 +3740,7 @@ window.PLACES = [
     "Leyenda del Patriarca Čech",
     "Laderas boscosas; los árboles tapan la vista panorámica desde la cima"
    ],
-   "tip": "Usa botas con buen agarre porque los senderos pueden tener hielo, y empieza a primera hora de la tarde porque oscurece poco después de las 16:00. El estacionamiento en Rovné es de pago."
+   "tip": "Usa botas con buen agarre porque los senderos pueden tener hielo, y empieza temprano en la tarde porque oscurece poco después de las 16:00. El parqueadero en Rovné es de pago."
   },
   "pt": {
    "name": "Monte Říp",
@@ -3823,7 +3823,7 @@ window.PLACES = [
     "jan3": "Mundo acuático 09:00-22:00",
     "note": "Tomado del resumen semanal oficial tal como se mostraba el 29 de diciembre de 2026. El mundo de saunas y otras áreas tienen horarios distintos. Los toboganes individuales, el río salvaje y la piscina de olas funcionan con sus propios horarios."
    },
-   "price": "Mundo acuático adulto, todo el día: 1249 CZK de lunes a jueves, 1399 CZK de viernes a domingo y feriados (3 horas: 1149 / 1299 CZK); lista vigente, sin fecha. La página de precios dice que en la tienda en línea los precios de lunes a jueves también se aplican los fines de semana.",
+   "price": "Mundo acuático adulto, todo el día: 1249 CZK de lunes a jueves, 1399 CZK de viernes a domingo y festivos (3 horas: 1149 / 1299 CZK); lista vigente, sin fecha. La página de precios dice que en la tienda en línea los precios de lunes a jueves también se aplican los fines de semana.",
    "duration": "De 3 horas a un día completo (estimación)",
    "effort": "Bajo a moderado: nadar es opcional, pero los toboganes implican subir escaleras",
    "summary": "Un gran parque acuático cubierto en Čestlice, justo a las afueras de Praga, con tres palacios acuáticos temáticos, toboganes y un río salvaje. En el mismo complejo hay un mundo de saunas y spa.",
@@ -3917,7 +3917,7 @@ window.PLACES = [
    },
    "price": "300 CZK adulto (25-64), visita Palacios del Castillo; 260 CZK la visita más corta Palacios Góticos (lista de precios oficial vigente)",
    "duration": "Palacios Góticos 60 minutos o Palacios del Castillo 80 minutos; calcula unas 2 horas",
-   "effort": "Moderado: 400 m desde el estacionamiento principal, luego escaleras sin pasamanos; la ruta por el ala norte incluye una escalera de caracol muy angosta y escalones altos e irregulares",
+   "effort": "Moderado: 400 m desde el parqueadero principal, luego escaleras sin pasamanos; la ruta por el ala norte incluye una escalera de caracol muy angosta y escalones altos e irregulares",
    "summary": "Uno de los castillos reales más antiguos de Bohemia, moldeado por los gobernantes Přemyslidas, de Luxemburgo y Jagellones. Se visita en recorridos guiados.",
    "highlights": [
     "Capilla del castillo y Gran Sala de los Caballeros",
@@ -4008,18 +4008,18 @@ window.PLACES = [
     "jan1": "09:00-21:00",
     "jan2": "08:00-21:00",
     "jan3": "08:00-21:00",
-    "note": "Horarios publicados en la página principal del centro de esquí, que el 29 de diciembre informaba que estaban funcionando los dos remontes principales, el área infantil, la escuela de esquí y el alquiler. El área infantil figura abierta todos los días de 09:00-19:00. La nieve es artificial, así que revisen las cámaras web antes de salir en auto. Horario habitual del alquiler: todos los días desde las 09:00 (fines de semana desde las 08:00) hasta las 18:00; el equipo se puede devolver hasta las 21:00."
+    "note": "Horarios publicados en la página principal del centro de esquí, que el 29 de diciembre informaba que estaban funcionando los dos remontes principales, el área infantil, la escuela de esquí y el alquiler. El área infantil figura abierta todos los días de 09:00-19:00. La nieve es artificial, así que revisen las cámaras web antes de salir en carro. Horario habitual del alquiler: todos los días desde las 09:00 (fines de semana desde las 08:00) hasta las 18:00; el equipo se puede devolver hasta las 21:00."
    },
-   "price": "Pase 2026/27: 300 CZK por 1 hora, 400 CZK por 2 horas, 520 CZK por 4 horas; depósito de la tarjeta 100 CZK en efectivo. Esquís y botas 420 CZK por 4 horas más 1,000 CZK de depósito (lista de precios de alquiler sin temporada indicada)",
+   "price": "Pase 2026/27: 300 CZK por 1 hora, 400 CZK por 2 horas, 520 CZK por 4 horas; depósito de la tarjeta 100 CZK en efectivo. Esquís y botas 420 CZK por 4 horas más 1.000 CZK de depósito (lista de precios de alquiler sin temporada indicada)",
    "duration": "Medio día",
    "effort": "Alto",
-   "summary": "Una pequeña estación de esquí familiar con una pista principal de 300 m, dos remontes y una zona suave para principiantes con cinta transportadora. Calculen aproximadamente una hora o más en auto desde el noroeste de Praga.",
+   "summary": "Una pequeña estación de esquí familiar con una pista principal de 300 m, dos remontes y una zona suave para principiantes con banda transportadora. Calculen aproximadamente una hora o más en carro desde el noroeste de Praga.",
    "highlights": [
     "Esquí nocturno hasta las 21:00 casi todos los días",
-    "Zona para principiantes con cinta transportadora",
+    "Zona para principiantes con banda transportadora",
     "Alquiler de esquís y snowboards en el lugar"
    ],
-   "tip": "Lleven efectivo para los pases y los depósitos, un documento de identidad para el alquiler y sus propios guantes, ropa y antiparras. Los fines de semana puede haber mucha gente y filas, y no se permiten los trineos."
+   "tip": "Lleven efectivo para los pases y los depósitos, un documento de identidad para el alquiler y sus propios guantes, ropa y gafas de esquí. Los fines de semana puede haber mucha gente y filas, y no se permiten los trineos."
   },
   "pt": {
    "name": "Esqui e snowboard em Chotouň, ao sul de Praga",
@@ -4092,7 +4092,7 @@ window.PLACES = [
     "jan1": "09:00-17:00",
     "jan2": "09:00-18:00",
     "jan3": "09:00-18:00",
-    "note": "Según el aviso oficial de horarios de Navidad 2026; cerrado del 4 al 28 de enero. No indica horarios de recorridos en las fiestas. Horarios habituales de los recorridos del castillo (no confirmados para las fiestas): miércoles a viernes 10:00, 12:00, 14:00 y 16:00; fines de semana y feriados cada hora desde las 10:00, el último a las 17:00."
+    "note": "Según el aviso oficial de horarios de Navidad 2026; cerrado del 4 al 28 de enero. No indica horarios de recorridos en las fiestas. Horarios habituales de los recorridos del castillo (no confirmados para las fiestas): miércoles a viernes 10:00, 12:00, 14:00 y 16:00; fines de semana y festivos cada hora desde las 10:00, el último a las 17:00."
    },
    "price": "Recorrido por las bodegas 70 CZK; recorrido por el castillo 230 CZK; guía en idioma extranjero 950 CZK adicionales (precios vigentes desde el 30 de enero de 2026). Degustación: 310 CZK (4 vinos) o 380 CZK (6 vinos), mínimo 9 personas, con reserva obligatoria.",
    "duration": "1-2 horas",
@@ -4185,7 +4185,7 @@ window.PLACES = [
     "jan3": "Fortaleza Pequeña 09:00-16:00; Museo del Gueto y Cuartel de Magdeburgo 09:00-17:00; Crematorio 10:00-16:00",
     "note": "Según la página oficial de horarios del Memorial: el horario de invierno rige de noviembre a marzo, todos los sitios cierran a las 15:00 el 31 de diciembre y están cerrados el 1 de enero. El Crematorio tiene una pausa de almuerzo de 30 minutos a una hora variable."
    },
-   "price": "Adulto 310 CZK, boleto combinado para la Fortaleza Pequeña y los sitios del gueto, válido 4 días (sin fecha).",
+   "price": "Adulto 310 CZK, boleta combinada para la Fortaleza Pequeña y los sitios del gueto, válida 4 días (sin fecha).",
    "duration": "2-4 horas; cerca de 6-7 horas para un día completo incluyendo visitas guiadas de la Fortaleza Pequeña y del antiguo gueto.",
    "effort": "Moderado: mucha caminata al aire libre sobre adoquines y terreno irregular; los sitios están repartidos entre la fortaleza y la ciudad.",
    "summary": "Un memorial a las víctimas de la persecución nazi, que abarca la Fortaleza Pequeña, usada como prisión de la Gestapo, y sitios del Gueto de Terezín. Es una visita seria y emocionalmente exigente.",
@@ -4280,7 +4280,7 @@ window.PLACES = [
     "Sopa de lentejas caliente",
     "Junto al Puente de Carlos"
    ],
-   "tip": "Estacionar aquí es difícil; dejen el auto en un estacionamiento disuasorio del metro y bajen en Malostranská, línea A."
+   "tip": "Parquear aquí es difícil; dejen el carro en un parqueadero P+R junto al metro y bajen en Malostranská, línea A."
   },
   "pt": {
    "name": "Sopa de lentilha de Ano-Novo em Kampa",
@@ -4363,7 +4363,7 @@ window.PLACES = [
     "note": "Horario estándar de noviembre-marzo, no confirmado para estas fechas: visitas entre semana, excepto los lunes, a las 11:00 y 14:00, fines de semana cada hora 10:00-16:00. Provienen del sitio oficial tal como aparece en un extracto de buscador; las páginas oficiales no se pudieron abrir directamente. Algunas otras fuentes dicen que solo abre los fines de semana fuera de la temporada principal. Se anuncia una exposición navideña, 'U babičky', en el palacio del 21 de noviembre al 31 de diciembre de 2026, sin horarios diarios."
    },
    "price": "Adulto 200 CZK, reducido 130 CZK (sin fecha; visto solo en un extracto de buscador de las páginas oficiales).",
-   "duration": "Cerca de 1-1.5 horas (estimación).",
+   "duration": "Cerca de 1-1,5 horas (estimación).",
    "effort": "Bajo a moderado: visita guiada con probables escaleras adentro, acceso y patio adoquinados.",
    "summary": "Un palacio renacentista con decoración de esgrafiado que fue una residencia favorita de los Habsburgo; Carlos I, el último emperador austríaco, vivió aquí mientras servía en el regimiento local. Muestra salas restauradas y exposiciones históricas.",
    "highlights": [
