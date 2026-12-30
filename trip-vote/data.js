@@ -1777,6 +1777,15 @@ window.PLACES = [
     "license": "CC BY-SA 3.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
     "link": "https://commons.wikimedia.org/wiki/File:Pivn%C3%AD_l%C3%A1zn%C4%9B_-_Beer_spa_-_Bernard_-_panoramio.jpg"
+   },
+   {
+    "src": "img/beerspa-2.jpg",
+    "alt": "Wooden tub with a beer tap beside it at a beer spa in Budapest (not Bernard Beer Spa)",
+    "credit": "Random photos 1989",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Budapest,_Luk%C3%A1cs_f%C3%BCrd%C5%91,_Thermal_Beer_Spa_Budapest,_3.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -2787,6 +2796,15 @@ window.PLACES = [
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "link": "https://commons.wikimedia.org/wiki/File:Sauna_room_next_to_a_bedroom_in_a_modern_apartment.jpg",
     "sym": true
+   },
+   {
+    "src": "img/thermal-2.jpg",
+    "alt": "Wooden sauna with benches and a stone heater at a hotel in Laos (not Infinit Step)",
+    "credit": "Basile Morin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Sauna_of_the_spa_at_Amantaka_luxury_Resort_%26_Hotel_in_Luang_Prabang_Laos.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -3244,6 +3262,15 @@ window.PLACES = [
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
     "link": "https://commons.wikimedia.org/wiki/File:Pilsner_Urquell_mug.jpg",
     "sym": true
+   },
+   {
+    "src": "img/brewerytour-2.jpg",
+    "alt": "Copper bar at Demínka, a Pilsner Urquell restaurant in Prague (not the Experience)",
+    "credit": "Mojmir Churavy",
+    "license": "CC0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Interier_Restaurace_Deminka_Praha_C.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -3421,6 +3448,14 @@ window.PLACES = [
     "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
     "link": "https://commons.wikimedia.org/wiki/File:Prague_New_Year_2016_fireworks._Happy_New_Year!_(23741249829).jpg",
     "sym": true
+   },
+   {
+    "src": "img/nye-letna-2.jpg",
+    "alt": "Vltava bridges seen from Letná on a misty winter day at dusk",
+    "credit": "Guillaume Buret",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Oneiric_Perspective_(58974850).jpeg"
    }
   ],
   "en": {
