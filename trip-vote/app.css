@@ -20,12 +20,10 @@ header select,#tab{appearance:none;-webkit-appearance:none;height:44px;border:0;
 header select{padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 2l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:11px}
 header option{color:#12292d;background:#fff}#cat{flex:0 1 auto;max-width:46vw;text-overflow:ellipsis}
 #tab{display:flex;align-items:center;gap:7px;margin-left:auto}#tab svg{width:20px;height:20px}
-main{position:relative;flex:1;width:100%;max-width:1080px;margin:0 auto;padding:4px 16px 14px;display:flex;flex-direction:column}
+main{flex:1;width:100%;max-width:1080px;margin:0 auto;padding:4px 16px 14px;display:flex;flex-direction:column}
 
 /* join and finished: the winter evening fills the screen */
 body.scene{background:#0d3b40 url(scene.svg) 50% 0/auto 520px no-repeat}
-.lg{position:absolute;top:4px;right:16px;z-index:1;padding:8px 14px;border-radius:14px;background:#082a30d9;color:#fff;font-size:15px;font-weight:600;line-height:1.4;text-align:right}.lg p{margin:0}
-.lg svg{display:block;width:22px;height:22px;margin:0 6px 2px auto;transform:rotate(-90deg)}
 .panel{width:100%;max-width:460px;margin:min(400px,37dvh) auto 12px;background:var(--snow);border-radius:26px;padding:24px 22px 18px;box-shadow:0 18px 50px #04191d80}
 .panel h2{font-size:36px;line-height:1.05;margin:0 0 10px}.panel p{margin:0 0 14px}
 .panel label{font-weight:600;display:block;margin-bottom:6px}
