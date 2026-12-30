@@ -369,9 +369,12 @@ window.PLACES = [
   "max": 15,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/unetice-1.jpg",
+    "alt": "The Únětice Brewery building and courtyard",
+    "credit": "Horakvlado",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:%C3%9An%C4%9Btick%C3%BD_pivovar,_R%C3%BDznerova_19,_%C3%9An%C4%9Btice,_okr._Praha-z%C3%A1pad,_St%C5%99edo%C4%8Desk%C3%BD_kraj_06.JPG"
    }
   ],
   "en": {
@@ -1250,9 +1253,13 @@ window.PLACES = [
   "max": 40,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/restaurant-1.jpg",
+    "alt": "Art Nouveau restaurant interior at the Municipal House in Prague (not Červený Jelen)",
+    "credit": "Jorge Royan",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Obecni_Dum_Restaurant,_Prague_-_8412.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -1423,9 +1430,12 @@ window.PLACES = [
   "max": 35,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/nye-1.jpg",
+    "alt": "Old Town Square at night around New Year, with crowds, stalls and the floodlit Týn Church",
+    "credit": "The Rambling Man",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Prague_2009_New_Year_Old_Town_Square.jpg"
    }
   ],
   "en": {
@@ -1774,9 +1784,12 @@ window.PLACES = [
   "max": 35,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/prague-castle-2.jpg",
+    "alt": "Prague Castle on its hill seen across the Vltava from Charles Bridge",
+    "credit": "Godot13",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Czech-2013-Prague-View_from_Charles_Bridge_of_Prague_Castle.jpg"
    }
   ],
   "en": {
@@ -2121,9 +2134,12 @@ window.PLACES = [
   "max": 40,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/beerhall-1.jpg",
+    "alt": "Street front of U Fleků brewery with its hanging clock",
+    "credit": "Dr. Bernd Gross",
+    "license": "CC BY-SA 3.0 de",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "link": "https://commons.wikimedia.org/wiki/File:Pivovar_U_Fleku_Praha_(1).JPG"
    }
   ],
   "en": {
@@ -3121,9 +3137,13 @@ window.PLACES = [
   "max": 40,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/brewerytour-1.jpg",
+    "alt": "A mug of Pilsner Urquell beer (generic picture, not the Experience)",
+    "credit": "https://www.flickr.com/photos/martavasco",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Pilsner_Urquell_mug.jpg",
+    "sym": true
    }
   ],
   "en": {
@@ -4020,9 +4040,12 @@ window.PLACES = [
   "max": 55,
   "images": [
    {
-    "src": "scene.svg",
-    "alt": "Drawing of Prague on a winter evening",
-    "own": true
+    "src": "img/winery-1.jpg",
+    "alt": "Aerial view of Mělník Chateau, the church and the terraced vineyards",
+    "credit": "Zdeněk Fiedler",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "link": "https://commons.wikimedia.org/wiki/File:Z%C3%A1mek_M%C4%9Bln%C3%ADk.jpg"
    }
   ],
   "en": {
