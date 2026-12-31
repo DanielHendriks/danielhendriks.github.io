@@ -16,11 +16,10 @@ svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:2.4;stroke
 
 header{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:6px 12px;color:#fff;width:100%;max-width:1080px;margin:0 auto;position:sticky;top:0;z-index:5;background:var(--night);box-shadow:0 0 0 100vmax var(--night);clip-path:inset(0 -100vmax)}.scene header{background:none;box-shadow:none}
 h1{font-size:21px;line-height:1.1;margin:0}
-header select,#cat{appearance:none;-webkit-appearance:none;height:44px;border:0;border-radius:14px;background-color:#ffffff24;color:#fff;font:600 16px/1 Gabarito,system-ui,sans-serif;padding:0 14px;flex:none}
-header select,#cat{padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 2l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:11px}
+header select{appearance:none;-webkit-appearance:none;height:44px;border:0;border-radius:14px;background-color:#ffffff24;color:#fff;font:600 16px/1 Gabarito,system-ui,sans-serif;padding:0 14px;flex:none}
+header select{padding-right:32px;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 8' fill='none' stroke='white' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M2 2l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:11px}
 option{color:#12292d;background:#fff}
 #nav{display:flex;flex:1 1 auto;max-width:420px;margin-right:auto;border-radius:14px;background:#ffffff24}#nav button{flex:1 1 auto;padding:0 12px;background:none;color:#fff;font-weight:600;white-space:nowrap}#nav [aria-current]{background:var(--lamp);color:var(--ink)}
-.scene #sub{display:none}#sub{width:100%;max-width:1080px;margin:0 auto;padding:0 12px 6px}.deckon #sub{max-width:544px}#cat{display:block;max-width:100%;text-overflow:ellipsis}
 main{flex:1;width:100%;max-width:1080px;margin:0 auto;padding:4px 16px 14px;display:flex;flex-direction:column}
 
 /* join and finished: the winter evening fills the screen */
