@@ -74,14 +74,14 @@ function render() {
   document.title = $('#title').textContent = t('title');
   $('#lang').value = lang;
   const ok = code && me.name, planOn = tab === 'plan';
-  $('#title').hidden = !!ok; $('#nav').hidden = !ok; $('#sub').hidden = !ok || planOn;
+  $('#title').hidden = !!code; $('#nav').hidden = !code; $('#sub').hidden = !ok || planOn;
   $('#nav').innerHTML = ['plan', 'vote', 'rank'].map(k => `<button data-go="${k}"${k === tab ? ' aria-current="page"' : ''}>${t(k)}</button>`).join('');
   $('#cat').innerHTML = catList().map(c => `<option value="${c}">${c === 'all' ? t('catAll') : t('cats')[c]}</option>`).join(''); $('#cat').value = cat; $('#cat').setAttribute('aria-label', t('catLabel'));
   $('#idea').hidden = !ok; $('#idea').innerHTML = icon('idea'); $('#idea').setAttribute('aria-label', t('idea')); $('#idea').title = t('idea');
   document.body.classList.toggle('deckon', !!ok && tab === 'vote');
-  document.body.classList.toggle('scene', !ok || (tab === 'vote' && P.every(p => p.id in me.votes)));
+  document.body.classList.toggle('scene', !code || (tab === 'vote' && (!ok || P.every(p => p.id in me.votes))));
   if (!code) $('#main').innerHTML = `<div class="panel"><h2>${t('noCode')}</h2><p>${t('noCodeP')}</p></div>`;
-  else if (!me.name) renderJoin(); else if (tab === 'vote') renderDeck(); else if (planOn) renderPlan(); else renderRank();
+  else if (tab === 'vote') ok ? renderDeck() : renderJoin(); else if (planOn) renderPlan(); else renderRank();
 }
 function renderJoin() {
   const old = $('#nm')?.value || '';
@@ -152,6 +152,7 @@ function openSheet(p) {
 // The draft stays until it is sent, so closing the form or losing signal never loses the text.
 let draft = { id: uuid(), kind: 'trip', body: '' };
 function openIdea() {
+  if (!me.name) return go('vote');
   const d = $('#sheet');
   d.innerHTML = `<form class="d idea" novalidate><h2>${t('idea')}</h2><p>${t('ideaP')}</p><div class="kinds" role="radiogroup" aria-label="${t('idea')}">${['trip', 'page'].map(k => `<label><input type="radio" name="kind" value="${k}"${draft.kind === k ? ' checked' : ''}><span>${t('ideaK')[k]}</span></label>`).join('')}</div><label for="ideaText">${t('ideaL')}</label><textarea id="ideaText" rows="5" maxlength="500">${esc(draft.body)}</textarea><p class="err" role="alert"></p><p class="small">${t('ideaPriv')}</p><button class="go">${t('ideaS')}</button><button type="button" class="go alt">${t('close')}</button></form>`;
   const f = d.querySelector('form'), x = $('#ideaText'), err = f.querySelector('.err'), b = f.querySelector('.go');
@@ -176,7 +177,8 @@ function openIdea() {
   d.showModal(); d.scrollTop = 0;
 }
 $('#idea').onclick = () => { if (!busy) openIdea(); };
-$('#sheet').onclick = e => { if (e.target === e.currentTarget) e.currentTarget.close(); };
+// The top bar stays visible above an open sheet: a tap on it closes the sheet and then counts for the button below.
+$('#sheet').onclick = e => { if (e.target !== e.currentTarget) return; e.currentTarget.close(); if (e.clientY < 56) document.elementFromPoint(e.clientX, e.clientY)?.closest('header button')?.click(); };
 function renderRank() {
   const people = (results || []).filter(v => Object.keys(v.votes).length);
   const rows = shown().map((p, i) => { const who = [[], [], []]; people.forEach(v => { if (p.id in v.votes) who[v.votes[p.id]].push(v.name); }); return { p, i, who, n: who[0].length + who[1].length + who[2].length, score: who[2].length * 2 + who[1].length - who[0].length }; }).sort((a, b) => b.score - a.score || b.who[2].length - a.who[2].length || a.i - b.i);
@@ -190,7 +192,7 @@ $('#main').addEventListener('click', e => {
   if (e.target.closest('[data-idea]')) return openIdea();
   const day = e.target.closest('[data-day]'); if (day) { planDay = day.dataset.day; renderPlan(); $(`[data-day="${planDay}"]`).focus({ preventScroll: true }); return; }
   const o = e.target.closest('[data-open]'); if (o) return openSheet(byId[o.dataset.open]);
-  const b = e.target.closest('.mine button'); if (!b) return; const id = b.dataset.id;
+  const b = e.target.closest('.mine button'); if (!b) return; const id = b.dataset.id; if ('v' in b.dataset && !me.name) return go('vote');
   if (!('v' in b.dataset)) return openSheet(byId[id]);
   const v = +b.dataset.v; me.order = me.order.filter(x => x !== id); setVote(id, me.votes[id] === v ? null : v);
   document.querySelectorAll(`.mine [data-id="${id}"][data-v]`).forEach(x => x.setAttribute('aria-pressed', me.votes[id] === +x.dataset.v));
@@ -220,14 +222,14 @@ function planMap({ r, m }) {
 }
 const planPark = l => `<details class="pk"><summary>${t('planPark')}</summary><ul>${l.map(x => `<li><b>${esc(x.n)}</b><p>${esc(euro(x[lang]))}</p><div class="mine"><a href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(x.q)}&travelmode=driving" target="_blank" rel="noopener" aria-label="${t('planMap')}: ${esc(x.n)}">${t('planMap')}</a>${x.u ? `<a href="${esc(x.u)}" target="_blank" rel="noopener" aria-label="${t('planInfo')}: ${esc(x.n)}">${t('planInfo')}</a>` : ''}</div></li>`).join('')}</ul></details>`;
 async function loadPlan() {
-  if (!me.name || tab !== 'plan' || document.hidden) return;
+  if (tab !== 'plan' || document.hidden) return;
   const was = JSON.stringify([plan, planStale]);
   try { plan = await rpc('trip_plan', { p_code: code }) || undefined; planStale = false; store.set(PK, plan || null); } catch { planStale = true; }
   if (tab === 'plan' && JSON.stringify([plan, planStale]) !== was) { const y = scrollY; renderPlan(); scrollTo(0, y); }
 }
 let last = '';
 async function refresh() {
-  if (!me.name || tab !== 'rank' || document.hidden) return;
+  if (tab !== 'rank' || document.hidden) return;
   await flush();
   let bad = false, r;
   try { r = await rpc('trip_results', { p_code: code }); } catch { bad = true; }
